@@ -1,0 +1,1196 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>SpecFlow-WAM 技术设计规格书（Codex 实现指南）</title>
+  <style>
+    :root {
+      --page: #f5f5ef;
+      --paper: #fffefa;
+      --soft: #fafbf6;
+      --ink: #182c27;
+      --muted: #53645b;
+      --line: #d9e0d6;
+      --accent: #185a4c;
+      --accent-dark: #13382f;
+      --light: #e6efe3;
+      --lime: #e2efa9;
+      --amber-bg: #fdf5e4;
+      --amber-line: #e2c88d;
+      --amber-ink: #6a4a12;
+      --red-bg: #fbedea;
+      --red-line: #dfb4ab;
+      --red-ink: #7d2f24;
+      --blue-bg: #e7f1fb;
+      --blue-line: #a7c5e4;
+      --blue-ink: #1f4e79;
+      --code-bg: #16221f;
+      --code-ink: #e8f1ed;
+      font-family: "Inter", "Microsoft YaHei UI", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+      color: var(--ink);
+      background: var(--page);
+      font-synthesis: none;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 76px; scroll-behavior: smooth; }
+    body { margin: 0; font-size: 15px; line-height: 1.72; }
+    a { color: var(--accent); text-underline-offset: .22em; }
+    h1, h2, h3, h4, p, ul, ol { margin: 0; }
+    ul, ol { padding-left: 1.4em; }
+    li + li { margin-top: 6px; }
+
+    .frame { width: min(1160px, calc(100% - 48px)); margin-inline: auto; }
+
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(245, 245, 239, .95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar {
+      min-height: 58px; display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; flex-wrap: wrap; padding-block: 8px;
+    }
+    .wordmark {
+      display: flex; align-items: center; gap: 9px;
+      font-weight: 750; font-size: 15px; white-space: nowrap; color: var(--accent-dark);
+    }
+    .wordmark::before {
+      content: ""; width: 9px; height: 9px; background: var(--accent);
+      border-radius: 2px; transform: rotate(45deg);
+    }
+    nav { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; }
+    nav a {
+      color: var(--muted); text-decoration: none; font-size: 13px; font-weight: 600;
+      padding: 4px 9px; border-radius: 6px;
+    }
+    nav a:hover { color: var(--accent); background: var(--light); }
+
+    .hero {
+      padding-block: 42px 32px;
+      border-bottom: 1px solid var(--line);
+    }
+    .eyebrow {
+      display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .04em;
+      text-transform: uppercase; color: var(--accent); background: var(--light);
+      padding: 4px 10px; border-radius: 999px; margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-size: clamp(26px, 3.2vw, 36px); line-height: 1.24; color: var(--accent-dark);
+      margin-bottom: 12px;
+    }
+    .hero .lead {
+      font-size: 16px; color: var(--muted); max-width: 920px; margin-bottom: 20px;
+    }
+
+    .pill-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill {
+      font-size: 12.5px; font-weight: 600; padding: 4px 10px; border-radius: 6px;
+      border: 1px solid var(--line); background: var(--paper); color: var(--ink);
+    }
+    .pill.green { background: var(--light); border-color: #bfd5be; color: var(--accent-dark); }
+    .pill.blue { background: var(--blue-bg); border-color: var(--blue-line); color: var(--blue-ink); }
+    .pill.amber { background: var(--amber-bg); border-color: var(--amber-line); color: var(--amber-ink); }
+
+    main { padding-block: 28px 64px; }
+    section {
+      background: var(--paper); border: 1px solid var(--line); border-radius: 14px;
+      padding: 26px 28px; margin-bottom: 22px;
+      box-shadow: 0 2px 10px rgba(24, 44, 39, .03);
+    }
+    section h2 {
+      font-size: 21px; color: var(--accent-dark); margin-bottom: 14px;
+      padding-bottom: 10px; border-bottom: 1px solid var(--line);
+      display: flex; align-items: center; gap: 10px;
+    }
+    .sec-num {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 28px; height: 28px; border-radius: 8px; background: var(--accent);
+      color: #fff; font-size: 13px; font-weight: 700; flex: 0 0 auto;
+    }
+    section h3 {
+      font-size: 16.5px; color: var(--accent); margin: 20px 0 10px;
+    }
+    section p + p { margin-top: 10px; }
+
+    .callout {
+      border-radius: 10px; padding: 14px 16px; margin: 14px 0;
+      border: 1px solid var(--line); background: var(--soft);
+    }
+    .callout.warn { background: var(--amber-bg); border-color: var(--amber-line); color: var(--amber-ink); }
+    .callout.danger { background: var(--red-bg); border-color: var(--red-line); color: var(--red-ink); }
+    .callout.info { background: var(--blue-bg); border-color: var(--blue-line); color: var(--blue-ink); }
+    .callout.good { background: var(--light); border-color: #bfd5be; color: var(--accent-dark); }
+    .callout strong { display: block; margin-bottom: 4px; }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; margin-top: 14px; }
+    .card {
+      background: var(--soft); border: 1px solid var(--line); border-radius: 10px;
+      padding: 16px 18px;
+    }
+    .card h4 { font-size: 15px; color: var(--accent-dark); margin-bottom: 8px; }
+
+    .math-block {
+      background: var(--soft); border-left: 4px solid var(--accent);
+      border-top: 1px solid var(--line); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line);
+      border-radius: 0 8px 8px 0;
+      padding: 12px 16px; margin: 12px 0;
+      font-family: "Cambria Math", "STIX Two Math", "Consolas", monospace;
+      font-size: 14.5px; overflow-x: auto; line-height: 1.8;
+    }
+
+    code {
+      font-family: "JetBrains Mono", "Cascadia Code", "Consolas", monospace;
+      font-size: 13px; background: var(--light); color: var(--accent-dark);
+      padding: 1.5px 5px; border-radius: 4px;
+    }
+    pre {
+      background: var(--code-bg); color: var(--code-ink);
+      padding: 16px 18px; border-radius: 10px; overflow-x: auto;
+      margin: 12px 0; line-height: 1.58; font-size: 13px;
+      border: 1px solid #263b35;
+    }
+    pre code {
+      background: transparent; color: inherit; padding: 0; font-size: 13px;
+    }
+
+    table {
+      width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 13.8px;
+    }
+    th, td {
+      border: 1px solid var(--line); padding: 9px 11px; text-align: left; vertical-align: top;
+    }
+    th { background: var(--light); color: var(--accent-dark); font-weight: 700; }
+    tr:nth-child(even) td { background: #fbfcf8; }
+
+    .mask-table th, .mask-table td { text-align: center; }
+    .mask-table td:first-child, .mask-table th:first-child { text-align: left; font-weight: 700; }
+    .cell-yes { background: #dff1df !important; color: #15532d; font-weight: 700; }
+    .cell-no { background: #fae5e2 !important; color: #8c2f23; font-weight: 700; }
+    .cell-opt { background: #fdf3dc !important; color: #7a5210; font-weight: 700; }
+
+    .arch-diagram {
+      background: #fbfcf8; border: 1px solid var(--line); border-radius: 10px;
+      padding: 16px; overflow-x: auto; margin: 14px 0;
+      font-family: "JetBrains Mono", "Cascadia Code", "Consolas", monospace;
+      font-size: 13px; line-height: 1.55; white-space: pre; color: var(--accent-dark);
+    }
+
+    .checklist { list-style: none; padding-left: 0; }
+    .checklist li {
+      position: relative; padding-left: 26px; margin-bottom: 8px;
+    }
+    .checklist li::before {
+      content: "☐"; position: absolute; left: 0; top: 0; color: var(--accent); font-weight: 700;
+    }
+
+    footer {
+      text-align: center; color: var(--muted); font-size: 13px;
+      padding: 20px 0 36px; border-top: 1px solid var(--line);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="frame topbar">
+    <div class="wordmark">SpecFlow-WAM · Codex Implementation Spec</div>
+    <nav>
+      <a href="#overview">1. 定位与边界</a>
+      <a href="#math">2. 数学定义</a>
+      <a href="#routing">3. 因果掩码与 KV 注入</a>
+      <a href="#perturbation">4. 三种训练策略</a>
+      <a href="#code">5. PyTorch 代码蓝图</a>
+      <a href="#ablations">6. 消融与测试</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="frame">
+    <span class="eyebrow">Engineering &amp; Research Specification · Ready for Codex</span>
+    <h1>SpecFlow-WAM：面向世界动作模型的频谱多尺度因果流匹配架构</h1>
+    <p class="lead">
+      本文档是一份<strong>完全自包含的技术与实现规格书</strong>，可直接提供给 Codex / 工程师在现有连续 Flow Matching WAM 底座（如 <code>Fast-WAM</code>、<code>Cosmos Policy</code>、<code>MaskWAM</code>、<code>Wan2.2/LTX</code> 系 DiT）上落地代码。
+      核心思路：摒弃离散 VQ-VAE 与硬切正交高频，采用<strong>「固定低频 DCT 系数（粗意图） + 无参解析 IDCT 抬升 + 全频带时域残差（细执行）」</strong>，并通过<strong>尺度间因果掩码 + 非对称 <code>V+ / V0</code> 视觉路由 + 粗意图扰动纠偏训练</strong>，解决 WAM 中未来预测幻觉污染高频精控的痛点。
+    </p>
+    <div class="pill-row">
+      <span class="pill green">端到端单阶段连续 Flow Matching</span>
+      <span class="pill green">零 VQ-VAE / 零离散码本</span>
+      <span class="pill blue">解析正交 DCT-II / IDCT-II</span>
+      <span class="pill blue">非对称 V+ / V0 跨模态掩码</span>
+      <span class="pill amber">抗幻觉粗意图扰动纠偏</span>
+    </div>
+  </div>
+</div>
+
+<main class="frame">
+
+  <!-- SECTION 1 -->
+  <section id="overview">
+    <h2><span class="sec-num">1</span>设计动机、非目标边界与架构总览</h2>
+
+    <p>
+      在现有联合视频-动作世界模型（WAM）中，所有动作维度通常作为一个扁平单尺度 chunk 统一读取未来预测流 <code>V+</code> 与当前观测 <code>V0</code>。这导致两个结构性冲突：
+      (1) <strong>宏观前瞻依赖 <code>V+</code>，但高频精控怕 <code>V+</code> 幻觉</strong>——当目标位置发生 OOD 偏移或 <code>V+</code> 轻微模糊/脑补旧位置时，精控被直接带偏；
+      (2) <strong>动作意图与精细执行强耦合</strong>——无法在保持长程语义稳定的同时，在最后几厘米锚定高清当前帧 <code>V0</code> 纠偏。
+    </p>
+
+    <div class="arch-diagram">Language (L) + Current Obs (V0, q0) ──────────► Future World Stream (V+)
+        │                     │                                │
+        │                     │                                │  (粗尺度允许读 V+：吃满世界前瞻定低频大意图)
+        │                     ▼                                ▼
+        │        ┌──────────────────────────────────────────────────────┐
+        └───────►│  Stage 1 (Coarse): 共用底座 Action DiT (t_c: 0 → 1)  │
+                 │  输出前 m 阶固定低频系数  F_coarse ∈ R^(B × m × D_c) │  (m = 2 or 3, 仅极少 token)
+                 └───────────────────────────┬──────────────────────────┘
+                                             │
+                  ┌──────────────────────────┴──────────────────────────┐
+                  │  Bridge (关键桥梁，全过程仅运行 1 次！)               │
+                  │  ① 选定 Stage 2 粗条件 F̃_coarse（3 种训练策略可选）   │
+                  │  ② 干净 F̃_coarse 以固定零噪声时间步 t_2 = 1.0 过 1 次 │
+                  │     共用 Action DiT → 缓存每层前缀 KV_2^(1..L)        │
+                  │  ③ 无参解析抬升: A_LP = [IDCT(ZeroPad(F̃_coarse)), 0]  │
+                  └──────────────────────────┬──────────────────────────┘
+                                             ▼
+        Language (L) + Current Obs (V0, q0)  +  Cached KV_2^(1..L)  +  A_LP
+                 │        (❌ 屏蔽或门控 V+，只信当前真实高清观测 V0！)
+                 ▼
+        ┌────────────────────────────────────────────────────────────────────┐
+        │  Stage 2 (Fine): 共用底座 Action DiT (仅输入 H 个细 token, 用 t_f)  │
+        │  每层 l 直接 Attend [KV_L^(l), KV_V0^(l), KV_2^(l), KV_N^(l)]      │
+        │  输出全时域自由度残差 + 夹爪  ΔA_fine ∈ R^(B × H × D)               │
+        └────────────────────────────────────┬───────────────────────────────┘
+                                             ▼
+                        最终执行动作:  Â = A_LP + ΔA_fine ∈ R^(B × H × D)</div>
+
+    <div class="callout danger">
+      <strong>Codex 严格禁止事项（Non-Goals / 防踩坑红线）</strong>
+      <ul>
+        <li><strong>禁止引入离散 VQ-VAE / Codebook / SDAT</strong>：全链路保持连续 Flow Matching，不需要两阶段 Tokenizer 训练，也不允许量化离散化。</li>
+        <li><strong>禁止让细尺度在频域只预测正交高频系数 <code>F[m:H]</code></strong>：因为正交 DCT 高频基时间均值恒为 0，在数学上永远无法修正粗尺度 <code>F[0]</code> 的整体位置偏移！细尺度<strong>必须</strong>在时域全频带预测 <code>ΔA_fine = A - A_LP</code>。</li>
+        <li><strong>禁止对二值/离散夹爪通道做 DCT</strong>：夹爪是 0/1 阶跃突变信号，必须通过 <code>cont_idx</code> / <code>grip_idx</code> 剥离出 DCT，夹爪在 <code>A_LP</code> 中恒置 0，完全由细尺度看着 <code>V0</code> 预测。</li>
+        <li><strong>禁止按幅值阈值动态挑选“前 m 个非零频率点”</strong>：必须严格截取<strong>固定频率下标</strong> <code>u ∈ {0, 1, ..., m-1}</code>，否则物理频率与张量位置编码将发生漂移。</li>
+        <li><strong>禁止让干净的粗条件 <code>F̃_coarse</code> 与带噪细尺度共用同一个噪声时间步 <code>t_f</code></strong>：干净粗前缀必须严格使用零噪声时间步 <strong><code>t_2 = 1.0</code></strong> 单独过 1 次 DiT 缓存每层 <code>KV_2^(l)</code>（或等价地使用逐 Token AdaLN 时间步 <code>[1.0, ..., 1.0, t_f, ..., t_f]</code>），绝不能用 <code>t_f</code> 调制干净前缀！</li>
+        <li><strong>禁止在 <code>encode_coarse_kv</code> 桥梁阶段偷看 <code>V+</code></strong>：在 <code>asymmetric_hard</code> 模式下，所有 <code>V+</code> 信息必须严格经由 <code>m × D_c</code> 个显式 DCT 实数瓶颈传递，<code>encode_coarse_kv</code> 与 Stage 2 均须屏蔽 <code>V+</code>，保证 <code>loss_fine</code> 对 <code>V+</code> 的梯度严格为 0。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SECTION 2 -->
+  <section id="math">
+    <h2><span class="sec-num">2</span>完整数学定义与张量契约（Tensor Contract）</h2>
+
+    <h3>2.1 输入输出维度约定</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>符号</th>
+          <th>代码变量名</th>
+          <th>张量形状</th>
+          <th>精确含义与说明</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>A</code></td>
+          <td><code>action</code></td>
+          <td><code>[B, H, D]</code></td>
+          <td><strong>已按数据集统计量归一化后</strong>的连续动作块（如 <code>[-1, 1]</code> 或 z-score）。注意：必须<strong>先归一化，再做 DCT</strong>。</td>
+        </tr>
+        <tr>
+          <td><code>A_cont</code></td>
+          <td><code>action_cont</code></td>
+          <td><code>[B, H, D_c]</code></td>
+          <td>平滑连续动作子集（平移 + 旋转 / 关节角），由 <code>action[..., cont_idx]</code> 取出。例如 LIBERO 7D 为 <code>[0,1,2,3,4,5]</code>；双臂 14D 排除左右夹爪维度。</td>
+        </tr>
+        <tr>
+          <td><code>A_grip</code></td>
+          <td><code>action_grip</code></td>
+          <td><code>[B, H, D_g]</code></td>
+          <td>离散夹爪子集，由 <code>action[..., grip_idx]</code> 取出（<code>D_c + D_g = D</code>）。不做 DCT。</td>
+        </tr>
+        <tr>
+          <td><code>C</code></td>
+          <td><code>dct_mat</code></td>
+          <td><code>[H, H]</code></td>
+          <td>正交归一化 Type-II DCT 矩阵，满足 <code>C @ C.T = I_H</code>，作为 buffer 预计算缓存（无学习参数）。</td>
+        </tr>
+        <tr>
+          <td><code>F_coarse</code></td>
+          <td><code>f_coarse</code></td>
+          <td><code>[B, m, D_c]</code></td>
+          <td>粗尺度目标：固定取前 <code>m</code> 阶低频 DCT 系数（<code>u = 0, ..., m-1</code>）。推荐默认：Delta 动作 <code>m=2</code> 或 <code>3</code>（<code>H=16</code>），绝对动作或 <code>H=32</code> 时 <code>m=3</code> 或 <code>4</code>。</td>
+        </tr>
+        <tr>
+          <td><code>A_LP</code></td>
+          <td><code>a_lp</code></td>
+          <td><code>[B, H, D]</code></td>
+          <td>由 <code>F_coarse</code> 经无参解析 IDCT 抬升回时域的平滑粗轨迹（<code>grip_idx</code> 通道全填 <code>0</code>）。</td>
+        </tr>
+        <tr>
+          <td><code>ΔA_fine</code></td>
+          <td><code>delta_a_fine</code></td>
+          <td><code>[B, H, D]</code></td>
+          <td>细尺度目标：全频带时域残差 <code>A - A_LP</code>（对夹爪维度自动退化为真值 <code>A_grip</code>）。</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>2.2 解析正交 DCT-II / IDCT-II 算子（零外部依赖，纯 PyTorch）</h3>
+    <p>定义正交 DCT-II 变换矩阵 <code>C ∈ R^(H × H)</code> 的第 <code>(u, n)</code> 个元素（<code>u, n ∈ {0, 1, ..., H-1}</code>）：</p>
+    <div class="math-block">
+      C[u, n] = α(u) · cos( π · (2n + 1) · u / (2H) )<br>
+      其中：α(0) = sqrt(1 / H)，α(u) = sqrt(2 / H)  (u &gt; 0)
+    </div>
+    <p>取前 <code>m</code> 行构成低频投影矩阵 <code>C_m = C[0:m, :] ∈ R^(m × H)</code>，则全部频谱拆分与抬升运算仅需一次矩阵乘法：</p>
+    <div class="math-block">
+      1. 低频提取 (Decompose):    F_coarse   = einsum("mh, bhd -> bmd", C_m, A_cont)     ∈ R^(B × m × D_c)<br>
+      2. 无参抬升 (Analytic Lift): A_LP_cont  = einsum("mh, bmd -> bhd", C_m, F_coarse)   ∈ R^(B × H × D_c)<br>
+      3. 拼回全维 (Scatter):       A_LP[..., cont_idx] = A_LP_cont ;  A_LP[..., grip_idx] = 0<br>
+      4. 全时域残差 (Residual):    ΔA_fine    = A - A_LP                                  ∈ R^(B × H × D)<br>
+      5. 最终重组 (Reconstruct):   Â          = A_LP(F̂_coarse) + ΔÂ_fine                  ∈ R^(B × H × D)
+    </div>
+    <p>
+      <strong>代数等价说明</strong>：对 <code>F_coarse</code> 补 <code>H - m</code> 个零再左乘 <code>C^T</code> 做完整 IDCT，与直接左乘 <code>C_m^T</code> 在数值上完全恒等，且矩阵乘法更省算力、梯度完全可微。
+    </p>
+
+    <h3>2.3 关键数值工程细节：尺度方差平衡（Scale Normalization）</h3>
+    <div class="callout warn">
+      <strong>Codex 必看：切勿直接对未缩放的 F_coarse 和 ΔA_fine 做同权重 Flow Matching！</strong>
+      <ul>
+        <li>正交 DCT 的能量守恒使得 <code>||F_coarse||² ≈ H · ||mean(A)||²</code>，因此 <code>F_coarse[0]</code> 的幅值大约是时域单步动作的 <code>√H</code> 倍（如 <code>H=16</code> 时约 4 倍）；而细尺度残差 <code>ΔA_fine</code> 的标准差往往只有原动作的 0.2~0.4 倍。</li>
+        <li>若不缩放，Flow Matching 中 <code>x_t = (1 - t)·z + t·x_1</code>（<code>z ~ N(0, I)</code>）的信噪比在粗/细两路严重失衡！</li>
+        <li><strong>标准解法</strong>：在预计算统计脚本中（遍历训练集动作块），分别统计 <code>F_coarse</code> 的逐频率-逐维均值/标准差 <code>(μ_c, σ_c) ∈ R^(m × D_c)</code> 和 <code>ΔA_fine</code> 的逐维标准差 <code>σ_f ∈ R^(D)</code>（对 <code>σ &lt; 1e-4</code> 做 clamp 防除零）。Flow Matching 在<strong>归一化后的</strong> <code>F_coarse_norm = (F_coarse - μ_c) / σ_c</code> 与 <code>ΔA_fine_norm = ΔA_fine / σ_f</code> 空间内进行；推理输出后再反归一化做 IDCT 抬升与重组！</li>
+      </ul>
+    </div>
+
+    <h3>2.4 科学确定截止阶数 m：累积频谱能量占比诊断</h3>
+    <p>Codex 需同时提供一个离线统计脚本，在训练集上计算不同 <code>m ∈ {1, ..., H}</code> 的累积频谱能量比，用于选择与论文作图：</p>
+    <div class="math-block">
+      ρ(m) = ( Σ_{u=0}^{m-1} E[ ||F[u]||_2² ] ) / ( Σ_{u=0}^{H-1} E[ ||F[u]||_2² ] )
+    </div>
+    <p>经验选型锚点：当 <code>ρ(m)</code> 落在 <code>70% ~ 85%</code> 区间时（通常 <code>H=16</code> Delta 动作取 <code>m=2</code> 或 <code>3</code>，绝对动作或 <code>H=32</code> 取 <code>m=3</code> 或 <code>4</code>），粗尺度恰好锁定全局走向且不泄露高频细节。</p>
+  </section>
+
+  <!-- SECTION 3 -->
+  <section id="routing">
+    <h2><span class="sec-num">3</span>尺度间因果掩码与非对称世界-动作路由</h2>
+
+    <h3>3.1 Token 分组定义</h3>
+    <p>设单个 WAM 决策步涉及以下 5 组序列 Token：</p>
+    <ul>
+      <li><code>L</code>：语言指令特征（长度 <code>N_L</code>）；</li>
+      <li><code>V0</code>：当前真实视觉观测 + 本体状态 <code>q0</code>（长度 <code>N_V0</code>）；</li>
+      <li><code>V+</code>：世界模型生成的未来视频/语义隐状态特征（长度 <code>N_Vp</code>）；</li>
+      <li><code>A_c</code>：粗尺度低频意图 Token，由噪声态 <code>F_coarse_t ∈ R^(B × m × D_c)</code> 经线性投影 + 频率位置编码得到（长度 <code>m</code>）；</li>
+      <li><code>A_f</code>：细尺度时域残差 Token，由噪声态 <code>ΔA_fine_t ∈ R^(B × H × D)</code> 经线性投影 + 时间位置编码得到（长度 <code>H</code>）。</li>
+    </ul>
+
+    <h3>3.2 核心 Attention Mask 矩阵（行 = Query，列 = Key/Value）</h3>
+    <p><code>✓</code> 表示允许 Attend（mask=True / 0.0），<code>✗</code> 表示屏蔽（mask=False / -inf）。<strong>模式 M2（推荐主方案）</strong>矩阵如下：</p>
+
+    <table class="mask-table">
+      <thead>
+        <tr>
+          <th>Query \ Key-Value</th>
+          <th>L (语言)</th>
+          <th>V0 (当前真实观测)</th>
+          <th>V+ (未来世界预测)</th>
+          <th>A_c (粗尺度 m tokens)</th>
+          <th>A_f (细尺度 H tokens)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>L (语言)</td>
+          <td class="cell-yes">✓</td>
+          <td class="cell-no">✗</td>
+          <td class="cell-no">✗</td>
+          <td class="cell-no">✗</td>
+          <td class="cell-no">✗</td>
+        </tr>
+        <tr>
+          <td>V0 (当前观测)</td>
+          <td class="cell-yes">✓</td>
+          <td class="cell-yes">✓</td>
+          <td class="cell-no">✗</td>
+          <td class="cell-no">✗</td>
+          <td class="cell-no">✗</td>
+        </tr>
+        <tr>
+          <td>V+ (未来世界流)</td>
+          <td class="cell-yes">✓</td>
+          <td class="cell-yes">✓</td>
+          <td class="cell-yes">✓</td>
+          <td class="cell-opt">可配置 (<code>vp_sees_coarse</code>)</td>
+          <td class="cell-no">✗</td>
+        </tr>
+        <tr>
+          <td><strong>A_c (粗尺度低频意图)</strong></td>
+          <td class="cell-yes">✓</td>
+          <td class="cell-yes">✓</td>
+          <td class="cell-yes">✓ (读未来前瞻)</td>
+          <td class="cell-yes">✓ (尺度内双向)</td>
+          <td class="cell-no">✗ (因果屏蔽细尺度)</td>
+        </tr>
+        <tr>
+          <td><strong>A_f (细尺度时域残差)</strong></td>
+          <td class="cell-yes">✓</td>
+          <td class="cell-yes">✓ (强锚定真实帧)</td>
+          <td class="cell-no">✗ (屏蔽幻觉源*)</td>
+          <td class="cell-yes">✓ (因果读取干净 A_c)</td>
+          <td class="cell-yes">✓ (尺度内双向)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout info">
+      <strong>两个核心路由开关（Config 一键切换，方便消融与跨底座适配）</strong>
+      <ul>
+        <li><strong>开关 1 · <code>world_coarse_coupling</code> &amp; <code>vp_sees_coarse</code>（世界流 <code>V+</code> 与粗尺度 <code>A_c</code> 的耦合方式）</strong>：
+          <ul>
+            <li><code>world_coarse_coupling = "joint"</code>（适配 <code>EasyWAM-MoT-Joint</code> / <code>Cosmos</code> / <code>OpenWAM</code> Joint）：<code>V+</code> 与 <code>A_c</code> 共享同一个扩散时间步 <code>t_c</code> <strong>同步联合去噪</strong>——视频 <code>V+</code> 去噪结束的瞬间，干净的 <code>F̂_c</code> 同步产出（无需额外粗 ODE！）。此时通过布尔开关 <strong><code>vp_sees_coarse: bool</code></strong> 灵活控制 <code>V+ → A_c</code> 是否可见：
+              <ul>
+                <li><code>vp_sees_coarse = False</code>（单向因果，默认更稳）：<code>V+</code> 独立演化，不被动作流梯度/噪声污染；仅 <code>A_c</code> 单向读 <code>V+</code>；</li>
+                <li><code>vp_sees_coarse = True</code>（双向协同）：<code>V+</code> 与 <code>A_c</code> 双向互看，宏观意图与未来视频同步校准。</li>
+              </ul>
+            </li>
+            <li><code>world_coarse_coupling = "idm"</code>（适配 <code>EasyWAM-MoT-IDM</code> / <code>Fast-WAM Optional-IDM</code> / <code>MaskWAM</code>）：视频流先独立完成 <code>V+</code>（此时天然 <code>vp_sees_coarse = False</code>），再串行对 <code>A_c</code> 做轻量短步 ODE。</li>
+          </ul>
+        </li>
+        <li><strong>开关 2 · <code>routing_mode</code>（细尺度 <code>A_f → V+</code> 路由）</strong>：
+          <ul>
+            <li><code>"symmetric_multiscale"</code>（消融 M1）：<code>A_f → V+</code> 为 <code>✓</code>；</li>
+            <li><code>"asymmetric_hard"</code>（主方案 M2/M3）：<code>A_f → V+</code> 严格为 <code>✗</code>（彻底隔离 <code>V+</code> 幻觉）；</li>
+            <li><code>"asymmetric_gated"</code>（变体 M2-Gate）：对 <code>A_f → V+</code> 注意力乘以可学习门控 <code>sigmoid(g_init)</code>（初值 <code>-2.0</code>）。</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <h3>3.3 两段流程 + 干净前缀缓存每层 KV（<code>t_2 = 1.0</code>，后 <code>H</code> 个用 <code>t_f</code>）</h3>
+    <p>
+      无论底座采用 <code>joint</code>（<code>V+</code> 与 <code>F_c</code> 同步去噪）还是 <code>idm</code>（先 <code>V+</code> 后 <code>F_c</code>），Stage 1 完成后均采用与 <code>Fast-WAM / Wan2.2</code> 缓存干净首帧 <code>V0</code> <strong>完全同构</strong>的逐层 KV 注入机制将干净 <code>F_c</code> 注入 Stage 2（<strong>全程共用同一个 Action DiT，无需新建 Transformer</strong>）：
+    </p>
+
+    <div class="arch-diagram">Step A · Stage 1 (两种底座模式 Config 切换):
+  [joint 模式] V+(t_c) 与 F_c(t_c) 共享时间步 t_c 同步去噪 (V+ 是否看 F_c 由 vp_sees_coarse 控制)
+               ──► 推理 1 次联合 ODE 同时产出干净 V+ 与 F̂_c；训练 1 次联合前向同时算 L_world + L_coarse！
+  [idm  模式]  视频主干先产出 KV(L, V0, V+) ──► Action DiT 对 m 个 F_c token 跑短步 ODE 得 F̂_c
+
+Step B · 关键桥梁 encode_coarse_kv (每次决策只跑 1 次！仅 m=2~3 个 token，耗时 &lt; 0.3ms):
+  干净/扰动/预测 F̃_c [B, m, D_c] (固定零噪声时间步 t_2 = 1.0！)
+      ├──► 共用 Action DiT Layer 1 (看 L, V0，严格屏蔽 V+) ──► 缓存 (K_2^(1), V_2^(1))
+      ├──► 共用 Action DiT Layer 2 (看 L, V0，严格屏蔽 V+) ──► 缓存 (K_2^(2), V_2^(2))
+      ...
+      └──► 共用 Action DiT Layer L (看 L, V0，严格屏蔽 V+) ──► 缓存 (K_2^(L), V_2^(L))
+  同步无参解析抬升: A_LP = Lift(denorm(F̃_c)) ∈ R^(B × H × D)
+
+Step C · Stage 2 细尺度去噪 (V+ 彻底退场！不碰视频主干，仅 Action DiT 跑 H 个细 token):
+  输入仅 H 个细 token: cat([ΔA_f(t_f), A_LP]) [B, H, 2D] (独立噪声时间步 t_f)
+      └──► 共用 Action DiT Layer l (l = 1..L):
+             Query_H  Attend  [ KV_L^(l), KV_V0^(l), KV_2^(l), KV_H^(l) ]   (严格屏蔽 V+！)
+      └──► 输出速度场 v_f [B, H, D] ──► 积分得 ΔÂ_f ──► 最终动作 Â = A_LP + ΔÂ_f</div>
+
+    <div class="callout info">
+      <strong>与逐 Token 时间步（Per-Token AdaLN）的等价说明</strong>
+      若目标底座（如部分 Diffusion Forcing / Wan2.2 I2V 实现）原生支持每个 Token 传入独立时间步 <code>t_seq = [1.0, ..., 1.0, t_f, ..., t_f]</code>，则将 <code>[x_cond, x_fine]</code> 拼接后加块因果掩码 <code>self_mask[:m, m:] = False</code>，在数学上与上述 <code>encode_coarse_kv(t_2=1.0)</code> 完全等价；但在推理多步 ODE 中，<strong>显式缓存 <code>KV_2^(1..L)</code></strong> 无需重复计算前 <code>m</code> 个 token，工程更干净、速度更快。
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h4>训练阶段（<code>joint</code> 模式仅需 1 次视频联合前向 + 1 次轻量细分支！）</h4>
+        <ol>
+          <li><strong>前向 1（Stage 1）</strong>：在 <code>joint</code> 模式下，<code>V+(t_c)</code> 与 <code>F_c(t_c)</code> 共享 <code>t_c</code> 同步前向一次，同时得到 <code>L_world</code>、<code>L_coarse</code>、缓存 <code>KV(L, V0)</code> 以及粗速度场 <code>v_c_pred</code>（<code>idm</code> 模式则分步先得 <code>KV(L, V0, V+)</code> 再算 <code>L_coarse</code>）；</li>
+          <li><strong>按样本随机采样 Stage 2 粗条件 <code>F̃_c</code></strong>：每个样本按概率分布 <code>(p_tf, p_pert, p_pred)</code> 从三种策略中随机抽一种（策略 3 用 <code>one_step</code> 时<strong>零额外前向</strong>，直接由 <code>v_c_pred</code> 一步算出 <code>F̂_c^(1-step)</code>！），解析抬升得 <code>Ã_LP</code>；</li>
+          <li><strong>Bridge</strong>：将 <code>F̃_c</code> 以固定 <code>t_2 = 1.0</code> 过 1 次轻量 Action DiT（屏蔽 <code>V+</code>）缓存每层 <code>KV_2^(1..L)</code>；</li>
+          <li><strong>前向 2（Stage 2）</strong>：采样 <code>t_f ~ U(0, 1)</code>，Action DiT 仅读 <code>KV(L, V0) + KV_2</code>（屏蔽 <code>V+</code>），算 <code>L_fine</code>。</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h4>推理阶段（视频主干 1 次 + 1 次 KV_2 缓存 + 轻量细 ODE）</h4>
+        <ol>
+          <li><strong>Stage 1</strong>：<code>joint</code> 模式下视频 <code>V+</code> 与 <code>m</code> 个 <code>F_c</code> 同步跑 1 次联合 ODE，结束即同时得到 <code>KV(L, V0)</code> 与干净 <code>F̂_c</code>（<code>idm</code> 模式则先跑完 <code>V+</code> 再对 <code>m</code> 个 <code>F_c</code> 跑 5 步轻量 ODE）；</li>
+          <li><strong>Bridge（仅跑 1 次）</strong>：将干净 <code>F̂_c</code> 以 <code>t_2 = 1.0</code> 过 1 次 Action DiT 缓存 <code>KV_2^(1..L)</code>，并解析抬升得 <code>Â_LP</code>；</li>
+          <li><strong>Stage 2（细 ODE）</strong>：彻底不碰视频主干，复用 <code>KV(L, V0) + KV_2</code>（屏蔽 <code>V+</code>），仅对 <code>H</code> 个细 token 跑 <code>N_f</code> 步（5~10 步 Euler）得 <code>ΔÂ_f</code>；</li>
+          <li>反归一化输出最终动作：<code>Â = Â_LP + ΔÂ_f</code>。</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4 -->
+  <section id="perturbation">
+    <h2><span class="sec-num">4</span>Stage 2 的三种粗条件训练策略与随机混合损失</h2>
+
+    <p>
+      Stage 2（细尺度残差流）在训练期需要一个已定型的粗尺度条件 <code>F̃_coarse_norm</code>。为兼顾<strong>训练效率（每步仅跑 1 次 Stage 2 前向）</strong>与<strong>完整消融对比</strong>，本方案对 batch 内每个样本按概率分布 <code>(p_tf, p_pert, p_pred)</code>（满足 <code>p_tf + p_pert + p_pred = 1</code>）从以下 <strong>3 种策略</strong>中随机采样：
+    </p>
+
+    <h3>4.1 三种训练策略对比与精确定义</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>策略编号 &amp; 标识</th>
+          <th>粗条件 <code>F̃_coarse_norm</code> 来源</th>
+          <th>额外训练开销</th>
+          <th>核心特性与科学定位</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>策略 1：教师强制</strong><br><code>teacher_forcing</code><br>(概率 <code>p_tf</code>)</td>
+          <td>直接取真值低频系数：<br><code>F̃_c = F_c_gt.detach()</code></td>
+          <td><strong>0</strong></td>
+          <td>最干净的对照组基线。收敛最快，但细尺度从未见过“歪掉的粗草图”，推理期若 <code>V+</code> 幻觉导致 <code>F̂_c</code> 偏移，可能纠偏不足。</td>
+        </tr>
+        <tr>
+          <td><strong>策略 2：教师强制 + 扰动</strong><br><code>tf_perturbed</code><br>(概率 <code>p_pert</code>)</td>
+          <td>在归一化真值上注入高斯偏移与可选置零：<br><code>F̃_c = (F_c_gt + ε) · (1 - mask_drop)</code><br>（<code>ε ~ N(0, σ_pert²I)</code>）</td>
+          <td><strong>0</strong></td>
+          <td>显式模拟任意幅度的 <code>V+</code> 位置幻觉与目标 OOD 移位；强迫细尺度盯着 <code>V0</code> 把歪草图拉回真值 <code>A</code>，可控抗偏移半径 <code>σ_pert</code>。</td>
+        </tr>
+        <tr>
+          <td><strong>策略 3：真实预测的 <code>DCT(A)</code></strong><br><code>predicted_coarse</code><br>(概率 <code>p_pred</code>)</td>
+          <td>支持两种估计器（<code>pred_estimator</code>）：<br>
+            <strong>① <code>"one_step"</code>（默认，推荐！）</strong>：直接白嫖前向 1 已算出的速度场 <code>v_c_pred</code> 做 Rectified Flow 一步终点估计：<br>
+            <code>F̂_c^(1-step) = stopgrad(F_c(t_c) + (1 - t_c) · v_c_pred)</code><br>
+            <em>（仅对 <code>t_c ≥ pred_min_tc</code> 生效，过噪样本自动回退；并做 clamp）</em><br>
+            <strong>② <code>"ode"</code>（仅适用于 <code>idm</code> 模式）</strong>：在 <code>no_grad</code> 下对 <code>m</code> 个粗 token 跑 4 步短 ODE。
+          </td>
+          <td><strong><code>one_step</code> 为 0 开销！</strong><br>（<code>joint</code> 与 <code>idm</code> 模式均适用）</td>
+          <td><strong>训练-推理分布零偏移（Zero Exposure Bias）</strong>！在 <code>joint</code> 模式下也无需多跑视频 DiT，直接把当前模型 + <code>V+</code> 的<strong>真实误差分布</strong>暴露给 Stage 2 学习纠偏！</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>4.2 三种策略统一的自洽目标恒等式与随机混合损失</h3>
+    <p>无论样本被抽中哪一种策略得到 <code>F̃_coarse_norm</code>（均严格 <code>detach()</code>），都执行同一套自洽抬升与残差重算公式，<strong>每步训练只需跑 1 次 Stage 2 前向</strong>，期望上即等价于按概率加权的多策略混合损失：</p>
+    <div class="math-block">
+      1. 统一抬升与自洽残差目标（严格保证 Ã_LP + ΔÃ_fine ≡ A！）：<br>
+         F̃_coarse     = F̃_coarse_norm · σ_c + μ_c<br>
+         Ã_LP         = Lift(F̃_coarse)     ∈ R^(B × H × D)<br>
+         ΔÃ_fine      = A - Ã_LP<br>
+         ΔÃ_fine_norm = ΔÃ_fine / σ_f<br><br>
+      2. Bridge + Stage 2 速度场损失（按样本随机抽样，单次前向即实现期望加权 Σ_s p_s · L_fine^(s)）：<br>
+         KV_2     = EncodeCoarseKV(F̃_coarse_norm, t_2 = 1.0 | L, V0)     [严格屏蔽 V+]<br>
+         L_coarse = E_{t_c, z_c} [ || v_θ^coarse(F_c(t_c), t_c | L, V0, V+)  -  (F_coarse_norm - z_c) ||_2² ]<br>
+         E[L_fine]= p_tf · L_fine^(tf)  +  p_pert · L_fine^(pert)  +  p_pred · L_fine^(pred)<br><br>
+      3. 总训练损失（joint 模式下仅 1 次视频前向 + 1 次轻量细动作前向即可全部算完！）：<br>
+         L_total  = L_world  +  λ_c · L_coarse  +  λ_f · L_fine<br>
+         (推荐默认: λ_c = 1.0, λ_f = 1.0, grip_loss_weight = 1.5；常见配比示例见第 6 节消融表)
+    </div>
+
+    <div class="callout good">
+      <strong>为什么 <code>one_step</code> 终点估计在 Rectified Flow 中完全成立？</strong>
+      <ul>
+        <li>在 Rectified Flow 中，线性插值路径为 <code>x_t = (1 - t)·z + t·x_1</code>，真实速度场为 <code>u = x_1 - z</code>，因此代数上恒有 <code>x_t + (1 - t)·u ≡ x_1</code>！</li>
+        <li>当 <code>t_c</code> 不会太接近 0（如设 <code>pred_min_tc = 0.3</code>）时，<code>F_c(t_c) + (1 - t_c)·v_c_pred</code> 天然是一份带真实预测误差的粗 DCT 估计：<code>t_c</code> 越接近 1 越准，<code>t_c</code> 居中时误差略大——<strong>正好自动构成一个从轻度误差到中度误差的课程分布，且额外计算量为绝对的 0！</strong></li>
+        <li><strong>预热保护</strong>：设置 <code>pred_warmup_steps</code>（如前 10%~20% 步），预热期内自动将 <code>p_pred</code> 的权重并入 <code>tf_perturbed</code> / <code>teacher_forcing</code>，防止早期未收敛的 <code>v_c_pred</code> 污染 Stage 2。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SECTION 5 -->
+  <section id="code">
+    <h2><span class="sec-num">5</span>Codex 直接可用的 PyTorch 代码蓝图</h2>
+
+    <p>
+      以下代码为<strong>完整可运行的核心模块参考实现</strong>。Codex 在接入具体 WAM 仓库（如 <code>Fast-WAM</code> / <code>ST-WAM</code> / <code>Cosmos Policy</code>）时，应保持以下类接口、张量形状断言与数值归一化逻辑不变，仅需将 <code>backbone_kv</code> 与具体底座的 Transformer Block 对接。
+    </p>
+
+    <h3>5.1 配置项与频谱分解器（<code>spectral_decomposer.py</code>）</h3>
+<pre><code>from dataclasses import dataclass, field
+from typing import List, Optional, Tuple
+import math
+import torch
+import torch.nn as nn
+
+
+@dataclass
+class SpecFlowConfig:
+    horizon: int = 16                         # Action chunk length H
+    action_dim: int = 7                       # Total action dim D
+    cont_idx: List[int] = field(default_factory=lambda: [0, 1, 2, 3, 4, 5])
+    grip_idx: List[int] = field(default_factory=lambda: [6])
+    num_low_freq: int = 2                     # Fixed DCT cutoff m (u = 0..m-1)
+    hidden_dim: int = 1024                    # Action expert hidden size
+
+    # World-Coarse coupling (adapts to MoT-Joint vs MoT-IDM backbones):
+    #   "joint": V+ and F_coarse co-denoise at shared timestep t_c (1 joint ODE at inference!)
+    #   "idm"  : V+ finishes first, then F_coarse denoises conditioned on cached V+
+    world_coarse_coupling: str = "joint"
+    # Configurable toggle (only active when world_coarse_coupling == "joint"):
+    #   False = unidirectional (V+ ignores F_coarse; only F_coarse reads V+)
+    #   True  = bidirectional  (V+ and F_coarse mutually attend at every layer)
+    vp_sees_coarse: bool = False
+
+    # Fine-stage routing ablation mode (controls A_f -> V+):
+    #   "baseline" | "symmetric_multiscale" | "asymmetric_hard" | "asymmetric_gated"
+    routing_mode: str = "asymmetric_hard"
+
+    # Per-sample stochastic mixture probs for Stage-2 coarse condition (sum to 1.0):
+    #   E[L_fine] = p_tf * L_fine^(tf) + p_pert * L_fine^(pert) + p_pred * L_fine^(pred)
+    #   Examples:
+    #     Pure Strategy 1 (TF)         : (1.0, 0.0, 0.0)
+    #     Pure Strategy 2 (TF+Pert)    : (0.5, 0.5, 0.0)
+    #     Mixed Strategy 2+3 (Joint)   : (0.2, 0.3, 0.5)
+    p_tf: float = 0.2
+    p_pert: float = 0.3
+    p_pred: float = 0.5
+
+    # Strategy 2 ("tf_perturbed") params
+    sigma_pert: float = 0.25                  # Std of Gaussian shift in normalized F_coarse space
+    p_drop_coarse: float = 0.1                # Prob of zeroing out F_coarse condition (within pert branch)
+
+    # Strategy 3 ("predicted_coarse") params
+    #   "one_step": ZERO extra forward pass! F_hat_c = stopgrad(F_c(t_c) + (1 - t_c) * v_c_pred)
+    #   "ode"     : Multi-step no_grad ODE on m tokens (only recommended when world_coarse_coupling == "idm")
+    pred_estimator: str = "one_step"
+    pred_warmup_steps: int = 2000             # Before warmup, p_pred mass falls back to pert/tf
+    pred_min_tc: float = 0.3                  # Min t_c for valid one_step estimate (too noisy below this)
+    pred_clamp_val: float = 5.0               # Clamp normalized predicted F_coarse for stability
+    train_ode_steps_coarse: int = 4           # Only used when pred_estimator == "ode"
+
+    # Loss & inference ODE steps
+    lambda_coarse: float = 1.0
+    lambda_fine: float = 1.0
+    grip_loss_weight: float = 1.5
+    num_ode_steps_coarse: int = 5             # Used in "idm" mode (in "joint" mode, follows video ODE steps)
+    num_ode_steps_fine: int = 10
+
+
+class SpectralDecomposer(nn.Module):
+    """Parameter-free orthonormal DCT-II / IDCT-II spectral decomposition & lifting."""
+
+    def __init__(self, horizon: int, action_dim: int, cont_idx: List[int], grip_idx: List[int], num_low_freq: int):
+        super().__init__()
+        assert 1 <= num_low_freq < horizon, f"num_low_freq={num_low_freq} must be in [1, {horizon - 1}]"
+        assert sorted(cont_idx + grip_idx) == list(range(action_dim)), "cont_idx + grip_idx must partition action_dim"
+
+        self.H = horizon
+        self.D = action_dim
+        self.m = num_low_freq
+        self.register_buffer("cont_idx", torch.tensor(cont_idx, dtype=torch.long), persistent=False)
+        self.register_buffer("grip_idx", torch.tensor(grip_idx, dtype=torch.long), persistent=False)
+
+        # Build orthonormal Type-II DCT matrix C of shape [H, H], C @ C.T == I_H
+        n = torch.arange(horizon, dtype=torch.float64)
+        u = torch.arange(horizon, dtype=torch.float64).unsqueeze(1)  # [H, 1]
+        C = torch.cos(math.pi * (2.0 * n + 1.0) * u / (2.0 * horizon))
+        scale = torch.full((horizon, 1), math.sqrt(2.0 / horizon), dtype=torch.float64)
+        scale[0, 0] = math.sqrt(1.0 / horizon)
+        C = (C * scale).to(torch.float32)
+
+        self.register_buffer("dct_mat", C, persistent=False)          # [H, H]
+        self.register_buffer("dct_low", C[:num_low_freq], persistent=False)  # [m, H]
+
+        # Scale normalization stats (populated via fit_stats() on training set)
+        D_c = len(cont_idx)
+        self.register_buffer("coarse_mean", torch.zeros(num_low_freq, D_c))
+        self.register_buffer("coarse_std", torch.ones(num_low_freq, D_c))
+        self.register_buffer("fine_std", torch.ones(action_dim))
+
+    @torch.no_grad()
+    def fit_stats(self, actions_all: torch.Tensor, eps: float = 1e-4) -> dict:
+        """Compute coarse/fine scale stats and cumulative spectral energy curve on training chunks [N, H, D]."""
+        f_coarse, a_lp, delta_fine = self.decompose(actions_all)
+        self.coarse_mean.copy_(f_coarse.mean(dim=0))
+        self.coarse_std.copy_(f_coarse.std(dim=0).clamp(min=eps))
+        self.fine_std.copy_(delta_fine.reshape(-1, self.D).std(dim=0).clamp(min=eps))
+
+        # Full spectrum energy curve rho(m) for paper diagnostics
+        a_cont = actions_all.index_select(-1, self.cont_idx)          # [N, H, D_c]
+        f_full = torch.einsum("uh,nhd->nud", self.dct_mat, a_cont)    # [N, H, D_c]
+        energy_per_u = (f_full ** 2).sum(dim=-1).mean(dim=0)          # [H]
+        cum_energy_ratio = torch.cumsum(energy_per_u, dim=0) / energy_per_u.sum().clamp(min=1e-12)
+        return {"cum_energy_ratio": cum_energy_ratio, "rho_m": float(cum_energy_ratio[self.m - 1])}
+
+    def decompose(self, action: torch.Tensor) -> Tuple[torch.Tensor, torch.Tensor, torch.Tensor]:
+        """
+        Args:
+            action: [B, H, D] normalized action chunk
+        Returns:
+            f_coarse:   [B, m, D_c] fixed low-frequency DCT coefficients (u = 0..m-1)
+            a_lp:       [B, H, D]   smooth low-pass trajectory (0 on grip_idx)
+            delta_fine: [B, H, D]   full-band time-domain residual (action - a_lp)
+        """
+        a_cont = action.index_select(-1, self.cont_idx)                       # [B, H, D_c]
+        f_coarse = torch.einsum("mh,bhd->bmd", self.dct_low.to(action.dtype), a_cont)
+        a_lp = self.lift(f_coarse)
+        delta_fine = action - a_lp
+        return f_coarse, a_lp, delta_fine
+
+    def lift(self, f_coarse: torch.Tensor) -> torch.Tensor:
+        """Analytic zero-padded IDCT lift: [B, m, D_c] -> [B, H, D] (grip channels = 0)."""
+        B = f_coarse.shape[0]
+        a_lp_cont = torch.einsum("mh,bmd->bhd", self.dct_low.to(f_coarse.dtype), f_coarse)
+        a_lp = torch.zeros(B, self.H, self.D, device=f_coarse.device, dtype=f_coarse.dtype)
+        a_lp.index_copy_(-1, self.cont_idx, a_lp_cont)
+        return a_lp
+
+    def norm_coarse(self, f_coarse: torch.Tensor) -> torch.Tensor:
+        return (f_coarse - self.coarse_mean.to(f_coarse.dtype)) / self.coarse_std.to(f_coarse.dtype)
+
+    def denorm_coarse(self, f_coarse_norm: torch.Tensor) -> torch.Tensor:
+        return f_coarse_norm * self.coarse_std.to(f_coarse_norm.dtype) + self.coarse_mean.to(f_coarse_norm.dtype)
+
+    def norm_fine(self, delta_fine: torch.Tensor) -> torch.Tensor:
+        return delta_fine / self.fine_std.to(delta_fine.dtype)
+
+    def denorm_fine(self, delta_fine_norm: torch.Tensor) -> torch.Tensor:
+        return delta_fine_norm * self.fine_std.to(delta_fine_norm.dtype)
+
+    def reconstruct(self, f_coarse_norm: torch.Tensor, delta_fine_norm: torch.Tensor) -> torch.Tensor:
+        f_coarse = self.denorm_coarse(f_coarse_norm)
+        a_lp = self.lift(f_coarse)
+        delta_fine = self.denorm_fine(delta_fine_norm)
+        return a_lp + delta_fine
+</code></pre>
+
+    <h3>5.2 非对称跨模态注意力掩码构造器（<code>attention_masks.py</code>）</h3>
+<pre><code>def build_joint_stage1_mask(
+    n_lang: int,
+    n_v0: int,
+    n_vp: int,
+    m: int,
+    vp_sees_coarse: bool,
+    device: torch.device,
+) -> torch.Tensor:
+    """
+    Build 2D block attention mask [N_tot, N_tot] for Stage 1 in MoT-Joint mode
+    over sequence [L, V0, V+, A_c]. True = visible, False = masked (-inf).
+    """
+    s_l = slice(0, n_lang)
+    s_v0 = slice(n_lang, n_lang + n_v0)
+    s_vp = slice(n_lang + n_v0, n_lang + n_v0 + n_vp)
+    s_ac = slice(n_lang + n_v0 + n_vp, n_lang + n_v0 + n_vp + m)
+
+    N = n_lang + n_v0 + n_vp + m
+    mask = torch.zeros(N, N, dtype=torch.bool, device=device)
+
+    mask[s_l, s_l] = True                                    # L -> L
+    mask[s_v0, s_l] = True;  mask[s_v0, s_v0] = True         # V0 -> L, V0
+    mask[s_vp, s_l] = True;  mask[s_vp, s_v0] = True;  mask[s_vp, s_vp] = True
+    if vp_sees_coarse:
+        mask[s_vp, s_ac] = True                              # Configurable: V+ -> A_c (optional!)
+
+    mask[s_ac, s_l] = True;  mask[s_ac, s_v0] = True;  mask[s_ac, s_vp] = True;  mask[s_ac, s_ac] = True
+    return mask
+
+
+def build_stage_cross_attn_mask(
+    n_lang: int,
+    n_v0: int,
+    n_vp: int,
+    stage: str,
+    routing_mode: str,
+    device: torch.device,
+) -> torch.Tensor:
+    """
+    Build boolean context visibility mask [1, N_ctx] for Action Expert attending to [L, V0, V+].
+    True = visible (allowed), False = masked out (-inf).
+    """
+    n_ctx = n_lang + n_v0 + n_vp
+    allow = torch.ones(n_ctx, dtype=torch.bool, device=device)
+
+    if stage == "coarse":
+        # Coarse intent always sees L, V0, and V+ (world foresight)
+        return allow.unsqueeze(0)
+
+    if stage == "fine":
+        if routing_mode == "asymmetric_hard":
+            # Strictly block V+ for both encode_coarse_kv and fine execution
+            allow[n_lang + n_v0:] = False
+        elif routing_mode in ("symmetric_multiscale", "asymmetric_gated"):
+            # Visible in mask (asymmetric_gated applies learnable scalar gate to V+ values/attn)
+            pass
+        else:
+            raise ValueError(f"Unknown routing_mode: {routing_mode}")
+        return allow.unsqueeze(0)
+
+    raise ValueError(f"stage must be 'coarse' or 'fine', got {stage}")
+</code></pre>
+
+    <h3>5.3 两尺度因果 Action Expert（<code>joint/idm</code> 双模式 + <code>t_2=1.0</code> 缓存 <code>KV_2</code> + 零开销 1-step 混合策略）</h3>
+<pre><code>class SpecFlowActionExpert(nn.Module):
+    """
+    Two-stage scale-causal continuous Flow Matching head for WAM.
+    Reuses the backbone's EXISTING Action DiT blocks (no new Transformer needed!):
+      - Stage 1 : Coarse low-freq DCT flow (m tokens, t_c, sees L, V0, V+)
+                  * "joint" mode: co-denoises with V+(t_c) at shared t_c (V+->A_c controlled by vp_sees_coarse)
+                  * "idm"   mode: denoises conditioned on cached clean V+
+      - Bridge  : Clean coarse prefix passes ONCE at t_2 = 1.0 -> caches per-layer KV_2^(1..L) (masks V+)
+      - Stage 2 : Fine time-domain residual flow (H tokens, t_f, sees L, V0, cached KV_2; masks V+)
+    """
+
+    def __init__(self, cfg: SpecFlowConfig, dit_blocks: nn.ModuleList):
+        super().__init__()
+        assert abs(cfg.p_tf + cfg.p_pert + cfg.p_pred - 1.0) < 1e-6, "p_tf + p_pert + p_pred must equal 1.0"
+        self.cfg = cfg
+        self.decomposer = SpectralDecomposer(
+            cfg.horizon, cfg.action_dim, cfg.cont_idx, cfg.grip_idx, cfg.num_low_freq
+        )
+        D_c = len(cfg.cont_idx)
+        H, D, C = cfg.horizon, cfg.action_dim, cfg.hidden_dim
+
+        # Lightweight linear projections & positional embeddings (shared DiT backbone!)
+        self.coarse_in = nn.Linear(D_c, C)
+        self.coarse_pos = nn.Parameter(torch.randn(1, cfg.num_low_freq, C) * 0.02)
+        self.coarse_out = nn.Linear(C, D_c)
+
+        # Clean coarse prefix projection used in encode_coarse_kv (at fixed t_2 = 1.0)
+        self.coarse_cond_proj = nn.Linear(D_c, C)
+
+        # Fine branch receives noisy delta_a_fine AND lifted coarse trajectory a_lp (pointwise aligned!)
+        self.fine_in = nn.Linear(D + D, C)       # concat([delta_a_fine_t, a_lp_cond]) -> C
+        self.fine_pos = nn.Parameter(torch.randn(1, H, C) * 0.02)
+        self.fine_out = nn.Linear(C, D)
+
+        self.time_embed = TimestepEmbedder(C)     # Reuse backbone's sinusoidal + MLP timestep embedder
+        self.blocks = dit_blocks                  # Shared existing Action DiT blocks
+
+        if cfg.routing_mode == "asymmetric_gated":
+            self.vp_gate_logit = nn.Parameter(torch.tensor(-2.0))  # sigmoid(-2.0) ≈ 0.12
+
+    def _forward_coarse_vel(self, f_c_t: torch.Tensor, t_c: torch.Tensor, ctx_kv: dict) -> torch.Tensor:
+        """Stage 1 velocity prediction in 'idm' mode (m tokens attending to cached L, V0, V+)."""
+        x = self.coarse_in(f_c_t) + self.coarse_pos                   # [B, m, C]
+        t_emb = self.time_embed(t_c)                                  # [B, C]
+        ctx_mask = build_stage_cross_attn_mask(
+            ctx_kv["n_lang"], ctx_kv["n_v0"], ctx_kv["n_vp"],
+            stage="coarse", routing_mode=self.cfg.routing_mode, device=x.device
+        )
+        for blk in self.blocks:
+            x = blk(x, t_emb=t_emb, ctx_kv=ctx_kv, ctx_mask=ctx_mask)
+        return self.coarse_out(x)                                     # [B, m, D_c]
+
+    @torch.no_grad()
+    def _sample_coarse_norm_idm(self, ctx_kv: dict, num_steps: int) -> torch.Tensor:
+        """Run Stage 1 Euler ODE on m tokens in 'idm' mode."""
+        B = ctx_kv["batch_size"]
+        device, dtype = ctx_kv["device"], ctx_kv["dtype"]
+        D_c = len(self.cfg.cont_idx)
+
+        f_c = torch.randn(B, self.cfg.num_low_freq, D_c, device=device, dtype=dtype)
+        dt_c = 1.0 / num_steps
+        for i in range(num_steps):
+            t = torch.full((B,), i * dt_c, device=device, dtype=dtype)
+            f_c = f_c + dt_c * self._forward_coarse_vel(f_c, t, ctx_kv)
+        return f_c                                                    # [B, m, D_c] (normalized)
+
+    def encode_coarse_kv(self, f_c_cond_norm: torch.Tensor, ctx_kv: dict) -> List[Tuple[torch.Tensor, torch.Tensor]]:
+        """
+        Bridge step (run ONCE per forward/rollout!):
+        Pass clean/perturbed/predicted coarse DCT tokens through shared Action DiT
+        at FIXED zero-noise timestep t_2 = 1.0, caching per-layer (K_2^(l), V_2^(l)).
+        CRITICAL: Masks V+ in asymmetric_hard mode so V+ cannot bypass the m x D_c DCT bottleneck!
+        """
+        B, device, dtype = f_c_cond_norm.shape[0], f_c_cond_norm.device, f_c_cond_norm.dtype
+        x_cond = self.coarse_cond_proj(f_c_cond_norm) + self.coarse_pos     # [B, m, C]
+        t_clean = torch.ones(B, device=device, dtype=dtype)                 # t_2 = 1.0 (zero noise!)
+        t_emb_clean = self.time_embed(t_clean)                              # [B, C]
+
+        ctx_mask = build_stage_cross_attn_mask(
+            ctx_kv["n_lang"], ctx_kv["n_v0"], ctx_kv["n_vp"],
+            stage="fine", routing_mode=self.cfg.routing_mode, device=device
+        )
+        vp_scale = torch.sigmoid(self.vp_gate_logit) if self.cfg.routing_mode == "asymmetric_gated" else None
+
+        coarse_kv_cache: List[Tuple[torch.Tensor, torch.Tensor]] = []
+        for blk in self.blocks:
+            x_cond, kv_2_layer = blk(
+                x_cond, t_emb=t_emb_clean, ctx_kv=ctx_kv, ctx_mask=ctx_mask,
+                vp_scale=vp_scale, return_self_kv=True
+            )
+            coarse_kv_cache.append(kv_2_layer)
+        return coarse_kv_cache                                        # Len = num_layers, each [B, nH, m, dH]
+
+    def _forward_fine_vel(
+        self,
+        delta_f_t: torch.Tensor,
+        t_f: torch.Tensor,
+        a_lp_cond: torch.Tensor,
+        coarse_kv_cache: List[Tuple[torch.Tensor, torch.Tensor]],
+        ctx_kv: dict,
+    ) -> torch.Tensor:
+        """
+        Stage 2 velocity prediction on ONLY the H fine tokens (at timestep t_f).
+        Each DiT layer l attends to cached [KV_L^(l), KV_V0^(l), KV_2^(l), KV_H^(l)] (V+ masked!).
+        """
+        x_fine = self.fine_in(torch.cat([delta_f_t, a_lp_cond], dim=-1)) + self.fine_pos   # [B, H, C]
+        t_emb = self.time_embed(t_f)                                                       # [B, C]
+
+        ctx_mask = build_stage_cross_attn_mask(
+            ctx_kv["n_lang"], ctx_kv["n_v0"], ctx_kv["n_vp"],
+            stage="fine", routing_mode=self.cfg.routing_mode, device=x_fine.device
+        )
+        vp_scale = torch.sigmoid(self.vp_gate_logit) if self.cfg.routing_mode == "asymmetric_gated" else None
+
+        for blk, kv_2_layer in zip(self.blocks, coarse_kv_cache):
+            x_fine = blk(
+                x_fine, t_emb=t_emb, ctx_kv=ctx_kv, ctx_mask=ctx_mask,
+                prefix_kv=kv_2_layer, vp_scale=vp_scale
+            )
+        return self.fine_out(x_fine)                                  # [B, H, D]
+
+    def _sample_stage2_coarse_cond_mixture(
+        self,
+        f_c_gt_norm: torch.Tensor,
+        f_c_t: torch.Tensor,
+        t_c: torch.Tensor,
+        v_c_pred: torch.Tensor,
+        ctx_kv: dict,
+        global_step: int,
+    ) -> torch.Tensor:
+        """
+        Per-sample stochastic selection across the 3 strategies (1 forward pass -> E[L_fine] = sum_s p_s L_s):
+          1. teacher_forcing  (prob p_tf)   : clean GT F_c
+          2. tf_perturbed     (prob p_pert) : GT F_c + Gaussian shift + optional drop
+          3. predicted_coarse (prob p_pred) : ZERO-COST 1-step endpoint estimate F_c(t_c) + (1 - t_c) * v_c_pred
+                                              (or optional short ODE in 'idm' mode)
+        """
+        B, device, dtype = f_c_gt_norm.shape[0], f_c_gt_norm.device, f_c_gt_norm.dtype
+        f_tf = f_c_gt_norm.detach()
+
+        # Candidate 2: Perturbed GT
+        f_pert = f_tf + torch.randn_like(f_tf) * self.cfg.sigma_pert
+        drop_mask = (torch.rand(B, 1, 1, device=device) < self.cfg.p_drop_coarse).to(dtype)
+        f_pert = f_pert * (1.0 - drop_mask)
+
+        # Effective mixture probabilities (before pred_warmup_steps, shift p_pred mass to pert/tf)
+        p_tf, p_pert, p_pred = self.cfg.p_tf, self.cfg.p_pert, self.cfg.p_pred
+        if global_step < self.cfg.pred_warmup_steps and p_pred > 0.0:
+            if p_pert > 0.0:
+                p_pert = p_pert + p_pred
+            else:
+                p_tf = p_tf + p_pred
+            p_pred = 0.0
+
+        # Candidate 3: Real predicted DCT(A)
+        if p_pred > 0.0:
+            if self.cfg.pred_estimator == "one_step":
+                # ZERO extra forward pass! Exact Rectified Flow identity: x_t + (1 - t) * u == x_1
+                f_pred = (f_c_t + (1.0 - t_c[:, None, None]) * v_c_pred).detach()
+                f_pred = f_pred.clamp(-self.cfg.pred_clamp_val, self.cfg.pred_clamp_val)
+                # Guard: for ultra-noisy samples (t_c < pred_min_tc), fall back to f_pert / f_tf
+                valid_tc = (t_c >= self.cfg.pred_min_tc).view(B, 1, 1)
+                fallback = f_pert if self.cfg.p_pert > 0.0 else f_tf
+                f_pred = torch.where(valid_tc, f_pred, fallback)
+            elif self.cfg.pred_estimator == "ode":
+                assert self.cfg.world_coarse_coupling == "idm", "ODE estimator only recommended in 'idm' mode"
+                was_training = self.training
+                self.eval()
+                f_pred = self._sample_coarse_norm_idm(ctx_kv, num_steps=self.cfg.train_ode_steps_coarse)
+                if was_training:
+                    self.train()
+                f_pred = f_pred.clamp(-self.cfg.pred_clamp_val, self.cfg.pred_clamp_val).detach()
+            else:
+                raise ValueError(f"Unknown pred_estimator: {self.cfg.pred_estimator}")
+        else:
+            f_pred = f_tf
+
+        # Per-sample categorical draw u ~ U(0, 1)
+        u = torch.rand(B, 1, 1, device=device)
+        out = torch.where(u < p_tf, f_tf, torch.where(u < p_tf + p_pert, f_pert, f_pred))
+        return out.detach()
+
+    def compute_loss(
+        self,
+        action_gt: torch.Tensor,
+        ctx_kv: dict,
+        global_step: int = 0,
+        # In "joint" mode, pass Stage-1 outputs directly from the single joint Video+Coarse forward pass:
+        joint_stage1_outputs: Optional[dict] = None,
+    ) -> dict:
+        """
+        Compute L_coarse + L_fine (and add to L_world outside or inside joint wrapper).
+        - In 'joint' mode: caller runs 1 joint Video+Coarse forward at shared t_c using build_joint_stage1_mask,
+          passing {"t_c": t_c, "z_c": z_c, "f_c_t": f_c_t, "v_c_pred": v_c_pred} via joint_stage1_outputs.
+        - In 'idm' mode: joint_stage1_outputs is None; Stage 1 runs here on cached ctx_kv(L, V0, V+).
+        """
+        B, device, dtype = action_gt.shape[0], action_gt.device, action_gt.dtype
+
+        # 1. Deterministic spectral decomposition
+        f_c_gt, _, _ = self.decomposer.decompose(action_gt)
+        f_c_norm = self.decomposer.norm_coarse(f_c_gt)                # [B, m, D_c]
+
+        # 2. Stage 1 Coarse Flow Matching loss
+        if self.cfg.world_coarse_coupling == "joint":
+            assert joint_stage1_outputs is not None, "joint mode requires outputs from joint Video+Coarse pass"
+            t_c = joint_stage1_outputs["t_c"]
+            z_c = joint_stage1_outputs["z_c"]
+            f_c_t = joint_stage1_outputs["f_c_t"]
+            v_c_pred = joint_stage1_outputs["v_c_pred"]
+        else:
+            t_c = torch.rand(B, device=device, dtype=dtype)
+            z_c = torch.randn_like(f_c_norm)
+            f_c_t = (1.0 - t_c[:, None, None]) * z_c + t_c[:, None, None] * f_c_norm
+            v_c_pred = self._forward_coarse_vel(f_c_t, t_c, ctx_kv)
+
+        loss_coarse = ((v_c_pred - (f_c_norm - z_c)) ** 2).mean()
+
+        # 3. Stochastic per-sample mixture for Stage 2 coarse condition + self-consistent residual target
+        f_c_cond_norm = self._sample_stage2_coarse_cond_mixture(
+            f_c_norm, f_c_t, t_c, v_c_pred, ctx_kv, global_step
+        )
+        a_lp_cond = self.decomposer.lift(self.decomposer.denorm_coarse(f_c_cond_norm))
+        delta_f_target = action_gt - a_lp_cond                        # [B, H, D] (exact identity!)
+        delta_f_norm = self.decomposer.norm_fine(delta_f_target)
+
+        # 4. Bridge: Encode coarse prefix ONCE at fixed t_2 = 1.0 (V+ masked!)
+        coarse_kv_cache = self.encode_coarse_kv(f_c_cond_norm, ctx_kv)
+
+        # 5. Stage 2 Fine Residual Flow Matching loss (at independent timestep t_f, V+ masked!)
+        t_f = torch.rand(B, device=device, dtype=dtype)
+        z_f = torch.randn_like(delta_f_norm)
+        delta_f_t = (1.0 - t_f[:, None, None]) * z_f + t_f[:, None, None] * delta_f_norm
+        v_f_pred = self._forward_fine_vel(delta_f_t, t_f, a_lp_cond, coarse_kv_cache, ctx_kv)
+
+        dim_w = torch.ones(self.cfg.action_dim, device=device, dtype=dtype)
+        dim_w[self.decomposer.grip_idx] = self.cfg.grip_loss_weight
+        loss_fine = (((v_f_pred - (delta_f_norm - z_f)) ** 2) * dim_w).mean()
+
+        loss_action = self.cfg.lambda_coarse * loss_coarse + self.cfg.lambda_fine * loss_fine
+        return {"loss_action": loss_action, "loss_coarse": loss_coarse, "loss_fine": loss_fine}
+
+    @torch.no_grad()
+    def sample_stage2_given_coarse(
+        self, f_c_norm: torch.Tensor, ctx_kv: dict
+    ) -> Tuple[torch.Tensor, torch.Tensor]:
+        """
+        Shared inference entry for BOTH 'joint' and 'idm' modes once clean f_c_norm is ready:
+          - In 'joint' mode: pass f_c_norm straight from the joint Video+Coarse ODE!
+          - In 'idm' mode  : sample() calls _sample_coarse_norm_idm() first, then invokes this.
+        """
+        B = ctx_kv["batch_size"]
+        device, dtype = ctx_kv["device"], ctx_kv["dtype"]
+
+        a_lp = self.decomposer.lift(self.decomposer.denorm_coarse(f_c_norm))
+
+        # Bridge: Run ONCE at fixed t_2 = 1.0 to cache per-layer KV_2^(1..L)
+        coarse_kv_cache = self.encode_coarse_kv(f_c_norm, ctx_kv)
+
+        # Stage 2: Fine ODE (H tokens, sees L, V0, cached KV_2; V+ masked, zero video compute!)
+        delta_f = torch.randn(B, self.cfg.horizon, self.cfg.action_dim, device=device, dtype=dtype)
+        dt_f = 1.0 / self.cfg.num_ode_steps_fine
+        for i in range(self.cfg.num_ode_steps_fine):
+            t = torch.full((B,), i * dt_f, device=device, dtype=dtype)
+            delta_f = delta_f + dt_f * self._forward_fine_vel(delta_f, t, a_lp, coarse_kv_cache, ctx_kv)
+
+        action_pred = self.decomposer.reconstruct(f_c_norm, delta_f)
+        return action_pred, a_lp
+
+    @torch.no_grad()
+    def sample_idm(self, ctx_kv: dict) -> Tuple[torch.Tensor, torch.Tensor]:
+        """Full inference helper for 'idm' mode."""
+        f_c_norm = self._sample_coarse_norm_idm(ctx_kv, num_steps=self.cfg.num_ode_steps_coarse)
+        return self.sample_stage2_given_coarse(f_c_norm, ctx_kv)
+</code></pre>
+
+    <div class="callout info">
+      <strong>给 Codex 的底座集成提示（<code>EasyWAM-MoT-Joint</code> vs <code>EasyWAM-MoT-IDM</code> / <code>Fast-WAM</code>）</strong>
+      <ul>
+        <li><strong>接入 <code>MoT-Joint</code>（如 <code>EasyWAM-MoT-Joint-Cosmos25</code>）</strong>：训练时，直接把底座原来的 <code>[L, V0, V+(t_c), Action(t_c)]</code> 联合前向替换为 <code>[L, V0, V+(t_c), F_c(t_c)]</code>（用 <code>build_joint_stage1_mask(..., vp_sees_coarse=cfg.vp_sees_coarse)</code>），同步算出 <code>L_world</code> 与 <code>v_c_pred</code>，把 <code>{t_c, z_c, f_c_t, v_c_pred}</code> 传给 <code>compute_loss</code> 即可——<strong>整步训练视频主干只跑 1 次！</strong>推理时，跑完联合 ODE 拿到 <code>f_c_norm</code> 和缓存好的 <code>KV(L, V0)</code>，直接调用 <code>sample_stage2_given_coarse(f_c_norm, ctx_kv)</code>。</li>
+        <li><strong>接入 <code>MoT-IDM</code> / <code>Fast-WAM Optional-IDM</code></strong>：设 <code>world_coarse_coupling="idm"</code>，先跑底座视频分支拿 <code>ctx_kv(L, V0, V+)</code>，再直接调 <code>compute_loss(action_gt, ctx_kv)</code> / <code>sample_idm(ctx_kv)</code>。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SECTION 6 -->
+  <section id="ablations">
+    <h2><span class="sec-num">6</span>标准消融实验矩阵与 Codex 单元测试清单</h2>
+
+    <h3>6.1 必须支持的 6 组核心消融配置（同一代码库 Config 一键切换）</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>编号</th>
+          <th>配置组合</th>
+          <th><code>V+ ↔ A_c</code></th>
+          <th><code>A_f → V+</code></th>
+          <th>Stage 2 混合概率 <code>(p_tf, p_pert, p_pred)</code></th>
+          <th>验证的科学假设</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>M0</strong></td>
+          <td><code>baseline</code></td>
+          <td>底座原单尺度</td>
+          <td>全可见</td>
+          <td>—</td>
+          <td>原始 WAM 基线对照组</td>
+        </tr>
+        <tr>
+          <td><strong>M1</strong></td>
+          <td><code>symmetric_multiscale</code></td>
+          <td>单向（<code>False</code>）</td>
+          <td>可见（对称）</td>
+          <td><code>(1.0, 0.0, 0.0)</code>（纯策略 1）</td>
+          <td>验证纯“低频意图 → 时域残差”因果拆分的净收益</td>
+        </tr>
+        <tr>
+          <td><strong>M2</strong></td>
+          <td><code>asymmetric_hard</code> + 策略 1</td>
+          <td>单向（<code>False</code>）</td>
+          <td><strong>屏蔽 <code>V+</code></strong></td>
+          <td><code>(1.0, 0.0, 0.0)</code></td>
+          <td>验证“粗看 <code>V+</code>、细看 <code>V0</code> 防幻觉”的核心路由收益</td>
+        </tr>
+        <tr>
+          <td><strong>M3a</strong></td>
+          <td><code>asymmetric_hard</code> + 策略 2</td>
+          <td>单向（<code>False</code>）</td>
+          <td><strong>屏蔽 <code>V+</code></strong></td>
+          <td><code>(0.5, 0.5, 0.0)</code>（TF + 扰动）</td>
+          <td>验证“人工偏移扰动”对大幅 OOD 物体移位的纠偏收益</td>
+        </tr>
+        <tr>
+          <td><strong>M3b</strong></td>
+          <td><code>asymmetric_hard</code> + 策略 3</td>
+          <td>单向（<code>False</code>）</td>
+          <td><strong>屏蔽 <code>V+</code></strong></td>
+          <td><code>(0.2, 0.3, 0.5)</code>（含零开销 <code>one_step</code>）</td>
+          <td><strong>完整主方案</strong>：验证零开销真实 1-step 预测误差分布对暴露偏差的消除</td>
+        </tr>
+        <tr>
+          <td><strong>M3c</strong></td>
+          <td><code>M3b</code> + <code>vp_sees_coarse=True</code></td>
+          <td><strong>双向（<code>True</code>）</strong></td>
+          <td><strong>屏蔽 <code>V+</code></strong></td>
+          <td><code>(0.2, 0.3, 0.5)</code></td>
+          <td>验证 <code>joint</code> 模式下 <code>V+</code> 双向看到 <code>F_coarse</code> 是否进一步提升世界预测与粗意图协同</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p><strong>补充敏感度实验脚本需求</strong>：(1) 频率截止阶数扫描 <code>m ∈ {1, 2, 3, 4}</code>；(2) 对比 <code>asymmetric_hard</code> vs <code>asymmetric_gated</code>；(3) 对比 <code>one_step</code> vs <code>ode</code>（在 <code>idm</code> 模式下）；(4) 在 <code>LIBERO-Plus</code>（外观扰动）与 <code>LIBERO-PRO</code>（目标位置偏移 + 指令变化）上分别统计成功率、粗/细尺度纠偏幅值 <code>||ΔA_fine||</code>，验证在目标发生偏移时细尺度确实产生了更大纠偏位移。</p>
+
+    <h3>6.2 Codex 提交代码前必须全部跑通的 8 项单元测试</h3>
+    <ul class="checklist">
+      <li><strong>Test 1 · 正交性断言</strong>：验证 <code>torch.allclose(dct_mat @ dct_mat.T, torch.eye(H), atol=1e-5)</code>，且 <code>m=H</code> 时 <code>lift(decompose(A)) == A_cont</code>。</li>
+      <li><strong>Test 2 · 残差无损重组</strong>：对任意随机动作块 <code>A</code>，验证 <code>reconstruct(norm_coarse(f_c), norm_fine(delta_f))</code> 与 <code>A</code> 最大误差 <code>&lt; 1e-5</code>。</li>
+      <li><strong>Test 3 · 夹爪通道隔离</strong>：验证 <code>a_lp[..., grip_idx]</code> 严格全 0，且 <code>delta_fine[..., grip_idx] == A[..., grip_idx]</code>，确保夹爪未被 DCT 污染。</li>
+      <li><strong>Test 4 · 1-step 终点估计代数精确性与三策略自洽</strong>：当传入精确速度 <code>v_c_pred = f_c_norm - z_c</code> 时，验证 <code>f_c_t + (1 - t_c) * v_c_pred == f_c_norm</code>（误差 <code>&lt; 1e-5</code>）；验证任意 <code>(p_tf, p_pert, p_pred)</code> 配比下 <code>a_lp_cond + delta_f_target == action_gt</code> 且不向 Stage 1 泄漏梯度。</li>
+      <li><strong>Test 5 · <code>V+</code> 双重路由零泄露梯度检查</strong>：(a) 在 <code>asymmetric_hard</code> 下仅对 <code>loss_fine</code> 反传，断言 <code>V+.grad == 0</code>；(b) 在 <code>joint</code> 模式下，当 <code>vp_sees_coarse=False</code> 时仅对 <code>L_world</code> 反传，断言 <code>F_c_t.grad == 0</code>；当 <code>vp_sees_coarse=True</code> 时断言 <code>F_c_t.grad != 0</code>！</li>
+      <li><strong>Test 6 · 干净前缀时间步与 KV 缓存一致性</strong>：验证 <code>encode_coarse_kv</code> 严格使用 <code>t_2 = 1.0</code>（与 <code>t_f</code> 完全解耦），且在推理循环 <code>N_f</code> 步内 <code>encode_coarse_kv</code> 仅被调用 <strong>1 次</strong>；验证缓存 <code>KV_2</code> 输出与 Per-Token AdaLN <code>t_seq = [1.0, ..., 1.0, t_f, ..., t_f]</code> 数值一致（误差 <code>&lt; 1e-4</code>）。</li>
+      <li><strong>Test 7 · <code>joint</code> 与 <code>idm</code> 双模式前向回归</strong>：分别跑通 <code>world_coarse_coupling="joint"</code> 与 <code>"idm"</code> 的训练步和推理步，无 NaN/Inf 且输出形状严格为 <code>[B, H, D]</code>。</li>
+      <li><strong>Test 8 · 推理延迟回归</strong>：记录 <code>joint</code> 模式下（联合 ODE + 1× <code>KV_2</code> + 轻量 Stage 2 ODE）相比单尺度基线的额外耗时（目标 &lt; 10%）。</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <div class="frame">
+    SpecFlow-WAM Technical Specification · Generated for Codex Implementation · Workspace: <code>d:\YLU-USE\ylu-learn\vla</code>
+  </div>
+</footer>
+
+</body>
+</html>

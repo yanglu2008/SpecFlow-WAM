@@ -1,0 +1,48 @@
+# Weights, datasets, caches & runtime outputs (never push to GitHub)
+/weight/
+/data/*
+!/data/spectral_stats/
+/data/spectral_stats/*
+!/data/spectral_stats/*.json
+
+# EasyWAM symlinks & heavy runtime artifacts
+/EasyWAM/checkpoints
+/EasyWAM/data
+/EasyWAM/runs/
+/EasyWAM/evaluate_results/
+/EasyWAM/third_party/
+/EasyWAM/logs/
+/EasyWAM/log/
+/EasyWAM/outputs/
+/EasyWAM/results/
+/EasyWAM/wandb/
+/EasyWAM/tmp/
+
+# Large binaries, checkpoints, videos & logs
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.bin
+*.mp4
+*.avi
+*.mov
+*.zip
+*.tar
+*.tar.gz
+*.hdf5
+*.h5
+*.parquet
+*.wandb
+*.log
+
+# Python / IDE / OS
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.DS_Store
+*.swp
+.env
+credentials
+*.secret

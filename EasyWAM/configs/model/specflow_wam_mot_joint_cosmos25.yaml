@@ -1,0 +1,70 @@
+defaults:
+  - backbone: cosmos25
+  - _self_
+
+_target_: runtime.create_specflow_wam_mot_joint
+attention_backend: ${model.backbone.attention_backend}
+state_dim: ${data.train.processor.proprio_output_dim}
+state_position: sequence
+projector_hidden_dim: 64
+action_dit_pretrained_path: ${model.backbone.action_dit_pretrained_path}
+skip_dit_load_from_pretrain: false
+
+action_dit_config:
+  action_dim: ${data.train.processor.action_output_dim}
+  projector_hidden_dim: 64
+  hidden_dim: 1024
+  ffn_dim: 4096
+  num_heads: ${model.backbone.num_heads}
+  attn_head_dim: ${model.backbone.attn_head_dim}
+  num_layers: ${model.backbone.num_layers}
+  text_dim: ${model.backbone.text_dim}
+  freq_dim: ${model.backbone.freq_dim}
+  eps: 1.0e-06
+  attention_backend: ${model.backbone.attention_backend}
+  use_gradient_checkpointing: ${model.backbone.use_gradient_checkpointing}
+
+video_scheduler: ${model.backbone.video_scheduler}
+
+action_scheduler:
+  train_shift: 5.0
+  infer_shift: 5.0
+  num_train_timesteps: 1000
+
+loss:
+  lambda_video: 1.0
+  lambda_action: 1.0
+
+specflow:
+  horizon: 32
+  action_dim: ${data.train.processor.action_output_dim}
+  cont_idx: [0, 1, 2, 3, 4, 5]
+  grip_idx: [6]
+  num_low_freq: 2
+  stats_path: ./data/spectral_stats/libero_H32_m2.json
+
+  # Stage 1 world-coarse coupling (M3c sets vp_sees_coarse: true)
+  vp_sees_coarse: false
+  share_coarse_video_timestep: false
+
+  # Stage 2 fine routing: symmetric_multiscale (M1) | asymmetric_hard (M2/M3) | asymmetric_gated
+  routing_mode: asymmetric_hard
+  vp_gate_init_logit: -2.0
+  detach_v0_kv_for_stage2: false
+
+  # Stage 2 coarse condition mixture (sum to 1.0):
+  #   M1/M2: (1.0, 0.0, 0.0) | M3a: (0.5, 0.5, 0.0) | M3b/M3c: (0.2, 0.3, 0.5)
+  p_tf: 0.2
+  p_pert: 0.3
+  p_pred: 0.5
+  sigma_pert: 0.25
+  p_drop_coarse: 0.0
+  pred_warmup_steps: 2000
+  pred_max_sigma: 0.6
+  pred_clamp_val: 5.0
+
+  lambda_coarse: 1.0
+  lambda_fine: 1.0
+  grip_loss_weight: 1.5
+  num_fine_inference_steps: 10
+  fine_infer_shift: null

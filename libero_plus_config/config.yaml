@@ -1,0 +1,5 @@
+assets: /home/ylu/world-model/SpecFlow-WAM/EasyWAM/third_party/LIBERO-plus/libero/libero/assets
+bddl_files: /home/ylu/world-model/SpecFlow-WAM/EasyWAM/third_party/LIBERO-plus/libero/libero/bddl_files
+benchmark_root: /home/ylu/world-model/SpecFlow-WAM/EasyWAM/third_party/LIBERO-plus/libero/libero
+datasets: /home/ylu/world-model/SpecFlow-WAM/EasyWAM/third_party/LIBERO-plus/libero/datasets
+init_states: /home/ylu/world-model/SpecFlow-WAM/EasyWAM/third_party/LIBERO-plus/libero/libero/init_files
