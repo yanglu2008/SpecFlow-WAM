@@ -43,9 +43,12 @@ SpecFlow-WAM/
     ├── scripts/compute_spectral_stats.py     # [新增] 离线频谱诊断与统计量导出
     └── specflow_tests/
         ├── test_specflow_wam.py              # 9 项纯 CPU 单元测试（全通）
-        └── analysis_libero_v1/               # v1 LIBERO 评测失败取证与因果诊断报告
-            ├── REPORT.md                     # 完整分析报告与 v2 改进决策
-            └── fig1~fig6 + contact_sheets/   # 训练曲线、失败取证与单卡因果探针图
+        ├── analysis_libero_v1/               # v1 标准 LIBERO 失败取证与因果诊断报告
+        │   ├── REPORT.md                     # 完整分析报告与 v2 改进决策
+        │   └── fig1~fig6 + contact_sheets/   # 训练曲线、失败取证与单卡因果探针图
+        └── analysis_libero_plus_v1/          # v1 LIBERO-Plus (10,030 任务) 鲁棒性诊断报告
+            ├── REPORT.md                     # 7 维度对比、Language/Robot 因果交换探针与 v2 蓝图
+            └── fig1~fig5                     # 对比总表、热力图、40 任务映射与因果归因图
 ```
 
 ---
@@ -62,11 +65,21 @@ SpecFlow-WAM/
 | EasyWAM-MoT-Joint (Official) | 98.2 | 98.0 | 97.6 | 96.8 | 97.7 |
 | **SpecFlow-WAM v1 (Ours, M3b)** | 97.6 | **100.0** | 96.4 | 93.4 | **96.85** |
 
-- **v1 失败根因诊断**（详见 [EasyWAM/specflow_tests/analysis_libero_v1/REPORT.md](./EasyWAM/specflow_tests/analysis_libero_v1/REPORT.md)）：
-  - 证实了 `m=2` 频谱瓶颈本身并非误差来源，且 Stage 2 强响应 Stage 1 粗意图（无 Posterior Collapse）；
-  - 精准定位到核心结构短板：**Gripper 通道被排除在 Stage 1 之外 + Stage 2 对 `V+` 盲区**，导致夹爪切换帧错误率翻倍（切换帧 `6.9%` vs 稳态 `0.0%`，即使给 Oracle 真值 `f_c_gt` 也仅降至 `6.3%`），表现为接触点死锁不松手/漏抓；
-  - **v2 锁定改进（P0）**：7 维统一频谱分解，将 Gripper 低频开合意图纳入 Stage 1，同时严格保留 `asymmetric_hard` 非对称路由与残差恒等式重构。
-- **LIBERO-Plus（10,030 扰动任务）**：评测进行中。
+- **LIBERO-Plus 全量鲁棒性评测（10,030 / 10,030 任务，100% 覆盖、0 报错）**：
+
+| Model (Wan2.2-TI2V-5B) | Background | Camera | Light | Noise | **4-Visual Avg** | Language | Layout | Robot | **Overall** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| EasyWAM-MoT (Official) | 64.5 | 45.5 | 94.7 | 78.5 | 70.8 | 71.4 | 80.1 | 71.5 | 71.7 |
+| EasyWAM-MoT-Joint (Official) | 60.9 | 47.3 | 92.4 | 68.9 | 67.4 | 89.7 | 80.5 | 75.9 | 73.3 |
+| EasyWAM-MoT-IDM (Official) | 62.2 | 52.0 | 93.2 | 67.8 | 68.8 | 94.1 | 82.0 | 78.0 | 75.3 |
+| EasyWAM-Unified (Official) | 72.3 | 54.8 | 97.0 | 72.0 | 74.0 | 93.7 | 83.4 | 83.4 | 79.0 |
+| **SpecFlow-WAM v1 (Ours, M3b)** | **72.6** | **64.3** | **97.4** | **93.1** | **81.8 (+14.5)** | 64.3 | 77.0 | 64.8 | **75.6 (+2.3)** |
+
+- **v1 两份因果诊断报告**（详见 [LIBERO 报告](./EasyWAM/specflow_tests/analysis_libero_v1/REPORT.md) 与 [LIBERO-Plus 报告](./EasyWAM/specflow_tests/analysis_libero_plus_v1/REPORT.md)）：
+  - **核心亮点**：在全部 **4 个视觉 OOD 维度（Noise +24.2%、Camera +17.0%、Background +11.7%、Light +5.0%）全部排名第一**，强力验证低频频谱瓶颈 + `asymmetric_hard` 对 `V+` 幻觉的隔离能力；
+  - **标准 LIBERO 根因**：Gripper 被排除出 Stage 1 + Stage 2 对 `V+` 盲区，导致夹爪切换帧错误率翻倍（`6.9%` vs 稳态 `0.0%`）；
+  - **LIBERO-Plus 根因**：单卡因果交换探针证明 Stage 2 保留了过拟合于 40 条固定模板的原始文本 Cross-Attention，在 `libero_goal` 等语义歧义场景下“反杀”了 Stage 1 正确的粗意图（贡献 51% 漂移）；`Robot` L4–L5 下 Stage 1 保守、Stage 2 Fine/Coarse 比暴涨 +28%；
+  - **v2 路线蓝图**：7 维统一频谱分解（Gripper 低频意图进 Stage 1）+ 非对称文本路由（Stage 2 去掉/强 Dropout 原始文本，让 5B `V+` 独占开放词汇语义）+ 评估 Bridge 注入 `state=proprio`。
 
 ---
 
