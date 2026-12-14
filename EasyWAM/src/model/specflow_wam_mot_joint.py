@@ -189,6 +189,11 @@ class SpecFlowWAMMoTJoint(EasyWAMMoTJoint):
             hidden_dim=int(self.action_expert.hidden_dim),
         ).to(device=self.device, dtype=self.torch_dtype)
 
+        # Register both `mot` and `specflow` inside `self.dit` (matching EasyWAMUnified / EasyWAMHidden)
+        # so EasyWAMTrainer._apply_dit_only_train_mode trains SpecFlowHeads (and subclass params attached
+        # to `self.specflow`, such as v2's `null_action_context`) while preserving 100% checkpoint compatibility.
+        self.dit = nn.ModuleDict({"mot": self.mot, "specflow": self.specflow})
+
         # Freeze unused single-scale encoder/decoder on ActionDiT so DDP/DeepSpeed sees zero unused grads
         for unused_name in ("action_encoder", "action_decoder", "head"):
             mod = getattr(self.action_expert, unused_name, None)

@@ -1,0 +1,23 @@
+# @package _global_
+
+defaults:
+  - override /data: libero
+  - override /model: specflow_wam_3expert_6d_strongm3b_clip3_mot_joint_wan22
+  - _self_
+
+batch_size: 16
+num_workers: 8
+
+lr_scheduler_type: cosine
+learning_rate: 1e-4
+max_steps: 20000
+# Must match scripts/ds_configs/ds_zero2_clip3_config.json ("gradient_clipping": 3.0)
+max_grad_norm: 3.0
+log_every: 100
+save_every: 2000
+eval_every: 1000
+eval_num_inference_steps: 10
+
+gradient_accumulation_steps: 1
+weight_decay: 1e-2
+resume: null

@@ -147,6 +147,22 @@ def create_specflow_wam_mot_joint(*args, **kwargs):
     return _create_easywam_mot(SpecFlowWAMMoTJoint, *args, **kwargs)
 
 
+def create_specflow_wam_gripin_textdrop_bridgeprop_mot_joint(*args, **kwargs):
+    from model.specflow_wam_gripin_textdrop_bridgeprop_mot_joint import (
+        SpecFlowWAMGripInTextDropBridgePropMoTJoint,
+    )
+
+    return _create_easywam_mot(
+        SpecFlowWAMGripInTextDropBridgePropMoTJoint, *args, **kwargs
+    )
+
+
+def create_specflow_wam_3expert_mot_joint(*args, **kwargs):
+    from model.specflow_wam_3expert_mot_joint import SpecFlowWAM3ExpertMoTJoint
+
+    return _create_easywam_mot(SpecFlowWAM3ExpertMoTJoint, *args, **kwargs)
+
+
 def create_easywam_unified(
     backbone=None,
     action_dim: int | None = None,

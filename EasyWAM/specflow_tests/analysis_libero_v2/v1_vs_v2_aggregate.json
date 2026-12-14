@@ -1,0 +1,5565 @@
+{
+  "suite_summary": {
+    "libero_spatial": {
+      "v1": {
+        "successes": 488,
+        "total": 500,
+        "rate": 97.6
+      },
+      "v2_notext": {
+        "successes": 483,
+        "total": 500,
+        "rate": 96.6
+      },
+      "v2_s1text": {
+        "successes": 481,
+        "total": 500,
+        "rate": 96.2
+      }
+    },
+    "libero_object": {
+      "v1": {
+        "successes": 500,
+        "total": 500,
+        "rate": 100.0
+      },
+      "v2_notext": {
+        "successes": 498,
+        "total": 500,
+        "rate": 99.6
+      },
+      "v2_s1text": {
+        "successes": 498,
+        "total": 500,
+        "rate": 99.6
+      }
+    },
+    "libero_goal": {
+      "v1": {
+        "successes": 482,
+        "total": 500,
+        "rate": 96.39999999999999
+      },
+      "v2_notext": {
+        "successes": 484,
+        "total": 500,
+        "rate": 96.8
+      },
+      "v2_s1text": {
+        "successes": 479,
+        "total": 500,
+        "rate": 95.8
+      }
+    },
+    "libero_10": {
+      "v1": {
+        "successes": 467,
+        "total": 500,
+        "rate": 93.4
+      },
+      "v2_notext": {
+        "successes": 453,
+        "total": 500,
+        "rate": 90.60000000000001
+      },
+      "v2_s1text": {
+        "successes": 448,
+        "total": 500,
+        "rate": 89.60000000000001
+      }
+    }
+  },
+  "task_rows": [
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task_tag": "spatial_0",
+      "description": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 100.0,
+      "v2_notext_fails": 0,
+      "v2_s1text_rate": 100.0,
+      "v2_s1text_fails": 0,
+      "delta_v2no_v1": 0.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1,
+      "task_tag": "spatial_1",
+      "description": "pick up the black bowl next to the ramekin and place it on the plate",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 94.0,
+      "v2_notext_fails": 3,
+      "v2_s1text_rate": 96.0,
+      "v2_s1text_fails": 2,
+      "delta_v2no_v1": -6.0,
+      "delta_v2s1_v2no": 2.0,
+      "overlap_v2no_v2s1": 1,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 2,
+      "task_tag": "spatial_2",
+      "description": "pick up the black bowl from table center and place it on the plate",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 100.0,
+      "v2_notext_fails": 0,
+      "v2_s1text_rate": 100.0,
+      "v2_s1text_fails": 0,
+      "delta_v2no_v1": 0.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 3,
+      "task_tag": "spatial_3",
+      "description": "pick up the black bowl on the cookie box and place it on the plate",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 98.0,
+      "v2_notext_fails": 1,
+      "v2_s1text_rate": 100.0,
+      "v2_s1text_fails": 0,
+      "delta_v2no_v1": -2.0,
+      "delta_v2s1_v2no": 2.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 4,
+      "task_tag": "spatial_4",
+      "description": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "v1_rate": 90.0,
+      "v1_fails": 5,
+      "v2_notext_rate": 88.0,
+      "v2_notext_fails": 6,
+      "v2_s1text_rate": 86.0,
+      "v2_s1text_fails": 7,
+      "delta_v2no_v1": -2.0,
+      "delta_v2s1_v2no": -2.0,
+      "overlap_v2no_v2s1": 6,
+      "overlap_v1_v2no": 4
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 5,
+      "task_tag": "spatial_5",
+      "description": "pick up the black bowl on the ramekin and place it on the plate",
+      "v1_rate": 92.0,
+      "v1_fails": 4,
+      "v2_notext_rate": 90.0,
+      "v2_notext_fails": 5,
+      "v2_s1text_rate": 88.0,
+      "v2_s1text_fails": 6,
+      "delta_v2no_v1": -2.0,
+      "delta_v2s1_v2no": -2.0,
+      "overlap_v2no_v2s1": 3,
+      "overlap_v1_v2no": 2
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 6,
+      "task_tag": "spatial_6",
+      "description": "pick up the black bowl next to the cookie box and place it on the plate",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 100.0,
+      "v2_notext_fails": 0,
+      "v2_s1text_rate": 100.0,
+      "v2_s1text_fails": 0,
+      "delta_v2no_v1": 0.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 7,
+      "task_tag": "spatial_7",
+      "description": "pick up the black bowl on the stove and place it on the plate",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 100.0,
+      "v2_notext_fails": 0,
+      "v2_s1text_rate": 98.0,
+      "v2_s1text_fails": 1,
+      "delta_v2no_v1": 0.0,
+      "delta_v2s1_v2no": -2.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 8,
+      "task_tag": "spatial_8",
+      "description": "pick up the black bowl next to the plate and place it on the plate",
+      "v1_rate": 96.0,
+      "v1_fails": 2,
+      "v2_notext_rate": 98.0,
+      "v2_notext_fails": 1,
+      "v2_s1text_rate": 98.0,
+      "v2_s1text_fails": 1,
+      "delta_v2no_v1": 2.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 1,
+      "overlap_v1_v2no": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 9,
+      "task_tag": "spatial_9",
+      "description": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "v1_rate": 98.0,
+      "v1_fails": 1,
+      "v2_notext_rate": 98.0,
+      "v2_notext_fails": 1,
+      "v2_s1text_rate": 96.0,
+      "v2_s1text_fails": 2,
+      "delta_v2no_v1": 0.0,
+      "delta_v2s1_v2no": -2.0,
+      "overlap_v2no_v2s1": 1,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 0,
+      "task_tag": "object_0",
+      "description": "pick up the alphabet soup and place it in the basket",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 98.0,
+      "v2_notext_fails": 1,
+      "v2_s1text_rate": 98.0,
+      "v2_s1text_fails": 1,
+      "delta_v2no_v1": -2.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1,
+      "task_tag": "object_1",
+      "description": "pick up the cream cheese and place it in the basket",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 100.0,
+      "v2_notext_fails": 0,
+      "v2_s1text_rate": 100.0,
+      "v2_s1text_fails": 0,
+      "delta_v2no_v1": 0.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2,
+      "task_tag": "object_2",
+      "description": "pick up the salad dressing and place it in the basket",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 100.0,
+      "v2_notext_fails": 0,
+      "v2_s1text_rate": 100.0,
+      "v2_s1text_fails": 0,
+      "delta_v2no_v1": 0.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 3,
+      "task_tag": "object_3",
+      "description": "pick up the bbq sauce and place it in the basket",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 100.0,
+      "v2_notext_fails": 0,
+      "v2_s1text_rate": 100.0,
+      "v2_s1text_fails": 0,
+      "delta_v2no_v1": 0.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 4,
+      "task_tag": "object_4",
+      "description": "pick up the ketchup and place it in the basket",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 100.0,
+      "v2_notext_fails": 0,
+      "v2_s1text_rate": 100.0,
+      "v2_s1text_fails": 0,
+      "delta_v2no_v1": 0.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 5,
+      "task_tag": "object_5",
+      "description": "pick up the tomato sauce and place it in the basket",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 100.0,
+      "v2_notext_fails": 0,
+      "v2_s1text_rate": 100.0,
+      "v2_s1text_fails": 0,
+      "delta_v2no_v1": 0.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 6,
+      "task_tag": "object_6",
+      "description": "pick up the butter and place it in the basket",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 100.0,
+      "v2_notext_fails": 0,
+      "v2_s1text_rate": 100.0,
+      "v2_s1text_fails": 0,
+      "delta_v2no_v1": 0.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 7,
+      "task_tag": "object_7",
+      "description": "pick up the milk and place it in the basket",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 100.0,
+      "v2_notext_fails": 0,
+      "v2_s1text_rate": 100.0,
+      "v2_s1text_fails": 0,
+      "delta_v2no_v1": 0.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 8,
+      "task_tag": "object_8",
+      "description": "pick up the chocolate pudding and place it in the basket",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 98.0,
+      "v2_notext_fails": 1,
+      "v2_s1text_rate": 98.0,
+      "v2_s1text_fails": 1,
+      "delta_v2no_v1": -2.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 9,
+      "task_tag": "object_9",
+      "description": "pick up the orange juice and place it in the basket",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 100.0,
+      "v2_notext_fails": 0,
+      "v2_s1text_rate": 100.0,
+      "v2_s1text_fails": 0,
+      "delta_v2no_v1": 0.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task_tag": "goal_0",
+      "description": "open the middle drawer of the cabinet",
+      "v1_rate": 98.0,
+      "v1_fails": 1,
+      "v2_notext_rate": 100.0,
+      "v2_notext_fails": 0,
+      "v2_s1text_rate": 100.0,
+      "v2_s1text_fails": 0,
+      "delta_v2no_v1": 2.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1,
+      "task_tag": "goal_1",
+      "description": "put the bowl on the stove",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 100.0,
+      "v2_notext_fails": 0,
+      "v2_s1text_rate": 100.0,
+      "v2_s1text_fails": 0,
+      "delta_v2no_v1": 0.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 2,
+      "task_tag": "goal_2",
+      "description": "put the wine bottle on top of the cabinet",
+      "v1_rate": 88.0,
+      "v1_fails": 6,
+      "v2_notext_rate": 86.0,
+      "v2_notext_fails": 7,
+      "v2_s1text_rate": 82.0,
+      "v2_s1text_fails": 9,
+      "delta_v2no_v1": -2.0,
+      "delta_v2s1_v2no": -4.0,
+      "overlap_v2no_v2s1": 7,
+      "overlap_v1_v2no": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 3,
+      "task_tag": "goal_3",
+      "description": "open the top drawer and put the bowl inside",
+      "v1_rate": 80.0,
+      "v1_fails": 10,
+      "v2_notext_rate": 90.0,
+      "v2_notext_fails": 5,
+      "v2_s1text_rate": 90.0,
+      "v2_s1text_fails": 5,
+      "delta_v2no_v1": 10.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 4,
+      "overlap_v1_v2no": 2
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 4,
+      "task_tag": "goal_4",
+      "description": "put the bowl on top of the cabinet",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 100.0,
+      "v2_notext_fails": 0,
+      "v2_s1text_rate": 98.0,
+      "v2_s1text_fails": 1,
+      "delta_v2no_v1": 0.0,
+      "delta_v2s1_v2no": -2.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 5,
+      "task_tag": "goal_5",
+      "description": "push the plate to the front of the stove",
+      "v1_rate": 98.0,
+      "v1_fails": 1,
+      "v2_notext_rate": 100.0,
+      "v2_notext_fails": 0,
+      "v2_s1text_rate": 100.0,
+      "v2_s1text_fails": 0,
+      "delta_v2no_v1": 2.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 6,
+      "task_tag": "goal_6",
+      "description": "put the cream cheese in the bowl",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 100.0,
+      "v2_notext_fails": 0,
+      "v2_s1text_rate": 98.0,
+      "v2_s1text_fails": 1,
+      "delta_v2no_v1": 0.0,
+      "delta_v2s1_v2no": -2.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 7,
+      "task_tag": "goal_7",
+      "description": "turn on the stove",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 100.0,
+      "v2_notext_fails": 0,
+      "v2_s1text_rate": 100.0,
+      "v2_s1text_fails": 0,
+      "delta_v2no_v1": 0.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 8,
+      "task_tag": "goal_8",
+      "description": "put the bowl on the plate",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 96.0,
+      "v2_notext_fails": 2,
+      "v2_s1text_rate": 98.0,
+      "v2_s1text_fails": 1,
+      "delta_v2no_v1": -4.0,
+      "delta_v2s1_v2no": 2.0,
+      "overlap_v2no_v2s1": 1,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 9,
+      "task_tag": "goal_9",
+      "description": "put the wine bottle on the rack",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 96.0,
+      "v2_notext_fails": 2,
+      "v2_s1text_rate": 92.0,
+      "v2_s1text_fails": 4,
+      "delta_v2no_v1": -4.0,
+      "delta_v2s1_v2no": -4.0,
+      "overlap_v2no_v2s1": 2,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 0,
+      "task_tag": "10_0",
+      "description": "put both the alphabet soup and the tomato sauce in the basket",
+      "v1_rate": 94.0,
+      "v1_fails": 3,
+      "v2_notext_rate": 96.0,
+      "v2_notext_fails": 2,
+      "v2_s1text_rate": 96.0,
+      "v2_s1text_fails": 2,
+      "delta_v2no_v1": 2.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 2,
+      "overlap_v1_v2no": 1
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1,
+      "task_tag": "10_1",
+      "description": "put both the cream cheese box and the butter in the basket",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 98.0,
+      "v2_notext_fails": 1,
+      "v2_s1text_rate": 94.0,
+      "v2_s1text_fails": 3,
+      "delta_v2no_v1": -2.0,
+      "delta_v2s1_v2no": -4.0,
+      "overlap_v2no_v2s1": 1,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2,
+      "task_tag": "10_2",
+      "description": "turn on the stove and put the moka pot on it",
+      "v1_rate": 88.0,
+      "v1_fails": 6,
+      "v2_notext_rate": 92.0,
+      "v2_notext_fails": 4,
+      "v2_s1text_rate": 92.0,
+      "v2_s1text_fails": 4,
+      "delta_v2no_v1": 4.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 2,
+      "overlap_v1_v2no": 4
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 3,
+      "task_tag": "10_3",
+      "description": "put the black bowl in the bottom drawer of the cabinet and close it",
+      "v1_rate": 98.0,
+      "v1_fails": 1,
+      "v2_notext_rate": 98.0,
+      "v2_notext_fails": 1,
+      "v2_s1text_rate": 96.0,
+      "v2_s1text_fails": 2,
+      "delta_v2no_v1": 0.0,
+      "delta_v2s1_v2no": -2.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 1
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 4,
+      "task_tag": "10_4",
+      "description": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+      "v1_rate": 90.0,
+      "v1_fails": 5,
+      "v2_notext_rate": 72.0,
+      "v2_notext_fails": 14,
+      "v2_s1text_rate": 70.0,
+      "v2_s1text_fails": 15,
+      "delta_v2no_v1": -18.0,
+      "delta_v2s1_v2no": -2.0,
+      "overlap_v2no_v2s1": 12,
+      "overlap_v1_v2no": 3
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 5,
+      "task_tag": "10_5",
+      "description": "pick up the book and place it in the back compartment of the caddy",
+      "v1_rate": 100.0,
+      "v1_fails": 0,
+      "v2_notext_rate": 100.0,
+      "v2_notext_fails": 0,
+      "v2_s1text_rate": 100.0,
+      "v2_s1text_fails": 0,
+      "delta_v2no_v1": 0.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 0,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 6,
+      "task_tag": "10_6",
+      "description": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      "v1_rate": 90.0,
+      "v1_fails": 5,
+      "v2_notext_rate": 72.0,
+      "v2_notext_fails": 14,
+      "v2_s1text_rate": 68.0,
+      "v2_s1text_fails": 16,
+      "delta_v2no_v1": -18.0,
+      "delta_v2s1_v2no": -4.0,
+      "overlap_v2no_v2s1": 8,
+      "overlap_v1_v2no": 3
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 7,
+      "task_tag": "10_7",
+      "description": "put both the alphabet soup and the cream cheese box in the basket",
+      "v1_rate": 98.0,
+      "v1_fails": 1,
+      "v2_notext_rate": 94.0,
+      "v2_notext_fails": 3,
+      "v2_s1text_rate": 94.0,
+      "v2_s1text_fails": 3,
+      "delta_v2no_v1": -4.0,
+      "delta_v2s1_v2no": 0.0,
+      "overlap_v2no_v2s1": 2,
+      "overlap_v1_v2no": 0
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 8,
+      "task_tag": "10_8",
+      "description": "put both moka pots on the stove",
+      "v1_rate": 84.0,
+      "v1_fails": 8,
+      "v2_notext_rate": 92.0,
+      "v2_notext_fails": 4,
+      "v2_s1text_rate": 90.0,
+      "v2_s1text_fails": 5,
+      "delta_v2no_v1": 8.0,
+      "delta_v2s1_v2no": -2.0,
+      "overlap_v2no_v2s1": 2,
+      "overlap_v1_v2no": 1
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 9,
+      "task_tag": "10_9",
+      "description": "put the yellow and white mug in the microwave and close it",
+      "v1_rate": 92.0,
+      "v1_fails": 4,
+      "v2_notext_rate": 92.0,
+      "v2_notext_fails": 4,
+      "v2_s1text_rate": 96.0,
+      "v2_s1text_fails": 2,
+      "delta_v2no_v1": 0.0,
+      "delta_v2s1_v2no": 4.0,
+      "overlap_v2no_v2s1": 2,
+      "overlap_v1_v2no": 1
+    }
+  ],
+  "curves": {
+    "v1": {
+      "train": [
+        {
+          "step": 100,
+          "loss_avg": 4.177946090698242,
+          "loss_action": 3.851314067840576,
+          "loss_video": 0.32663214206695557,
+          "grad_norm": 4.995265483856201
+        },
+        {
+          "step": 200,
+          "loss_avg": 2.8574013710021973,
+          "loss_action": 2.592519521713257,
+          "loss_video": 0.26488178968429565,
+          "grad_norm": 5.988976955413818
+        },
+        {
+          "step": 300,
+          "loss_avg": 2.540003776550293,
+          "loss_action": 2.278432846069336,
+          "loss_video": 0.26157087087631226,
+          "grad_norm": 4.450925827026367
+        },
+        {
+          "step": 400,
+          "loss_avg": 2.3397510051727295,
+          "loss_action": 2.0807480812072754,
+          "loss_video": 0.25900280475616455,
+          "grad_norm": 3.434527635574341
+        },
+        {
+          "step": 500,
+          "loss_avg": 2.1765236854553223,
+          "loss_action": 1.9122146368026733,
+          "loss_video": 0.2643093466758728,
+          "grad_norm": 2.88199520111084
+        },
+        {
+          "step": 600,
+          "loss_avg": 1.963718295097351,
+          "loss_action": 1.6993037462234497,
+          "loss_video": 0.26441460847854614,
+          "grad_norm": 2.888516664505005
+        },
+        {
+          "step": 700,
+          "loss_avg": 1.8961513042449951,
+          "loss_action": 1.6274625062942505,
+          "loss_video": 0.26868897676467896,
+          "grad_norm": 3.187002658843994
+        },
+        {
+          "step": 800,
+          "loss_avg": 1.8507356643676758,
+          "loss_action": 1.5812466144561768,
+          "loss_video": 0.269489049911499,
+          "grad_norm": 2.026655673980713
+        },
+        {
+          "step": 900,
+          "loss_avg": 1.8344305753707886,
+          "loss_action": 1.5615218877792358,
+          "loss_video": 0.2729085683822632,
+          "grad_norm": 2.023503303527832
+        },
+        {
+          "step": 1000,
+          "loss_avg": 1.771673560142517,
+          "loss_action": 1.4972176551818848,
+          "loss_video": 0.2744559943675995,
+          "grad_norm": 1.64546537399292
+        },
+        {
+          "step": 1100,
+          "loss_avg": 1.7619094848632812,
+          "loss_action": 1.4849945306777954,
+          "loss_video": 0.27691519260406494,
+          "grad_norm": 1.5087428092956543
+        },
+        {
+          "step": 1200,
+          "loss_avg": 1.700783133506775,
+          "loss_action": 1.427668571472168,
+          "loss_video": 0.27311456203460693,
+          "grad_norm": 1.3464603424072266
+        },
+        {
+          "step": 1300,
+          "loss_avg": 1.6726675033569336,
+          "loss_action": 1.399580955505371,
+          "loss_video": 0.2730865776538849,
+          "grad_norm": 1.985079050064087
+        },
+        {
+          "step": 1400,
+          "loss_avg": 1.6187467575073242,
+          "loss_action": 1.3506805896759033,
+          "loss_video": 0.2680661380290985,
+          "grad_norm": 1.2627443075180054
+        },
+        {
+          "step": 1500,
+          "loss_avg": 1.5930758714675903,
+          "loss_action": 1.3245115280151367,
+          "loss_video": 0.26856428384780884,
+          "grad_norm": 1.1010689735412598
+        },
+        {
+          "step": 1600,
+          "loss_avg": 1.5759135484695435,
+          "loss_action": 1.3133121728897095,
+          "loss_video": 0.2626013457775116,
+          "grad_norm": 1.268715262413025
+        },
+        {
+          "step": 1700,
+          "loss_avg": 1.5574270486831665,
+          "loss_action": 1.2943801879882812,
+          "loss_video": 0.26304683089256287,
+          "grad_norm": 1.0694284439086914
+        },
+        {
+          "step": 1800,
+          "loss_avg": 1.5262424945831299,
+          "loss_action": 1.263799786567688,
+          "loss_video": 0.2624427378177643,
+          "grad_norm": 1.0593522787094116
+        },
+        {
+          "step": 1900,
+          "loss_avg": 1.5298380851745605,
+          "loss_action": 1.2750381231307983,
+          "loss_video": 0.25479987263679504,
+          "grad_norm": 1.1993865966796875
+        },
+        {
+          "step": 2000,
+          "loss_avg": 1.4942268133163452,
+          "loss_action": 1.2413760423660278,
+          "loss_video": 0.25285089015960693,
+          "grad_norm": 0.9750683307647705
+        },
+        {
+          "step": 2100,
+          "loss_avg": 1.4807772636413574,
+          "loss_action": 1.230757236480713,
+          "loss_video": 0.2500201165676117,
+          "grad_norm": 0.8929034471511841
+        },
+        {
+          "step": 2200,
+          "loss_avg": 1.4474862813949585,
+          "loss_action": 1.1957902908325195,
+          "loss_video": 0.2516957223415375,
+          "grad_norm": 0.9133365750312805
+        },
+        {
+          "step": 2300,
+          "loss_avg": 1.4529091119766235,
+          "loss_action": 1.2021373510360718,
+          "loss_video": 0.25077182054519653,
+          "grad_norm": 0.7804755568504333
+        },
+        {
+          "step": 2400,
+          "loss_avg": 1.430734395980835,
+          "loss_action": 1.1814457178115845,
+          "loss_video": 0.2492886334657669,
+          "grad_norm": 0.9958043098449707
+        },
+        {
+          "step": 2500,
+          "loss_avg": 1.4250339269638062,
+          "loss_action": 1.1807305812835693,
+          "loss_video": 0.24430349469184875,
+          "grad_norm": 0.8382647037506104
+        },
+        {
+          "step": 2600,
+          "loss_avg": 1.4027732610702515,
+          "loss_action": 1.1572567224502563,
+          "loss_video": 0.24551637470722198,
+          "grad_norm": 0.8470733761787415
+        },
+        {
+          "step": 2700,
+          "loss_avg": 1.391321063041687,
+          "loss_action": 1.1507210731506348,
+          "loss_video": 0.24060015380382538,
+          "grad_norm": 0.9122085571289062
+        },
+        {
+          "step": 2800,
+          "loss_avg": 1.3638255596160889,
+          "loss_action": 1.1271159648895264,
+          "loss_video": 0.23670955002307892,
+          "grad_norm": 1.048654317855835
+        },
+        {
+          "step": 2900,
+          "loss_avg": 1.3520046472549438,
+          "loss_action": 1.1131001710891724,
+          "loss_video": 0.2389044165611267,
+          "grad_norm": 0.9765047430992126
+        },
+        {
+          "step": 3000,
+          "loss_avg": 1.356533169746399,
+          "loss_action": 1.1183685064315796,
+          "loss_video": 0.2381647825241089,
+          "grad_norm": 0.8623809814453125
+        },
+        {
+          "step": 3100,
+          "loss_avg": 1.346144199371338,
+          "loss_action": 1.1081430912017822,
+          "loss_video": 0.23800115287303925,
+          "grad_norm": 0.8644613027572632
+        },
+        {
+          "step": 3200,
+          "loss_avg": 1.3355348110198975,
+          "loss_action": 1.1008297204971313,
+          "loss_video": 0.23470506072044373,
+          "grad_norm": 0.8085513114929199
+        },
+        {
+          "step": 3300,
+          "loss_avg": 1.3158410787582397,
+          "loss_action": 1.0809781551361084,
+          "loss_video": 0.234862819314003,
+          "grad_norm": 0.8213847279548645
+        },
+        {
+          "step": 3400,
+          "loss_avg": 1.309049129486084,
+          "loss_action": 1.073980450630188,
+          "loss_video": 0.23506881296634674,
+          "grad_norm": 0.7155970931053162
+        },
+        {
+          "step": 3500,
+          "loss_avg": 1.2847949266433716,
+          "loss_action": 1.055287480354309,
+          "loss_video": 0.22950749099254608,
+          "grad_norm": 1.0605000257492065
+        },
+        {
+          "step": 3600,
+          "loss_avg": 1.28350031375885,
+          "loss_action": 1.052921175956726,
+          "loss_video": 0.2305791825056076,
+          "grad_norm": 0.8968865871429443
+        },
+        {
+          "step": 3700,
+          "loss_avg": 1.2750588655471802,
+          "loss_action": 1.0470950603485107,
+          "loss_video": 0.22796379029750824,
+          "grad_norm": 0.7568545937538147
+        },
+        {
+          "step": 3800,
+          "loss_avg": 1.2470519542694092,
+          "loss_action": 1.0183379650115967,
+          "loss_video": 0.2287140041589737,
+          "grad_norm": 0.8750972151756287
+        },
+        {
+          "step": 3900,
+          "loss_avg": 1.2562811374664307,
+          "loss_action": 1.0281985998153687,
+          "loss_video": 0.22808270156383514,
+          "grad_norm": 0.7965667247772217
+        },
+        {
+          "step": 4000,
+          "loss_avg": 1.2463096380233765,
+          "loss_action": 1.0212265253067017,
+          "loss_video": 0.22508305311203003,
+          "grad_norm": 0.8777480125427246
+        },
+        {
+          "step": 4100,
+          "loss_avg": 1.2337405681610107,
+          "loss_action": 1.005794882774353,
+          "loss_video": 0.22794578969478607,
+          "grad_norm": 0.7790457606315613
+        },
+        {
+          "step": 4200,
+          "loss_avg": 1.229027509689331,
+          "loss_action": 1.004077434539795,
+          "loss_video": 0.22495004534721375,
+          "grad_norm": 0.8087140917778015
+        },
+        {
+          "step": 4300,
+          "loss_avg": 1.2088754177093506,
+          "loss_action": 0.9850132465362549,
+          "loss_video": 0.2238621860742569,
+          "grad_norm": 0.6993375420570374
+        },
+        {
+          "step": 4400,
+          "loss_avg": 1.1993588209152222,
+          "loss_action": 0.9738919734954834,
+          "loss_video": 0.225466787815094,
+          "grad_norm": 0.7593303918838501
+        },
+        {
+          "step": 4500,
+          "loss_avg": 1.2058141231536865,
+          "loss_action": 0.9805888533592224,
+          "loss_video": 0.2252252995967865,
+          "grad_norm": 0.8484435081481934
+        },
+        {
+          "step": 4600,
+          "loss_avg": 1.1910712718963623,
+          "loss_action": 0.9683042764663696,
+          "loss_video": 0.2227669209241867,
+          "grad_norm": 0.7631695866584778
+        },
+        {
+          "step": 4700,
+          "loss_avg": 1.1847105026245117,
+          "loss_action": 0.9636838436126709,
+          "loss_video": 0.2210264652967453,
+          "grad_norm": 0.7777891159057617
+        },
+        {
+          "step": 4800,
+          "loss_avg": 1.170140266418457,
+          "loss_action": 0.9476609230041504,
+          "loss_video": 0.22247928380966187,
+          "grad_norm": 0.8673024773597717
+        },
+        {
+          "step": 4900,
+          "loss_avg": 1.1543163061141968,
+          "loss_action": 0.9347308278083801,
+          "loss_video": 0.21958546340465546,
+          "grad_norm": 0.7216329574584961
+        },
+        {
+          "step": 5000,
+          "loss_avg": 1.161676287651062,
+          "loss_action": 0.9414289593696594,
+          "loss_video": 0.2202472686767578,
+          "grad_norm": 0.7766730189323425
+        },
+        {
+          "step": 5100,
+          "loss_avg": 1.142645239830017,
+          "loss_action": 0.9258785247802734,
+          "loss_video": 0.21676670014858246,
+          "grad_norm": 0.8513014912605286
+        },
+        {
+          "step": 5200,
+          "loss_avg": 1.1432048082351685,
+          "loss_action": 0.9208261966705322,
+          "loss_video": 0.22237850725650787,
+          "grad_norm": 0.6829745769500732
+        },
+        {
+          "step": 5300,
+          "loss_avg": 1.1333378553390503,
+          "loss_action": 0.9171916246414185,
+          "loss_video": 0.21614612638950348,
+          "grad_norm": 0.8940281867980957
+        },
+        {
+          "step": 5400,
+          "loss_avg": 1.114578366279602,
+          "loss_action": 0.8997186422348022,
+          "loss_video": 0.21485966444015503,
+          "grad_norm": 0.7018247842788696
+        },
+        {
+          "step": 5500,
+          "loss_avg": 1.1028441190719604,
+          "loss_action": 0.8854435682296753,
+          "loss_video": 0.21740053594112396,
+          "grad_norm": 0.6821803450584412
+        },
+        {
+          "step": 5600,
+          "loss_avg": 1.0985773801803589,
+          "loss_action": 0.8800628185272217,
+          "loss_video": 0.2185145914554596,
+          "grad_norm": 0.7757182121276855
+        },
+        {
+          "step": 5700,
+          "loss_avg": 1.0826802253723145,
+          "loss_action": 0.8694649338722229,
+          "loss_video": 0.21321535110473633,
+          "grad_norm": 0.6633866429328918
+        },
+        {
+          "step": 5800,
+          "loss_avg": 1.0846266746520996,
+          "loss_action": 0.8686679005622864,
+          "loss_video": 0.21595871448516846,
+          "grad_norm": 0.8392826914787292
+        },
+        {
+          "step": 5900,
+          "loss_avg": 1.0716581344604492,
+          "loss_action": 0.8566491007804871,
+          "loss_video": 0.21500885486602783,
+          "grad_norm": 0.8146742582321167
+        },
+        {
+          "step": 6000,
+          "loss_avg": 1.0625265836715698,
+          "loss_action": 0.8512628078460693,
+          "loss_video": 0.21126388013362885,
+          "grad_norm": 0.7455263137817383
+        },
+        {
+          "step": 6100,
+          "loss_avg": 1.0426337718963623,
+          "loss_action": 0.8297807574272156,
+          "loss_video": 0.21285301446914673,
+          "grad_norm": 0.6850327849388123
+        },
+        {
+          "step": 6200,
+          "loss_avg": 1.0425658226013184,
+          "loss_action": 0.8303213715553284,
+          "loss_video": 0.21224445104599,
+          "grad_norm": 0.7518435120582581
+        },
+        {
+          "step": 6300,
+          "loss_avg": 1.055908203125,
+          "loss_action": 0.8458036780357361,
+          "loss_video": 0.2101045399904251,
+          "grad_norm": 0.6628816723823547
+        },
+        {
+          "step": 6400,
+          "loss_avg": 1.0202758312225342,
+          "loss_action": 0.8103570342063904,
+          "loss_video": 0.20991890132427216,
+          "grad_norm": 0.7432014346122742
+        },
+        {
+          "step": 6500,
+          "loss_avg": 1.0112526416778564,
+          "loss_action": 0.7998600602149963,
+          "loss_video": 0.21139247715473175,
+          "grad_norm": 0.8141800165176392
+        },
+        {
+          "step": 6600,
+          "loss_avg": 1.0132430791854858,
+          "loss_action": 0.8034141659736633,
+          "loss_video": 0.20982876420021057,
+          "grad_norm": 0.8293516635894775
+        },
+        {
+          "step": 6700,
+          "loss_avg": 1.001711130142212,
+          "loss_action": 0.7895979881286621,
+          "loss_video": 0.2121131867170334,
+          "grad_norm": 0.8759422898292542
+        },
+        {
+          "step": 6800,
+          "loss_avg": 0.9912627935409546,
+          "loss_action": 0.7813687324523926,
+          "loss_video": 0.20989403128623962,
+          "grad_norm": 0.6311211585998535
+        },
+        {
+          "step": 6900,
+          "loss_avg": 0.9798881411552429,
+          "loss_action": 0.7720348834991455,
+          "loss_video": 0.2078532725572586,
+          "grad_norm": 0.7005434632301331
+        },
+        {
+          "step": 7000,
+          "loss_avg": 0.9816975593566895,
+          "loss_action": 0.7745299339294434,
+          "loss_video": 0.20716775953769684,
+          "grad_norm": 0.688703179359436
+        },
+        {
+          "step": 7100,
+          "loss_avg": 0.9543419480323792,
+          "loss_action": 0.7481266856193542,
+          "loss_video": 0.20621533691883087,
+          "grad_norm": 0.8178362846374512
+        },
+        {
+          "step": 7200,
+          "loss_avg": 0.9441271424293518,
+          "loss_action": 0.7400378584861755,
+          "loss_video": 0.20408934354782104,
+          "grad_norm": 1.110840916633606
+        },
+        {
+          "step": 7300,
+          "loss_avg": 0.9417588114738464,
+          "loss_action": 0.738487720489502,
+          "loss_video": 0.20327098667621613,
+          "grad_norm": 0.7616607546806335
+        },
+        {
+          "step": 7400,
+          "loss_avg": 0.9361196756362915,
+          "loss_action": 0.730193018913269,
+          "loss_video": 0.20592670142650604,
+          "grad_norm": 0.7007233500480652
+        },
+        {
+          "step": 7500,
+          "loss_avg": 0.9300438165664673,
+          "loss_action": 0.7267725467681885,
+          "loss_video": 0.20327113568782806,
+          "grad_norm": 0.7813974618911743
+        },
+        {
+          "step": 7600,
+          "loss_avg": 0.9203916788101196,
+          "loss_action": 0.7168211340904236,
+          "loss_video": 0.20357045531272888,
+          "grad_norm": 0.651666522026062
+        },
+        {
+          "step": 7700,
+          "loss_avg": 0.9050437808036804,
+          "loss_action": 0.7023546099662781,
+          "loss_video": 0.20268931984901428,
+          "grad_norm": 0.6575162410736084
+        },
+        {
+          "step": 7800,
+          "loss_avg": 0.8941612243652344,
+          "loss_action": 0.6945968866348267,
+          "loss_video": 0.19956433773040771,
+          "grad_norm": 0.9361141920089722
+        },
+        {
+          "step": 7900,
+          "loss_avg": 0.8860142230987549,
+          "loss_action": 0.6856187582015991,
+          "loss_video": 0.20039553940296173,
+          "grad_norm": 0.7177183628082275
+        },
+        {
+          "step": 8000,
+          "loss_avg": 0.8768427968025208,
+          "loss_action": 0.6758975386619568,
+          "loss_video": 0.20094530284404755,
+          "grad_norm": 0.7071986794471741
+        },
+        {
+          "step": 8100,
+          "loss_avg": 0.8588961958885193,
+          "loss_action": 0.6591758728027344,
+          "loss_video": 0.19972023367881775,
+          "grad_norm": 0.7523804903030396
+        },
+        {
+          "step": 8200,
+          "loss_avg": 0.8631558418273926,
+          "loss_action": 0.6610920429229736,
+          "loss_video": 0.2020636349916458,
+          "grad_norm": 0.6822442412376404
+        },
+        {
+          "step": 8300,
+          "loss_avg": 0.8517248630523682,
+          "loss_action": 0.6507480144500732,
+          "loss_video": 0.20097702741622925,
+          "grad_norm": 0.6965728998184204
+        },
+        {
+          "step": 8400,
+          "loss_avg": 0.8462840914726257,
+          "loss_action": 0.6478761434555054,
+          "loss_video": 0.19840791821479797,
+          "grad_norm": 0.6192175149917603
+        },
+        {
+          "step": 8500,
+          "loss_avg": 0.8338494300842285,
+          "loss_action": 0.6358065605163574,
+          "loss_video": 0.19804275035858154,
+          "grad_norm": 0.6821231245994568
+        },
+        {
+          "step": 8600,
+          "loss_avg": 0.8212792873382568,
+          "loss_action": 0.6247251629829407,
+          "loss_video": 0.19655416905879974,
+          "grad_norm": 0.859127402305603
+        },
+        {
+          "step": 8700,
+          "loss_avg": 0.813179612159729,
+          "loss_action": 0.6140644550323486,
+          "loss_video": 0.19911518692970276,
+          "grad_norm": 0.6890743374824524
+        },
+        {
+          "step": 8800,
+          "loss_avg": 0.8116114735603333,
+          "loss_action": 0.6159766912460327,
+          "loss_video": 0.19563479721546173,
+          "grad_norm": 0.6606311798095703
+        },
+        {
+          "step": 8900,
+          "loss_avg": 0.7940477132797241,
+          "loss_action": 0.5971782803535461,
+          "loss_video": 0.19686931371688843,
+          "grad_norm": 0.7367857694625854
+        },
+        {
+          "step": 9000,
+          "loss_avg": 0.7834246158599854,
+          "loss_action": 0.5894497036933899,
+          "loss_video": 0.19397485256195068,
+          "grad_norm": 0.6277905702590942
+        },
+        {
+          "step": 9100,
+          "loss_avg": 0.7827807664871216,
+          "loss_action": 0.5873035192489624,
+          "loss_video": 0.19547723233699799,
+          "grad_norm": 0.7046442031860352
+        },
+        {
+          "step": 9200,
+          "loss_avg": 0.7696653008460999,
+          "loss_action": 0.5759270191192627,
+          "loss_video": 0.19373828172683716,
+          "grad_norm": 0.6181734204292297
+        },
+        {
+          "step": 9300,
+          "loss_avg": 0.7713221907615662,
+          "loss_action": 0.5772126913070679,
+          "loss_video": 0.19410938024520874,
+          "grad_norm": 0.8224949240684509
+        },
+        {
+          "step": 9400,
+          "loss_avg": 0.7528203725814819,
+          "loss_action": 0.5605530142784119,
+          "loss_video": 0.19226743280887604,
+          "grad_norm": 0.6209402084350586
+        },
+        {
+          "step": 9500,
+          "loss_avg": 0.73927903175354,
+          "loss_action": 0.5491029620170593,
+          "loss_video": 0.19017596542835236,
+          "grad_norm": 0.6763946413993835
+        },
+        {
+          "step": 9600,
+          "loss_avg": 0.7372415065765381,
+          "loss_action": 0.5450515151023865,
+          "loss_video": 0.19219015538692474,
+          "grad_norm": 0.7775872945785522
+        },
+        {
+          "step": 9700,
+          "loss_avg": 0.7383617162704468,
+          "loss_action": 0.5474610924720764,
+          "loss_video": 0.19090062379837036,
+          "grad_norm": 0.7174047827720642
+        },
+        {
+          "step": 9800,
+          "loss_avg": 0.7265275716781616,
+          "loss_action": 0.5350192785263062,
+          "loss_video": 0.1915082186460495,
+          "grad_norm": 0.6086304783821106
+        },
+        {
+          "step": 9900,
+          "loss_avg": 0.714873731136322,
+          "loss_action": 0.5250860452651978,
+          "loss_video": 0.18978768587112427,
+          "grad_norm": 0.8169491291046143
+        },
+        {
+          "step": 10000,
+          "loss_avg": 0.714464545249939,
+          "loss_action": 0.5261135697364807,
+          "loss_video": 0.18835097551345825,
+          "grad_norm": 0.688934326171875
+        },
+        {
+          "step": 10100,
+          "loss_avg": 0.7016464471817017,
+          "loss_action": 0.5137118697166443,
+          "loss_video": 0.18793445825576782,
+          "grad_norm": 0.646674394607544
+        },
+        {
+          "step": 10200,
+          "loss_avg": 0.6949414014816284,
+          "loss_action": 0.5068165063858032,
+          "loss_video": 0.18812495470046997,
+          "grad_norm": 0.56813645362854
+        },
+        {
+          "step": 10300,
+          "loss_avg": 0.6797929406166077,
+          "loss_action": 0.4914099872112274,
+          "loss_video": 0.18838295340538025,
+          "grad_norm": 0.6175310611724854
+        },
+        {
+          "step": 10400,
+          "loss_avg": 0.678260326385498,
+          "loss_action": 0.4910360276699066,
+          "loss_video": 0.1872243881225586,
+          "grad_norm": 0.6307046413421631
+        },
+        {
+          "step": 10500,
+          "loss_avg": 0.6681995987892151,
+          "loss_action": 0.4800378382205963,
+          "loss_video": 0.1881617307662964,
+          "grad_norm": 0.6435042023658752
+        },
+        {
+          "step": 10600,
+          "loss_avg": 0.6682025194168091,
+          "loss_action": 0.4823518395423889,
+          "loss_video": 0.1858506202697754,
+          "grad_norm": 0.7471808195114136
+        },
+        {
+          "step": 10700,
+          "loss_avg": 0.6565273404121399,
+          "loss_action": 0.4685070812702179,
+          "loss_video": 0.18802028894424438,
+          "grad_norm": 0.836086630821228
+        },
+        {
+          "step": 10800,
+          "loss_avg": 0.6520254611968994,
+          "loss_action": 0.46606749296188354,
+          "loss_video": 0.18595802783966064,
+          "grad_norm": 0.6146746873855591
+        },
+        {
+          "step": 10900,
+          "loss_avg": 0.6433771252632141,
+          "loss_action": 0.45806804299354553,
+          "loss_video": 0.18530911207199097,
+          "grad_norm": 0.6441597938537598
+        },
+        {
+          "step": 11000,
+          "loss_avg": 0.6394802331924438,
+          "loss_action": 0.4548660218715668,
+          "loss_video": 0.18461431562900543,
+          "grad_norm": 0.6528484225273132
+        },
+        {
+          "step": 11100,
+          "loss_avg": 0.63118577003479,
+          "loss_action": 0.44825631380081177,
+          "loss_video": 0.18292950093746185,
+          "grad_norm": 0.6405248045921326
+        },
+        {
+          "step": 11200,
+          "loss_avg": 0.6180262565612793,
+          "loss_action": 0.43556249141693115,
+          "loss_video": 0.18246369063854218,
+          "grad_norm": 0.7143428921699524
+        },
+        {
+          "step": 11300,
+          "loss_avg": 0.6176983118057251,
+          "loss_action": 0.4348939061164856,
+          "loss_video": 0.18280445039272308,
+          "grad_norm": 0.5445573925971985
+        },
+        {
+          "step": 11400,
+          "loss_avg": 0.6078438758850098,
+          "loss_action": 0.42896389961242676,
+          "loss_video": 0.17888003587722778,
+          "grad_norm": 0.5147417783737183
+        },
+        {
+          "step": 11500,
+          "loss_avg": 0.6019917130470276,
+          "loss_action": 0.4211408197879791,
+          "loss_video": 0.18085090816020966,
+          "grad_norm": 0.695602536201477
+        },
+        {
+          "step": 11600,
+          "loss_avg": 0.5924761295318604,
+          "loss_action": 0.4114959239959717,
+          "loss_video": 0.18098019063472748,
+          "grad_norm": 0.6599805951118469
+        },
+        {
+          "step": 11700,
+          "loss_avg": 0.5951587557792664,
+          "loss_action": 0.4150562286376953,
+          "loss_video": 0.18010243773460388,
+          "grad_norm": 0.5871511101722717
+        },
+        {
+          "step": 11800,
+          "loss_avg": 0.5789387226104736,
+          "loss_action": 0.3982173800468445,
+          "loss_video": 0.18072137236595154,
+          "grad_norm": 0.6119861006736755
+        },
+        {
+          "step": 11900,
+          "loss_avg": 0.5791566967964172,
+          "loss_action": 0.3965911865234375,
+          "loss_video": 0.18256549537181854,
+          "grad_norm": 0.5879112482070923
+        },
+        {
+          "step": 12000,
+          "loss_avg": 0.5671369433403015,
+          "loss_action": 0.3882957100868225,
+          "loss_video": 0.17884129285812378,
+          "grad_norm": 0.665837287902832
+        },
+        {
+          "step": 12100,
+          "loss_avg": 0.5645677447319031,
+          "loss_action": 0.3847925066947937,
+          "loss_video": 0.17977511882781982,
+          "grad_norm": 0.6080119609832764
+        },
+        {
+          "step": 12200,
+          "loss_avg": 0.555083155632019,
+          "loss_action": 0.3783840239048004,
+          "loss_video": 0.1766992062330246,
+          "grad_norm": 0.705576479434967
+        },
+        {
+          "step": 12300,
+          "loss_avg": 0.5463469624519348,
+          "loss_action": 0.36864158511161804,
+          "loss_video": 0.17770537734031677,
+          "grad_norm": 0.6811886429786682
+        },
+        {
+          "step": 12400,
+          "loss_avg": 0.5484796166419983,
+          "loss_action": 0.3710080683231354,
+          "loss_video": 0.1774715781211853,
+          "grad_norm": 0.5532658696174622
+        },
+        {
+          "step": 12500,
+          "loss_avg": 0.5380535125732422,
+          "loss_action": 0.36138293147087097,
+          "loss_video": 0.17667049169540405,
+          "grad_norm": 0.5605700612068176
+        },
+        {
+          "step": 12600,
+          "loss_avg": 0.5376015305519104,
+          "loss_action": 0.358999103307724,
+          "loss_video": 0.17860247194766998,
+          "grad_norm": 0.5780671238899231
+        },
+        {
+          "step": 12700,
+          "loss_avg": 0.529776930809021,
+          "loss_action": 0.3531893193721771,
+          "loss_video": 0.17658759653568268,
+          "grad_norm": 0.5927363038063049
+        },
+        {
+          "step": 12800,
+          "loss_avg": 0.5248804092407227,
+          "loss_action": 0.3483425974845886,
+          "loss_video": 0.17653781175613403,
+          "grad_norm": 0.5418438911437988
+        },
+        {
+          "step": 12900,
+          "loss_avg": 0.5208722949028015,
+          "loss_action": 0.3451042175292969,
+          "loss_video": 0.17576810717582703,
+          "grad_norm": 0.5578563213348389
+        },
+        {
+          "step": 13000,
+          "loss_avg": 0.5117371082305908,
+          "loss_action": 0.337382048368454,
+          "loss_video": 0.17435501515865326,
+          "grad_norm": 0.6232565641403198
+        },
+        {
+          "step": 13100,
+          "loss_avg": 0.5082502961158752,
+          "loss_action": 0.3348660171031952,
+          "loss_video": 0.17338423430919647,
+          "grad_norm": 0.608160138130188
+        },
+        {
+          "step": 13200,
+          "loss_avg": 0.5022769570350647,
+          "loss_action": 0.33073875308036804,
+          "loss_video": 0.17153823375701904,
+          "grad_norm": 0.6007152199745178
+        },
+        {
+          "step": 13300,
+          "loss_avg": 0.4982377588748932,
+          "loss_action": 0.32483333349227905,
+          "loss_video": 0.1734044998884201,
+          "grad_norm": 0.6633473038673401
+        },
+        {
+          "step": 13400,
+          "loss_avg": 0.49265578389167786,
+          "loss_action": 0.31796953082084656,
+          "loss_video": 0.1746862381696701,
+          "grad_norm": 0.6007294058799744
+        },
+        {
+          "step": 13500,
+          "loss_avg": 0.4879266023635864,
+          "loss_action": 0.3137008547782898,
+          "loss_video": 0.1742257922887802,
+          "grad_norm": 0.5627210140228271
+        },
+        {
+          "step": 13600,
+          "loss_avg": 0.47816359996795654,
+          "loss_action": 0.30540597438812256,
+          "loss_video": 0.17275764048099518,
+          "grad_norm": 0.5189915299415588
+        },
+        {
+          "step": 13700,
+          "loss_avg": 0.4730209410190582,
+          "loss_action": 0.3006128966808319,
+          "loss_video": 0.17240802943706512,
+          "grad_norm": 0.6715206503868103
+        },
+        {
+          "step": 13800,
+          "loss_avg": 0.4704531729221344,
+          "loss_action": 0.3004542291164398,
+          "loss_video": 0.1699989140033722,
+          "grad_norm": 0.531599760055542
+        },
+        {
+          "step": 13900,
+          "loss_avg": 0.4712885320186615,
+          "loss_action": 0.29879438877105713,
+          "loss_video": 0.1724940538406372,
+          "grad_norm": 0.6331201791763306
+        },
+        {
+          "step": 14000,
+          "loss_avg": 0.4607081711292267,
+          "loss_action": 0.2898206412792206,
+          "loss_video": 0.1708875596523285,
+          "grad_norm": 0.5198376774787903
+        },
+        {
+          "step": 14100,
+          "loss_avg": 0.455073744058609,
+          "loss_action": 0.2862004041671753,
+          "loss_video": 0.1688733994960785,
+          "grad_norm": 0.5603360533714294
+        },
+        {
+          "step": 14200,
+          "loss_avg": 0.4503442347049713,
+          "loss_action": 0.2795219123363495,
+          "loss_video": 0.17082229256629944,
+          "grad_norm": 0.5821938514709473
+        },
+        {
+          "step": 14300,
+          "loss_avg": 0.4514680504798889,
+          "loss_action": 0.2826177775859833,
+          "loss_video": 0.16885027289390564,
+          "grad_norm": 0.5394640564918518
+        },
+        {
+          "step": 14400,
+          "loss_avg": 0.4417402744293213,
+          "loss_action": 0.27364790439605713,
+          "loss_video": 0.16809239983558655,
+          "grad_norm": 0.4983404278755188
+        },
+        {
+          "step": 14500,
+          "loss_avg": 0.43954408168792725,
+          "loss_action": 0.2694956958293915,
+          "loss_video": 0.17004838585853577,
+          "grad_norm": 0.5782759785652161
+        },
+        {
+          "step": 14600,
+          "loss_avg": 0.43347275257110596,
+          "loss_action": 0.2646278142929077,
+          "loss_video": 0.16884484887123108,
+          "grad_norm": 0.5099656581878662
+        },
+        {
+          "step": 14700,
+          "loss_avg": 0.43340080976486206,
+          "loss_action": 0.26535436511039734,
+          "loss_video": 0.16804641485214233,
+          "grad_norm": 0.5181758999824524
+        },
+        {
+          "step": 14800,
+          "loss_avg": 0.42553478479385376,
+          "loss_action": 0.2577822506427765,
+          "loss_video": 0.16775253415107727,
+          "grad_norm": 0.5052973628044128
+        },
+        {
+          "step": 14900,
+          "loss_avg": 0.4238382577896118,
+          "loss_action": 0.25441238284111023,
+          "loss_video": 0.16942590475082397,
+          "grad_norm": 0.509818971157074
+        },
+        {
+          "step": 15000,
+          "loss_avg": 0.42305514216423035,
+          "loss_action": 0.2542831599712372,
+          "loss_video": 0.16877193748950958,
+          "grad_norm": 0.5521916151046753
+        },
+        {
+          "step": 15100,
+          "loss_avg": 0.41088318824768066,
+          "loss_action": 0.24342750012874603,
+          "loss_video": 0.16745562851428986,
+          "grad_norm": 0.5339102149009705
+        },
+        {
+          "step": 15200,
+          "loss_avg": 0.40951263904571533,
+          "loss_action": 0.24157729744911194,
+          "loss_video": 0.1679353564977646,
+          "grad_norm": 0.5944010615348816
+        },
+        {
+          "step": 15300,
+          "loss_avg": 0.40484818816185,
+          "loss_action": 0.23720374703407288,
+          "loss_video": 0.16764451563358307,
+          "grad_norm": 0.5091965794563293
+        },
+        {
+          "step": 15400,
+          "loss_avg": 0.40526282787323,
+          "loss_action": 0.23896335065364838,
+          "loss_video": 0.1662994623184204,
+          "grad_norm": 0.5116689205169678
+        },
+        {
+          "step": 15500,
+          "loss_avg": 0.3997718393802643,
+          "loss_action": 0.23145216703414917,
+          "loss_video": 0.1683196872472763,
+          "grad_norm": 0.5297368764877319
+        },
+        {
+          "step": 15600,
+          "loss_avg": 0.39125582575798035,
+          "loss_action": 0.22674083709716797,
+          "loss_video": 0.16451497375965118,
+          "grad_norm": 0.5817136764526367
+        },
+        {
+          "step": 15700,
+          "loss_avg": 0.39732059836387634,
+          "loss_action": 0.2305646538734436,
+          "loss_video": 0.16675595939159393,
+          "grad_norm": 0.6052059531211853
+        },
+        {
+          "step": 15800,
+          "loss_avg": 0.38916507363319397,
+          "loss_action": 0.22181151807308197,
+          "loss_video": 0.1673535853624344,
+          "grad_norm": 0.5420732498168945
+        },
+        {
+          "step": 15900,
+          "loss_avg": 0.3803349435329437,
+          "loss_action": 0.21535103023052216,
+          "loss_video": 0.16498389840126038,
+          "grad_norm": 0.4923853874206543
+        },
+        {
+          "step": 16000,
+          "loss_avg": 0.3804614543914795,
+          "loss_action": 0.2162109762430191,
+          "loss_video": 0.16425049304962158,
+          "grad_norm": 0.5174093246459961
+        },
+        {
+          "step": 16100,
+          "loss_avg": 0.37960684299468994,
+          "loss_action": 0.21286796033382416,
+          "loss_video": 0.16673892736434937,
+          "grad_norm": 0.48113104701042175
+        },
+        {
+          "step": 16200,
+          "loss_avg": 0.3734821081161499,
+          "loss_action": 0.21028362214565277,
+          "loss_video": 0.16319851577281952,
+          "grad_norm": 0.5554981231689453
+        },
+        {
+          "step": 16300,
+          "loss_avg": 0.3711097836494446,
+          "loss_action": 0.20570263266563416,
+          "loss_video": 0.16540713608264923,
+          "grad_norm": 0.5589542984962463
+        },
+        {
+          "step": 16400,
+          "loss_avg": 0.37296798825263977,
+          "loss_action": 0.20831890404224396,
+          "loss_video": 0.16464905440807343,
+          "grad_norm": 0.5750865340232849
+        },
+        {
+          "step": 16500,
+          "loss_avg": 0.3666422367095947,
+          "loss_action": 0.20173834264278412,
+          "loss_video": 0.16490386426448822,
+          "grad_norm": 0.4917828142642975
+        },
+        {
+          "step": 16600,
+          "loss_avg": 0.3606920540332794,
+          "loss_action": 0.19816644489765167,
+          "loss_video": 0.16252560913562775,
+          "grad_norm": 0.45267099142074585
+        },
+        {
+          "step": 16700,
+          "loss_avg": 0.3594500720500946,
+          "loss_action": 0.19601775705814362,
+          "loss_video": 0.16343232989311218,
+          "grad_norm": 0.4633577764034271
+        },
+        {
+          "step": 16800,
+          "loss_avg": 0.35336968302726746,
+          "loss_action": 0.18970340490341187,
+          "loss_video": 0.16366618871688843,
+          "grad_norm": 0.494595468044281
+        },
+        {
+          "step": 16900,
+          "loss_avg": 0.35479187965393066,
+          "loss_action": 0.1908322125673294,
+          "loss_video": 0.16395968198776245,
+          "grad_norm": 0.514021098613739
+        },
+        {
+          "step": 17000,
+          "loss_avg": 0.3541567623615265,
+          "loss_action": 0.19028063118457794,
+          "loss_video": 0.16387617588043213,
+          "grad_norm": 0.4937071204185486
+        },
+        {
+          "step": 17100,
+          "loss_avg": 0.3517683744430542,
+          "loss_action": 0.18803024291992188,
+          "loss_video": 0.16373810172080994,
+          "grad_norm": 0.5776360034942627
+        },
+        {
+          "step": 17200,
+          "loss_avg": 0.34832289814949036,
+          "loss_action": 0.1868457794189453,
+          "loss_video": 0.16147713363170624,
+          "grad_norm": 0.44129815697669983
+        },
+        {
+          "step": 17300,
+          "loss_avg": 0.3465437591075897,
+          "loss_action": 0.18150590360164642,
+          "loss_video": 0.1650378555059433,
+          "grad_norm": 0.47368478775024414
+        },
+        {
+          "step": 17400,
+          "loss_avg": 0.3385453522205353,
+          "loss_action": 0.17597442865371704,
+          "loss_video": 0.16257095336914062,
+          "grad_norm": 0.43325093388557434
+        },
+        {
+          "step": 17500,
+          "loss_avg": 0.34067946672439575,
+          "loss_action": 0.17715883255004883,
+          "loss_video": 0.1635206639766693,
+          "grad_norm": 0.4746527075767517
+        },
+        {
+          "step": 17600,
+          "loss_avg": 0.3424251675605774,
+          "loss_action": 0.17873673141002655,
+          "loss_video": 0.16368837654590607,
+          "grad_norm": 0.507661759853363
+        },
+        {
+          "step": 17700,
+          "loss_avg": 0.3376016616821289,
+          "loss_action": 0.17645558714866638,
+          "loss_video": 0.16114608943462372,
+          "grad_norm": 0.5517488121986389
+        },
+        {
+          "step": 17800,
+          "loss_avg": 0.3390042185783386,
+          "loss_action": 0.1763898879289627,
+          "loss_video": 0.16261433064937592,
+          "grad_norm": 0.5644278526306152
+        },
+        {
+          "step": 17900,
+          "loss_avg": 0.3348635733127594,
+          "loss_action": 0.1723025143146515,
+          "loss_video": 0.16256102919578552,
+          "grad_norm": 0.49625563621520996
+        },
+        {
+          "step": 18000,
+          "loss_avg": 0.33259427547454834,
+          "loss_action": 0.16942530870437622,
+          "loss_video": 0.16316895186901093,
+          "grad_norm": 0.48389655351638794
+        },
+        {
+          "step": 18100,
+          "loss_avg": 0.3288814127445221,
+          "loss_action": 0.16713784635066986,
+          "loss_video": 0.16174355149269104,
+          "grad_norm": 0.4521225690841675
+        },
+        {
+          "step": 18200,
+          "loss_avg": 0.32909947633743286,
+          "loss_action": 0.1658889800310135,
+          "loss_video": 0.16321046650409698,
+          "grad_norm": 0.4795321226119995
+        },
+        {
+          "step": 18300,
+          "loss_avg": 0.32828888297080994,
+          "loss_action": 0.16605588793754578,
+          "loss_video": 0.16223296523094177,
+          "grad_norm": 0.5125642418861389
+        },
+        {
+          "step": 18400,
+          "loss_avg": 0.3257000744342804,
+          "loss_action": 0.16330550611019135,
+          "loss_video": 0.16239453852176666,
+          "grad_norm": 0.546913743019104
+        },
+        {
+          "step": 18500,
+          "loss_avg": 0.3236706554889679,
+          "loss_action": 0.16245445609092712,
+          "loss_video": 0.16121618449687958,
+          "grad_norm": 0.4922156035900116
+        },
+        {
+          "step": 18600,
+          "loss_avg": 0.3249928951263428,
+          "loss_action": 0.16339059174060822,
+          "loss_video": 0.16160236299037933,
+          "grad_norm": 0.46264365315437317
+        },
+        {
+          "step": 18700,
+          "loss_avg": 0.3227742910385132,
+          "loss_action": 0.16162338852882385,
+          "loss_video": 0.16115087270736694,
+          "grad_norm": 0.48343074321746826
+        },
+        {
+          "step": 18800,
+          "loss_avg": 0.315786749124527,
+          "loss_action": 0.15576492249965668,
+          "loss_video": 0.1600218415260315,
+          "grad_norm": 0.4731942415237427
+        },
+        {
+          "step": 18900,
+          "loss_avg": 0.3205106258392334,
+          "loss_action": 0.15723970532417297,
+          "loss_video": 0.16327090561389923,
+          "grad_norm": 0.48126623034477234
+        },
+        {
+          "step": 19000,
+          "loss_avg": 0.31718578934669495,
+          "loss_action": 0.1546960324048996,
+          "loss_video": 0.16248977184295654,
+          "grad_norm": 0.5142598748207092
+        },
+        {
+          "step": 19100,
+          "loss_avg": 0.31797435879707336,
+          "loss_action": 0.15627950429916382,
+          "loss_video": 0.16169486939907074,
+          "grad_norm": 0.4579753279685974
+        },
+        {
+          "step": 19200,
+          "loss_avg": 0.316557377576828,
+          "loss_action": 0.1561221182346344,
+          "loss_video": 0.1604352593421936,
+          "grad_norm": 0.44631463289260864
+        },
+        {
+          "step": 19300,
+          "loss_avg": 0.3195402920246124,
+          "loss_action": 0.15751704573631287,
+          "loss_video": 0.16202324628829956,
+          "grad_norm": 0.41861870884895325
+        },
+        {
+          "step": 19400,
+          "loss_avg": 0.31484854221343994,
+          "loss_action": 0.15424232184886932,
+          "loss_video": 0.1606062352657318,
+          "grad_norm": 0.5148947238922119
+        },
+        {
+          "step": 19500,
+          "loss_avg": 0.3139609694480896,
+          "loss_action": 0.154153972864151,
+          "loss_video": 0.1598070114850998,
+          "grad_norm": 0.4734700620174408
+        },
+        {
+          "step": 19600,
+          "loss_avg": 0.3124581575393677,
+          "loss_action": 0.1507263481616974,
+          "loss_video": 0.1617317944765091,
+          "grad_norm": 0.5421496629714966
+        },
+        {
+          "step": 19700,
+          "loss_avg": 0.3188932538032532,
+          "loss_action": 0.15600374341011047,
+          "loss_video": 0.1628895252943039,
+          "grad_norm": 0.495159387588501
+        },
+        {
+          "step": 19800,
+          "loss_avg": 0.31146353483200073,
+          "loss_action": 0.1519014537334442,
+          "loss_video": 0.15956206619739532,
+          "grad_norm": 0.4915071427822113
+        },
+        {
+          "step": 19900,
+          "loss_avg": 0.31319212913513184,
+          "loss_action": 0.15363529324531555,
+          "loss_video": 0.1595568209886551,
+          "grad_norm": 0.48093676567077637
+        },
+        {
+          "step": 20000,
+          "loss_avg": 0.3117721676826477,
+          "loss_action": 0.15163187682628632,
+          "loss_video": 0.1601402908563614,
+          "grad_norm": 0.48284071683883667
+        }
+      ],
+      "val": [
+        {
+          "step": 1000,
+          "val_loss": 1.4818637371063232,
+          "action_l1": 0.12603160738945007,
+          "action_l2": 0.0492263063788414,
+          "psnr_rg": 20.53797721862793,
+          "ssim_rg": 0.7794309854507446
+        },
+        {
+          "step": 2000,
+          "val_loss": 1.7991557121276855,
+          "action_l1": 0.10315494239330292,
+          "action_l2": 0.030938485637307167,
+          "psnr_rg": 19.767471313476562,
+          "ssim_rg": 0.7832287549972534
+        },
+        {
+          "step": 3000,
+          "val_loss": 1.066590428352356,
+          "action_l1": 0.08425084501504898,
+          "action_l2": 0.01931709237396717,
+          "psnr_rg": 20.925643920898438,
+          "ssim_rg": 0.8024420738220215
+        },
+        {
+          "step": 4000,
+          "val_loss": 1.1871988773345947,
+          "action_l1": 0.06913363933563232,
+          "action_l2": 0.01557434443384409,
+          "psnr_rg": 21.062480926513672,
+          "ssim_rg": 0.8201555609703064
+        },
+        {
+          "step": 5000,
+          "val_loss": 0.8311870098114014,
+          "action_l1": 0.09129998832941055,
+          "action_l2": 0.036163512617349625,
+          "psnr_rg": 21.7694149017334,
+          "ssim_rg": 0.817550778388977
+        },
+        {
+          "step": 6000,
+          "val_loss": 0.9450245499610901,
+          "action_l1": 0.07184365391731262,
+          "action_l2": 0.0224913302809,
+          "psnr_rg": 20.541276931762695,
+          "ssim_rg": 0.7971788644790649
+        },
+        {
+          "step": 7000,
+          "val_loss": 0.9990087747573853,
+          "action_l1": 0.09546716511249542,
+          "action_l2": 0.04507577791810036,
+          "psnr_rg": 20.00216293334961,
+          "ssim_rg": 0.775132954120636
+        },
+        {
+          "step": 8000,
+          "val_loss": 0.8373534679412842,
+          "action_l1": 0.06030864641070366,
+          "action_l2": 0.021586250513792038,
+          "psnr_rg": 22.402389526367188,
+          "ssim_rg": 0.8198221921920776
+        },
+        {
+          "step": 9000,
+          "val_loss": 0.824968695640564,
+          "action_l1": 0.06221232935786247,
+          "action_l2": 0.015518924221396446,
+          "psnr_rg": 21.251407623291016,
+          "ssim_rg": 0.8117231130599976
+        },
+        {
+          "step": 10000,
+          "val_loss": 0.39231759309768677,
+          "action_l1": 0.0487685427069664,
+          "action_l2": 0.011672918684780598,
+          "psnr_rg": 20.911636352539062,
+          "ssim_rg": 0.8117181062698364
+        },
+        {
+          "step": 11000,
+          "val_loss": 1.0604238510131836,
+          "action_l1": 0.06456976383924484,
+          "action_l2": 0.02131050080060959,
+          "psnr_rg": 21.154468536376953,
+          "ssim_rg": 0.8145039081573486
+        },
+        {
+          "step": 12000,
+          "val_loss": 0.8683450222015381,
+          "action_l1": 0.044804759323596954,
+          "action_l2": 0.010611094534397125,
+          "psnr_rg": 22.441003799438477,
+          "ssim_rg": 0.8179172277450562
+        },
+        {
+          "step": 13000,
+          "val_loss": 0.5721553564071655,
+          "action_l1": 0.026675768196582794,
+          "action_l2": 0.0032927978318184614,
+          "psnr_rg": 21.936553955078125,
+          "ssim_rg": 0.8295267820358276
+        },
+        {
+          "step": 14000,
+          "val_loss": 0.4040936529636383,
+          "action_l1": 0.025507483631372452,
+          "action_l2": 0.00294320797547698,
+          "psnr_rg": 22.434112548828125,
+          "ssim_rg": 0.8437179327011108
+        },
+        {
+          "step": 15000,
+          "val_loss": 0.3833587169647217,
+          "action_l1": 0.020746130496263504,
+          "action_l2": 0.003240032121539116,
+          "psnr_rg": 22.563396453857422,
+          "ssim_rg": 0.8206888437271118
+        },
+        {
+          "step": 16000,
+          "val_loss": 0.4016000032424927,
+          "action_l1": 0.0175654087215662,
+          "action_l2": 0.0019961318466812372,
+          "psnr_rg": 22.89255714416504,
+          "ssim_rg": 0.8360294699668884
+        },
+        {
+          "step": 17000,
+          "val_loss": 0.2933959662914276,
+          "action_l1": 0.01500113308429718,
+          "action_l2": 0.0011334358714520931,
+          "psnr_rg": 24.750995635986328,
+          "ssim_rg": 0.8562299609184265
+        },
+        {
+          "step": 18000,
+          "val_loss": 0.6077331900596619,
+          "action_l1": 0.02813718095421791,
+          "action_l2": 0.0063703726045787334,
+          "psnr_rg": 21.453397750854492,
+          "ssim_rg": 0.8233647346496582
+        },
+        {
+          "step": 19000,
+          "val_loss": 0.4051607549190521,
+          "action_l1": 0.015354182571172714,
+          "action_l2": 0.0008738978067412972,
+          "psnr_rg": 22.161157608032227,
+          "ssim_rg": 0.8047053813934326
+        },
+        {
+          "step": 20000,
+          "val_loss": 0.4116525948047638,
+          "action_l1": 0.01653391867876053,
+          "action_l2": 0.0013372167013585567,
+          "psnr_rg": 23.230831146240234,
+          "ssim_rg": 0.8493464589118958
+        }
+      ]
+    },
+    "v2": {
+      "train": [
+        {
+          "step": 100,
+          "loss_avg": 4.481020927429199,
+          "loss_action": 4.154088497161865,
+          "loss_video": 0.3269332945346832,
+          "grad_norm": 4.8263702392578125
+        },
+        {
+          "step": 200,
+          "loss_avg": 3.062638282775879,
+          "loss_action": 2.7927682399749756,
+          "loss_video": 0.26987019181251526,
+          "grad_norm": 5.59010124206543
+        },
+        {
+          "step": 300,
+          "loss_avg": 2.6401827335357666,
+          "loss_action": 2.374465227127075,
+          "loss_video": 0.2657172679901123,
+          "grad_norm": 5.032284736633301
+        },
+        {
+          "step": 400,
+          "loss_avg": 2.426187515258789,
+          "loss_action": 2.1588377952575684,
+          "loss_video": 0.2673494219779968,
+          "grad_norm": 4.12233829498291
+        },
+        {
+          "step": 500,
+          "loss_avg": 2.210683822631836,
+          "loss_action": 1.9405066967010498,
+          "loss_video": 0.27017742395401,
+          "grad_norm": 4.296762943267822
+        },
+        {
+          "step": 600,
+          "loss_avg": 1.9942560195922852,
+          "loss_action": 1.722407341003418,
+          "loss_video": 0.2718483805656433,
+          "grad_norm": 3.626962661743164
+        },
+        {
+          "step": 700,
+          "loss_avg": 1.9311712980270386,
+          "loss_action": 1.6568212509155273,
+          "loss_video": 0.2743499279022217,
+          "grad_norm": 2.57833194732666
+        },
+        {
+          "step": 800,
+          "loss_avg": 1.8887332677841187,
+          "loss_action": 1.6158702373504639,
+          "loss_video": 0.27286311984062195,
+          "grad_norm": 1.8310736417770386
+        },
+        {
+          "step": 900,
+          "loss_avg": 1.869730830192566,
+          "loss_action": 1.5916390419006348,
+          "loss_video": 0.2780919075012207,
+          "grad_norm": 2.550100326538086
+        },
+        {
+          "step": 1000,
+          "loss_avg": 1.8234325647354126,
+          "loss_action": 1.5426487922668457,
+          "loss_video": 0.28078392148017883,
+          "grad_norm": 1.7426639795303345
+        },
+        {
+          "step": 1100,
+          "loss_avg": 1.8135731220245361,
+          "loss_action": 1.5273154973983765,
+          "loss_video": 0.28625744581222534,
+          "grad_norm": 1.4923352003097534
+        },
+        {
+          "step": 1200,
+          "loss_avg": 1.7467148303985596,
+          "loss_action": 1.4654905796051025,
+          "loss_video": 0.281223863363266,
+          "grad_norm": 1.536646842956543
+        },
+        {
+          "step": 1300,
+          "loss_avg": 1.7147207260131836,
+          "loss_action": 1.4325143098831177,
+          "loss_video": 0.2822065055370331,
+          "grad_norm": 1.5672491788864136
+        },
+        {
+          "step": 1400,
+          "loss_avg": 1.652848482131958,
+          "loss_action": 1.3776271343231201,
+          "loss_video": 0.2752210199832916,
+          "grad_norm": 1.3906750679016113
+        },
+        {
+          "step": 1500,
+          "loss_avg": 1.6361944675445557,
+          "loss_action": 1.3605849742889404,
+          "loss_video": 0.27560955286026,
+          "grad_norm": 1.1410654783248901
+        },
+        {
+          "step": 1600,
+          "loss_avg": 1.5983635187149048,
+          "loss_action": 1.3294466733932495,
+          "loss_video": 0.2689167559146881,
+          "grad_norm": 1.6041399240493774
+        },
+        {
+          "step": 1700,
+          "loss_avg": 1.5928294658660889,
+          "loss_action": 1.3235958814620972,
+          "loss_video": 0.26923325657844543,
+          "grad_norm": 1.2338447570800781
+        },
+        {
+          "step": 1800,
+          "loss_avg": 1.5606733560562134,
+          "loss_action": 1.2929919958114624,
+          "loss_video": 0.26768168807029724,
+          "grad_norm": 1.3028311729431152
+        },
+        {
+          "step": 1900,
+          "loss_avg": 1.5518072843551636,
+          "loss_action": 1.290350317955017,
+          "loss_video": 0.2614568769931793,
+          "grad_norm": 1.1021482944488525
+        },
+        {
+          "step": 2000,
+          "loss_avg": 1.5236477851867676,
+          "loss_action": 1.265170931816101,
+          "loss_video": 0.25847694277763367,
+          "grad_norm": 0.9504666328430176
+        },
+        {
+          "step": 2100,
+          "loss_avg": 1.5099202394485474,
+          "loss_action": 1.2541202306747437,
+          "loss_video": 0.25580015778541565,
+          "grad_norm": 0.978304922580719
+        },
+        {
+          "step": 2200,
+          "loss_avg": 1.4798353910446167,
+          "loss_action": 1.2219898700714111,
+          "loss_video": 0.2578454613685608,
+          "grad_norm": 1.0729297399520874
+        },
+        {
+          "step": 2300,
+          "loss_avg": 1.4803227186203003,
+          "loss_action": 1.2222312688827515,
+          "loss_video": 0.2580914795398712,
+          "grad_norm": 1.0461444854736328
+        },
+        {
+          "step": 2400,
+          "loss_avg": 1.4496456384658813,
+          "loss_action": 1.1940339803695679,
+          "loss_video": 0.255611777305603,
+          "grad_norm": 0.7729294896125793
+        },
+        {
+          "step": 2500,
+          "loss_avg": 1.4391626119613647,
+          "loss_action": 1.188996434211731,
+          "loss_video": 0.2501662075519562,
+          "grad_norm": 0.9386515021324158
+        },
+        {
+          "step": 2600,
+          "loss_avg": 1.4287991523742676,
+          "loss_action": 1.1769516468048096,
+          "loss_video": 0.2518477737903595,
+          "grad_norm": 0.8962318301200867
+        },
+        {
+          "step": 2700,
+          "loss_avg": 1.4209519624710083,
+          "loss_action": 1.1744015216827393,
+          "loss_video": 0.24655041098594666,
+          "grad_norm": 1.0595191717147827
+        },
+        {
+          "step": 2800,
+          "loss_avg": 1.3858059644699097,
+          "loss_action": 1.1427392959594727,
+          "loss_video": 0.24306683242321014,
+          "grad_norm": 0.9196214079856873
+        },
+        {
+          "step": 2900,
+          "loss_avg": 1.376008152961731,
+          "loss_action": 1.1300287246704102,
+          "loss_video": 0.2459794282913208,
+          "grad_norm": 0.9133423566818237
+        },
+        {
+          "step": 3000,
+          "loss_avg": 1.3759421110153198,
+          "loss_action": 1.1313823461532593,
+          "loss_video": 0.24455974996089935,
+          "grad_norm": 0.9320234656333923
+        },
+        {
+          "step": 3100,
+          "loss_avg": 1.3721377849578857,
+          "loss_action": 1.1274285316467285,
+          "loss_video": 0.24470913410186768,
+          "grad_norm": 0.9183212518692017
+        },
+        {
+          "step": 3200,
+          "loss_avg": 1.3591276407241821,
+          "loss_action": 1.1172375679016113,
+          "loss_video": 0.24189022183418274,
+          "grad_norm": 1.0074974298477173
+        },
+        {
+          "step": 3300,
+          "loss_avg": 1.343882441520691,
+          "loss_action": 1.1018084287643433,
+          "loss_video": 0.24207399785518646,
+          "grad_norm": 0.8051936030387878
+        },
+        {
+          "step": 3400,
+          "loss_avg": 1.3271523714065552,
+          "loss_action": 1.0858484506607056,
+          "loss_video": 0.24130401015281677,
+          "grad_norm": 1.0341440439224243
+        },
+        {
+          "step": 3500,
+          "loss_avg": 1.3086600303649902,
+          "loss_action": 1.0725730657577515,
+          "loss_video": 0.23608696460723877,
+          "grad_norm": 1.0647408962249756
+        },
+        {
+          "step": 3600,
+          "loss_avg": 1.3059251308441162,
+          "loss_action": 1.0681527853012085,
+          "loss_video": 0.23777233064174652,
+          "grad_norm": 1.2319852113723755
+        },
+        {
+          "step": 3700,
+          "loss_avg": 1.2997469902038574,
+          "loss_action": 1.0642075538635254,
+          "loss_video": 0.23553955554962158,
+          "grad_norm": 0.7928449511528015
+        },
+        {
+          "step": 3800,
+          "loss_avg": 1.2653417587280273,
+          "loss_action": 1.0299478769302368,
+          "loss_video": 0.23539406061172485,
+          "grad_norm": 0.838122546672821
+        },
+        {
+          "step": 3900,
+          "loss_avg": 1.2769485712051392,
+          "loss_action": 1.0416613817214966,
+          "loss_video": 0.23528744280338287,
+          "grad_norm": 0.775916576385498
+        },
+        {
+          "step": 4000,
+          "loss_avg": 1.2627297639846802,
+          "loss_action": 1.0302716493606567,
+          "loss_video": 0.2324581891298294,
+          "grad_norm": 0.9391264915466309
+        },
+        {
+          "step": 4100,
+          "loss_avg": 1.2578028440475464,
+          "loss_action": 1.0223209857940674,
+          "loss_video": 0.23548194766044617,
+          "grad_norm": 0.837430477142334
+        },
+        {
+          "step": 4200,
+          "loss_avg": 1.2506312131881714,
+          "loss_action": 1.0184273719787598,
+          "loss_video": 0.23220381140708923,
+          "grad_norm": 0.8469104766845703
+        },
+        {
+          "step": 4300,
+          "loss_avg": 1.232680082321167,
+          "loss_action": 1.0017307996749878,
+          "loss_video": 0.23094911873340607,
+          "grad_norm": 0.7388579845428467
+        },
+        {
+          "step": 4400,
+          "loss_avg": 1.2166439294815063,
+          "loss_action": 0.9844000935554504,
+          "loss_video": 0.23224376142024994,
+          "grad_norm": 0.8687657713890076
+        },
+        {
+          "step": 4500,
+          "loss_avg": 1.2229079008102417,
+          "loss_action": 0.9907214641571045,
+          "loss_video": 0.23218639194965363,
+          "grad_norm": 0.8803331851959229
+        },
+        {
+          "step": 4600,
+          "loss_avg": 1.2036246061325073,
+          "loss_action": 0.9739137291908264,
+          "loss_video": 0.22971084713935852,
+          "grad_norm": 0.8067792057991028
+        },
+        {
+          "step": 4700,
+          "loss_avg": 1.1951240301132202,
+          "loss_action": 0.9670214653015137,
+          "loss_video": 0.22810246050357819,
+          "grad_norm": 0.7487873435020447
+        },
+        {
+          "step": 4800,
+          "loss_avg": 1.1883820295333862,
+          "loss_action": 0.9587236642837524,
+          "loss_video": 0.22965842485427856,
+          "grad_norm": 0.8073284029960632
+        },
+        {
+          "step": 4900,
+          "loss_avg": 1.1688402891159058,
+          "loss_action": 0.9422921538352966,
+          "loss_video": 0.22654806077480316,
+          "grad_norm": 0.8115373253822327
+        },
+        {
+          "step": 5000,
+          "loss_avg": 1.170580267906189,
+          "loss_action": 0.9432768821716309,
+          "loss_video": 0.2273033708333969,
+          "grad_norm": 0.7651292681694031
+        },
+        {
+          "step": 5100,
+          "loss_avg": 1.1502422094345093,
+          "loss_action": 0.9263671040534973,
+          "loss_video": 0.22387509047985077,
+          "grad_norm": 0.9085210561752319
+        },
+        {
+          "step": 5200,
+          "loss_avg": 1.1487191915512085,
+          "loss_action": 0.9196292161941528,
+          "loss_video": 0.2290901392698288,
+          "grad_norm": 0.8215436935424805
+        },
+        {
+          "step": 5300,
+          "loss_avg": 1.1324416399002075,
+          "loss_action": 0.9096600413322449,
+          "loss_video": 0.22278156876564026,
+          "grad_norm": 0.8163127303123474
+        },
+        {
+          "step": 5400,
+          "loss_avg": 1.1229071617126465,
+          "loss_action": 0.901112973690033,
+          "loss_video": 0.2217942178249359,
+          "grad_norm": 0.7557145953178406
+        },
+        {
+          "step": 5500,
+          "loss_avg": 1.1056939363479614,
+          "loss_action": 0.8809365630149841,
+          "loss_video": 0.22475728392601013,
+          "grad_norm": 0.6947241425514221
+        },
+        {
+          "step": 5600,
+          "loss_avg": 1.107886552810669,
+          "loss_action": 0.8818144202232361,
+          "loss_video": 0.22607208788394928,
+          "grad_norm": 0.8349296450614929
+        },
+        {
+          "step": 5700,
+          "loss_avg": 1.0880659818649292,
+          "loss_action": 0.8679934740066528,
+          "loss_video": 0.220072403550148,
+          "grad_norm": 0.8104108572006226
+        },
+        {
+          "step": 5800,
+          "loss_avg": 1.0866986513137817,
+          "loss_action": 0.8629497289657593,
+          "loss_video": 0.2237488329410553,
+          "grad_norm": 0.8640275001525879
+        },
+        {
+          "step": 5900,
+          "loss_avg": 1.0721453428268433,
+          "loss_action": 0.8496283888816833,
+          "loss_video": 0.22251689434051514,
+          "grad_norm": 0.810202419757843
+        },
+        {
+          "step": 6000,
+          "loss_avg": 1.0580295324325562,
+          "loss_action": 0.8399659991264343,
+          "loss_video": 0.21806342899799347,
+          "grad_norm": 1.1043767929077148
+        },
+        {
+          "step": 6100,
+          "loss_avg": 1.0456117391586304,
+          "loss_action": 0.8253359794616699,
+          "loss_video": 0.22027572989463806,
+          "grad_norm": 0.7391734719276428
+        },
+        {
+          "step": 6200,
+          "loss_avg": 1.0443953275680542,
+          "loss_action": 0.824889063835144,
+          "loss_video": 0.21950632333755493,
+          "grad_norm": 0.7917956113815308
+        },
+        {
+          "step": 6300,
+          "loss_avg": 1.0571997165679932,
+          "loss_action": 0.8399868607521057,
+          "loss_video": 0.21721287071704865,
+          "grad_norm": 0.6471677422523499
+        },
+        {
+          "step": 6400,
+          "loss_avg": 1.0223033428192139,
+          "loss_action": 0.8053659200668335,
+          "loss_video": 0.21693728864192963,
+          "grad_norm": 0.8041209578514099
+        },
+        {
+          "step": 6500,
+          "loss_avg": 1.0132290124893188,
+          "loss_action": 0.7945153713226318,
+          "loss_video": 0.2187136858701706,
+          "grad_norm": 0.7715780138969421
+        },
+        {
+          "step": 6600,
+          "loss_avg": 1.0089901685714722,
+          "loss_action": 0.7921948432922363,
+          "loss_video": 0.21679535508155823,
+          "grad_norm": 0.9471009969711304
+        },
+        {
+          "step": 6700,
+          "loss_avg": 0.9976235032081604,
+          "loss_action": 0.7785375714302063,
+          "loss_video": 0.2190859168767929,
+          "grad_norm": 0.9091053605079651
+        },
+        {
+          "step": 6800,
+          "loss_avg": 0.9959825277328491,
+          "loss_action": 0.7789638042449951,
+          "loss_video": 0.21701887249946594,
+          "grad_norm": 0.6623267531394958
+        },
+        {
+          "step": 6900,
+          "loss_avg": 0.9804447293281555,
+          "loss_action": 0.7655041217803955,
+          "loss_video": 0.2149406373500824,
+          "grad_norm": 0.6796486377716064
+        },
+        {
+          "step": 7000,
+          "loss_avg": 0.976288378238678,
+          "loss_action": 0.7622555494308472,
+          "loss_video": 0.21403293311595917,
+          "grad_norm": 0.7606714367866516
+        },
+        {
+          "step": 7100,
+          "loss_avg": 0.9529791474342346,
+          "loss_action": 0.739657461643219,
+          "loss_video": 0.21332180500030518,
+          "grad_norm": 0.6802981495857239
+        },
+        {
+          "step": 7200,
+          "loss_avg": 0.9410905241966248,
+          "loss_action": 0.7298544049263,
+          "loss_video": 0.21123625338077545,
+          "grad_norm": 0.7938288450241089
+        },
+        {
+          "step": 7300,
+          "loss_avg": 0.9446029663085938,
+          "loss_action": 0.734296977519989,
+          "loss_video": 0.21030591428279877,
+          "grad_norm": 0.7544581890106201
+        },
+        {
+          "step": 7400,
+          "loss_avg": 0.932762622833252,
+          "loss_action": 0.7199546694755554,
+          "loss_video": 0.21280783414840698,
+          "grad_norm": 0.8340867161750793
+        },
+        {
+          "step": 7500,
+          "loss_avg": 0.9182379245758057,
+          "loss_action": 0.7083378434181213,
+          "loss_video": 0.20990002155303955,
+          "grad_norm": 0.7267674207687378
+        },
+        {
+          "step": 7600,
+          "loss_avg": 0.916286289691925,
+          "loss_action": 0.7056724429130554,
+          "loss_video": 0.21061381697654724,
+          "grad_norm": 0.6783196330070496
+        },
+        {
+          "step": 7700,
+          "loss_avg": 0.9016485810279846,
+          "loss_action": 0.6919045448303223,
+          "loss_video": 0.20974406599998474,
+          "grad_norm": 0.7100692391395569
+        },
+        {
+          "step": 7800,
+          "loss_avg": 0.8891773819923401,
+          "loss_action": 0.682456374168396,
+          "loss_video": 0.2067209631204605,
+          "grad_norm": 0.8222864866256714
+        },
+        {
+          "step": 7900,
+          "loss_avg": 0.8875952959060669,
+          "loss_action": 0.6800554394721985,
+          "loss_video": 0.2075398564338684,
+          "grad_norm": 0.7260639071464539
+        },
+        {
+          "step": 8000,
+          "loss_avg": 0.8729113936424255,
+          "loss_action": 0.664674699306488,
+          "loss_video": 0.20823681354522705,
+          "grad_norm": 0.7510409355163574
+        },
+        {
+          "step": 8100,
+          "loss_avg": 0.8615831732749939,
+          "loss_action": 0.6545714735984802,
+          "loss_video": 0.20701169967651367,
+          "grad_norm": 0.7147310376167297
+        },
+        {
+          "step": 8200,
+          "loss_avg": 0.8642737865447998,
+          "loss_action": 0.6545807123184204,
+          "loss_video": 0.20969295501708984,
+          "grad_norm": 0.7195166349411011
+        },
+        {
+          "step": 8300,
+          "loss_avg": 0.8499118089675903,
+          "loss_action": 0.6414248943328857,
+          "loss_video": 0.2084868997335434,
+          "grad_norm": 0.627166211605072
+        },
+        {
+          "step": 8400,
+          "loss_avg": 0.843005359172821,
+          "loss_action": 0.6373263597488403,
+          "loss_video": 0.20567908883094788,
+          "grad_norm": 0.6890281438827515
+        },
+        {
+          "step": 8500,
+          "loss_avg": 0.8305056691169739,
+          "loss_action": 0.6252967119216919,
+          "loss_video": 0.2052089124917984,
+          "grad_norm": 0.6621034145355225
+        },
+        {
+          "step": 8600,
+          "loss_avg": 0.8227289319038391,
+          "loss_action": 0.618872880935669,
+          "loss_video": 0.20385600626468658,
+          "grad_norm": 0.825477123260498
+        },
+        {
+          "step": 8700,
+          "loss_avg": 0.8124602437019348,
+          "loss_action": 0.6061921119689941,
+          "loss_video": 0.20626819133758545,
+          "grad_norm": 0.7049433588981628
+        },
+        {
+          "step": 8800,
+          "loss_avg": 0.8096258640289307,
+          "loss_action": 0.606601893901825,
+          "loss_video": 0.20302395522594452,
+          "grad_norm": 0.7885317802429199
+        },
+        {
+          "step": 8900,
+          "loss_avg": 0.7963120937347412,
+          "loss_action": 0.591961145401001,
+          "loss_video": 0.20435093343257904,
+          "grad_norm": 0.7127593159675598
+        },
+        {
+          "step": 9000,
+          "loss_avg": 0.7841679453849792,
+          "loss_action": 0.5830326676368713,
+          "loss_video": 0.20113523304462433,
+          "grad_norm": 0.6561519503593445
+        },
+        {
+          "step": 9100,
+          "loss_avg": 0.7822647094726562,
+          "loss_action": 0.5793792009353638,
+          "loss_video": 0.2028856724500656,
+          "grad_norm": 0.6367238759994507
+        },
+        {
+          "step": 9200,
+          "loss_avg": 0.7745685577392578,
+          "loss_action": 0.5736410021781921,
+          "loss_video": 0.20092743635177612,
+          "grad_norm": 0.5710546374320984
+        },
+        {
+          "step": 9300,
+          "loss_avg": 0.7644571661949158,
+          "loss_action": 0.5631590485572815,
+          "loss_video": 0.20129811763763428,
+          "grad_norm": 0.6714415550231934
+        },
+        {
+          "step": 9400,
+          "loss_avg": 0.7537872195243835,
+          "loss_action": 0.5540589094161987,
+          "loss_video": 0.19972823560237885,
+          "grad_norm": 0.6205601096153259
+        },
+        {
+          "step": 9500,
+          "loss_avg": 0.7474082112312317,
+          "loss_action": 0.5497598052024841,
+          "loss_video": 0.19764848053455353,
+          "grad_norm": 0.6493505239486694
+        },
+        {
+          "step": 9600,
+          "loss_avg": 0.7395591735839844,
+          "loss_action": 0.5398917198181152,
+          "loss_video": 0.19966746866703033,
+          "grad_norm": 0.7129268050193787
+        },
+        {
+          "step": 9700,
+          "loss_avg": 0.737203061580658,
+          "loss_action": 0.5388036966323853,
+          "loss_video": 0.19839946925640106,
+          "grad_norm": 0.6726014614105225
+        },
+        {
+          "step": 9800,
+          "loss_avg": 0.7336736917495728,
+          "loss_action": 0.5346353650093079,
+          "loss_video": 0.1990382820367813,
+          "grad_norm": 0.5969243049621582
+        },
+        {
+          "step": 9900,
+          "loss_avg": 0.7170494794845581,
+          "loss_action": 0.5199658274650574,
+          "loss_video": 0.19708362221717834,
+          "grad_norm": 0.6910653710365295
+        },
+        {
+          "step": 10000,
+          "loss_avg": 0.7113363742828369,
+          "loss_action": 0.5156266689300537,
+          "loss_video": 0.195709690451622,
+          "grad_norm": 0.7550711035728455
+        },
+        {
+          "step": 10100,
+          "loss_avg": 0.7062239050865173,
+          "loss_action": 0.5110381245613098,
+          "loss_video": 0.19518578052520752,
+          "grad_norm": 0.6138847470283508
+        },
+        {
+          "step": 10200,
+          "loss_avg": 0.700168788433075,
+          "loss_action": 0.5047416687011719,
+          "loss_video": 0.19542716443538666,
+          "grad_norm": 0.6747435331344604
+        },
+        {
+          "step": 10300,
+          "loss_avg": 0.6860790848731995,
+          "loss_action": 0.49013736844062805,
+          "loss_video": 0.19594180583953857,
+          "grad_norm": 0.5862946510314941
+        },
+        {
+          "step": 10400,
+          "loss_avg": 0.6811589002609253,
+          "loss_action": 0.48645511269569397,
+          "loss_video": 0.19470393657684326,
+          "grad_norm": 0.6198257803916931
+        },
+        {
+          "step": 10500,
+          "loss_avg": 0.6761613488197327,
+          "loss_action": 0.48024827241897583,
+          "loss_video": 0.19591298699378967,
+          "grad_norm": 0.6094856858253479
+        },
+        {
+          "step": 10600,
+          "loss_avg": 0.6761205792427063,
+          "loss_action": 0.4825977385044098,
+          "loss_video": 0.1935228407382965,
+          "grad_norm": 0.6641523241996765
+        },
+        {
+          "step": 10700,
+          "loss_avg": 0.6618687510490417,
+          "loss_action": 0.4661394953727722,
+          "loss_video": 0.19572927057743073,
+          "grad_norm": 0.6748030781745911
+        },
+        {
+          "step": 10800,
+          "loss_avg": 0.6556222438812256,
+          "loss_action": 0.4621586501598358,
+          "loss_video": 0.1934635192155838,
+          "grad_norm": 0.5583973526954651
+        },
+        {
+          "step": 10900,
+          "loss_avg": 0.6502453684806824,
+          "loss_action": 0.457375168800354,
+          "loss_video": 0.1928701549768448,
+          "grad_norm": 0.6376508474349976
+        },
+        {
+          "step": 11000,
+          "loss_avg": 0.640013575553894,
+          "loss_action": 0.4478643536567688,
+          "loss_video": 0.19214920699596405,
+          "grad_norm": 0.5847222805023193
+        },
+        {
+          "step": 11100,
+          "loss_avg": 0.6331297159194946,
+          "loss_action": 0.44272446632385254,
+          "loss_video": 0.19040532410144806,
+          "grad_norm": 0.5980481505393982
+        },
+        {
+          "step": 11200,
+          "loss_avg": 0.6260457038879395,
+          "loss_action": 0.4359666407108307,
+          "loss_video": 0.19007907807826996,
+          "grad_norm": 0.6276026368141174
+        },
+        {
+          "step": 11300,
+          "loss_avg": 0.6213814616203308,
+          "loss_action": 0.4309884011745453,
+          "loss_video": 0.19039314985275269,
+          "grad_norm": 0.5946905612945557
+        },
+        {
+          "step": 11400,
+          "loss_avg": 0.6163145303726196,
+          "loss_action": 0.4298419952392578,
+          "loss_video": 0.18647250533103943,
+          "grad_norm": 0.5250192880630493
+        },
+        {
+          "step": 11500,
+          "loss_avg": 0.6076632142066956,
+          "loss_action": 0.41923558712005615,
+          "loss_video": 0.1884276568889618,
+          "grad_norm": 0.6510893106460571
+        },
+        {
+          "step": 11600,
+          "loss_avg": 0.6013839244842529,
+          "loss_action": 0.4127406179904938,
+          "loss_video": 0.18864323198795319,
+          "grad_norm": 0.6366363763809204
+        },
+        {
+          "step": 11700,
+          "loss_avg": 0.5974969863891602,
+          "loss_action": 0.40977025032043457,
+          "loss_video": 0.1877266764640808,
+          "grad_norm": 0.5343945622444153
+        },
+        {
+          "step": 11800,
+          "loss_avg": 0.5914900302886963,
+          "loss_action": 0.40297481417655945,
+          "loss_video": 0.18851520121097565,
+          "grad_norm": 0.6170586943626404
+        },
+        {
+          "step": 11900,
+          "loss_avg": 0.5866875648498535,
+          "loss_action": 0.39616715908050537,
+          "loss_video": 0.19052037596702576,
+          "grad_norm": 0.6230819225311279
+        },
+        {
+          "step": 12000,
+          "loss_avg": 0.5744740962982178,
+          "loss_action": 0.3878845274448395,
+          "loss_video": 0.1865895688533783,
+          "grad_norm": 0.5430614352226257
+        },
+        {
+          "step": 12100,
+          "loss_avg": 0.5677942037582397,
+          "loss_action": 0.3800956606864929,
+          "loss_video": 0.18769851326942444,
+          "grad_norm": 0.5713167190551758
+        },
+        {
+          "step": 12200,
+          "loss_avg": 0.5648052096366882,
+          "loss_action": 0.38039764761924744,
+          "loss_video": 0.18440765142440796,
+          "grad_norm": 0.6722424626350403
+        },
+        {
+          "step": 12300,
+          "loss_avg": 0.5564613938331604,
+          "loss_action": 0.370940238237381,
+          "loss_video": 0.18552108108997345,
+          "grad_norm": 0.6200587153434753
+        },
+        {
+          "step": 12400,
+          "loss_avg": 0.5538370609283447,
+          "loss_action": 0.3684217929840088,
+          "loss_video": 0.18541526794433594,
+          "grad_norm": 0.5629534125328064
+        },
+        {
+          "step": 12500,
+          "loss_avg": 0.5452468395233154,
+          "loss_action": 0.36088669300079346,
+          "loss_video": 0.18436014652252197,
+          "grad_norm": 0.5502618551254272
+        },
+        {
+          "step": 12600,
+          "loss_avg": 0.5445041060447693,
+          "loss_action": 0.35796698927879333,
+          "loss_video": 0.18653713166713715,
+          "grad_norm": 0.6746231317520142
+        },
+        {
+          "step": 12700,
+          "loss_avg": 0.5386394262313843,
+          "loss_action": 0.35416287183761597,
+          "loss_video": 0.1844765543937683,
+          "grad_norm": 0.5629401206970215
+        },
+        {
+          "step": 12800,
+          "loss_avg": 0.5344451665878296,
+          "loss_action": 0.3499618172645569,
+          "loss_video": 0.1844833940267563,
+          "grad_norm": 0.5572718381881714
+        },
+        {
+          "step": 12900,
+          "loss_avg": 0.533142626285553,
+          "loss_action": 0.3493209779262543,
+          "loss_video": 0.18382161855697632,
+          "grad_norm": 0.6198132634162903
+        },
+        {
+          "step": 13000,
+          "loss_avg": 0.5235996842384338,
+          "loss_action": 0.34141215682029724,
+          "loss_video": 0.18218746781349182,
+          "grad_norm": 0.6193622946739197
+        },
+        {
+          "step": 13100,
+          "loss_avg": 0.5186688899993896,
+          "loss_action": 0.33724525570869446,
+          "loss_video": 0.18142357468605042,
+          "grad_norm": 0.6058633327484131
+        },
+        {
+          "step": 13200,
+          "loss_avg": 0.5103135108947754,
+          "loss_action": 0.3310612440109253,
+          "loss_video": 0.1792522370815277,
+          "grad_norm": 0.5292811393737793
+        },
+        {
+          "step": 13300,
+          "loss_avg": 0.5113945603370667,
+          "loss_action": 0.3298698365688324,
+          "loss_video": 0.18152469396591187,
+          "grad_norm": 0.600764274597168
+        },
+        {
+          "step": 13400,
+          "loss_avg": 0.5047147870063782,
+          "loss_action": 0.3219326138496399,
+          "loss_video": 0.18278224766254425,
+          "grad_norm": 0.550768256187439
+        },
+        {
+          "step": 13500,
+          "loss_avg": 0.49800345301628113,
+          "loss_action": 0.3156704008579254,
+          "loss_video": 0.1823331117630005,
+          "grad_norm": 0.5433270335197449
+        },
+        {
+          "step": 13600,
+          "loss_avg": 0.4880716800689697,
+          "loss_action": 0.30734050273895264,
+          "loss_video": 0.1807311624288559,
+          "grad_norm": 0.5130273103713989
+        },
+        {
+          "step": 13700,
+          "loss_avg": 0.48244139552116394,
+          "loss_action": 0.30203449726104736,
+          "loss_video": 0.1804068684577942,
+          "grad_norm": 0.5685785412788391
+        },
+        {
+          "step": 13800,
+          "loss_avg": 0.4785911440849304,
+          "loss_action": 0.30062156915664673,
+          "loss_video": 0.1779695749282837,
+          "grad_norm": 0.47081929445266724
+        },
+        {
+          "step": 13900,
+          "loss_avg": 0.4823605418205261,
+          "loss_action": 0.30156436562538147,
+          "loss_video": 0.18079622089862823,
+          "grad_norm": 0.5759842395782471
+        },
+        {
+          "step": 14000,
+          "loss_avg": 0.4754512906074524,
+          "loss_action": 0.2963848114013672,
+          "loss_video": 0.1790665090084076,
+          "grad_norm": 0.5181669592857361
+        },
+        {
+          "step": 14100,
+          "loss_avg": 0.46567925810813904,
+          "loss_action": 0.2887434661388397,
+          "loss_video": 0.1769358068704605,
+          "grad_norm": 0.6055281162261963
+        },
+        {
+          "step": 14200,
+          "loss_avg": 0.4641817510128021,
+          "loss_action": 0.2851310074329376,
+          "loss_video": 0.1790507435798645,
+          "grad_norm": 0.5538447499275208
+        },
+        {
+          "step": 14300,
+          "loss_avg": 0.46332812309265137,
+          "loss_action": 0.28627216815948486,
+          "loss_video": 0.1770559549331665,
+          "grad_norm": 0.5580334663391113
+        },
+        {
+          "step": 14400,
+          "loss_avg": 0.4538942575454712,
+          "loss_action": 0.27767491340637207,
+          "loss_video": 0.17621931433677673,
+          "grad_norm": 0.5814506411552429
+        },
+        {
+          "step": 14500,
+          "loss_avg": 0.45356327295303345,
+          "loss_action": 0.27525997161865234,
+          "loss_video": 0.17830339074134827,
+          "grad_norm": 0.5794107913970947
+        },
+        {
+          "step": 14600,
+          "loss_avg": 0.4446218013763428,
+          "loss_action": 0.26739683747291565,
+          "loss_video": 0.17722496390342712,
+          "grad_norm": 0.49934276938438416
+        },
+        {
+          "step": 14700,
+          "loss_avg": 0.44488266110420227,
+          "loss_action": 0.26856160163879395,
+          "loss_video": 0.17632104456424713,
+          "grad_norm": 0.45755141973495483
+        },
+        {
+          "step": 14800,
+          "loss_avg": 0.43739670515060425,
+          "loss_action": 0.26142531633377075,
+          "loss_video": 0.1759713739156723,
+          "grad_norm": 0.4820159673690796
+        },
+        {
+          "step": 14900,
+          "loss_avg": 0.4358638823032379,
+          "loss_action": 0.25800812244415283,
+          "loss_video": 0.17785583436489105,
+          "grad_norm": 0.5199110507965088
+        },
+        {
+          "step": 15000,
+          "loss_avg": 0.43792983889579773,
+          "loss_action": 0.2605288028717041,
+          "loss_video": 0.17740099132061005,
+          "grad_norm": 0.5335645079612732
+        },
+        {
+          "step": 15100,
+          "loss_avg": 0.4262312650680542,
+          "loss_action": 0.2504625618457794,
+          "loss_video": 0.1757686734199524,
+          "grad_norm": 0.5533089637756348
+        },
+        {
+          "step": 15200,
+          "loss_avg": 0.4239065647125244,
+          "loss_action": 0.2476067692041397,
+          "loss_video": 0.17629987001419067,
+          "grad_norm": 0.541535496711731
+        },
+        {
+          "step": 15300,
+          "loss_avg": 0.41667354106903076,
+          "loss_action": 0.24060401320457458,
+          "loss_video": 0.1760694831609726,
+          "grad_norm": 0.47247958183288574
+        },
+        {
+          "step": 15400,
+          "loss_avg": 0.4174073040485382,
+          "loss_action": 0.24279506504535675,
+          "loss_video": 0.17461219429969788,
+          "grad_norm": 0.5129593014717102
+        },
+        {
+          "step": 15500,
+          "loss_avg": 0.41454342007637024,
+          "loss_action": 0.2377495914697647,
+          "loss_video": 0.17679378390312195,
+          "grad_norm": 0.5300535559654236
+        },
+        {
+          "step": 15600,
+          "loss_avg": 0.4049351215362549,
+          "loss_action": 0.23211713135242462,
+          "loss_video": 0.17281799018383026,
+          "grad_norm": 0.5259333848953247
+        },
+        {
+          "step": 15700,
+          "loss_avg": 0.40998733043670654,
+          "loss_action": 0.23478247225284576,
+          "loss_video": 0.17520488798618317,
+          "grad_norm": 0.48094430565834045
+        },
+        {
+          "step": 15800,
+          "loss_avg": 0.4030480980873108,
+          "loss_action": 0.22715362906455994,
+          "loss_video": 0.17589443922042847,
+          "grad_norm": 0.4954085648059845
+        },
+        {
+          "step": 15900,
+          "loss_avg": 0.3966323733329773,
+          "loss_action": 0.22314336895942688,
+          "loss_video": 0.17348897457122803,
+          "grad_norm": 0.4946894347667694
+        },
+        {
+          "step": 16000,
+          "loss_avg": 0.39808014035224915,
+          "loss_action": 0.22535020112991333,
+          "loss_video": 0.1727299690246582,
+          "grad_norm": 0.5040209889411926
+        },
+        {
+          "step": 16100,
+          "loss_avg": 0.39234188199043274,
+          "loss_action": 0.21697883307933807,
+          "loss_video": 0.17536301910877228,
+          "grad_norm": 0.5312480926513672
+        },
+        {
+          "step": 16200,
+          "loss_avg": 0.3872537314891815,
+          "loss_action": 0.21557793021202087,
+          "loss_video": 0.17167583107948303,
+          "grad_norm": 0.5792949199676514
+        },
+        {
+          "step": 16300,
+          "loss_avg": 0.3870849609375,
+          "loss_action": 0.21306709945201874,
+          "loss_video": 0.17401790618896484,
+          "grad_norm": 0.49961501359939575
+        },
+        {
+          "step": 16400,
+          "loss_avg": 0.38654395937919617,
+          "loss_action": 0.2132846862077713,
+          "loss_video": 0.1732592135667801,
+          "grad_norm": 0.6704912185668945
+        },
+        {
+          "step": 16500,
+          "loss_avg": 0.38018569350242615,
+          "loss_action": 0.20680072903633118,
+          "loss_video": 0.17338496446609497,
+          "grad_norm": 0.48096656799316406
+        },
+        {
+          "step": 16600,
+          "loss_avg": 0.3769327402114868,
+          "loss_action": 0.20589810609817505,
+          "loss_video": 0.17103461921215057,
+          "grad_norm": 0.42722558975219727
+        },
+        {
+          "step": 16700,
+          "loss_avg": 0.3756665885448456,
+          "loss_action": 0.2037012279033661,
+          "loss_video": 0.17196537554264069,
+          "grad_norm": 0.4638715386390686
+        },
+        {
+          "step": 16800,
+          "loss_avg": 0.3682997524738312,
+          "loss_action": 0.1960058957338333,
+          "loss_video": 0.17229388654232025,
+          "grad_norm": 0.45013633370399475
+        },
+        {
+          "step": 16900,
+          "loss_avg": 0.37173187732696533,
+          "loss_action": 0.19907625019550323,
+          "loss_video": 0.1726555973291397,
+          "grad_norm": 0.5138160586357117
+        },
+        {
+          "step": 17000,
+          "loss_avg": 0.37056756019592285,
+          "loss_action": 0.1980312019586563,
+          "loss_video": 0.17253637313842773,
+          "grad_norm": 0.5093604326248169
+        },
+        {
+          "step": 17100,
+          "loss_avg": 0.3660811483860016,
+          "loss_action": 0.19362318515777588,
+          "loss_video": 0.17245791852474213,
+          "grad_norm": 0.49252140522003174
+        },
+        {
+          "step": 17200,
+          "loss_avg": 0.362253338098526,
+          "loss_action": 0.19222362339496613,
+          "loss_video": 0.17002972960472107,
+          "grad_norm": 0.5043912529945374
+        },
+        {
+          "step": 17300,
+          "loss_avg": 0.3624420166015625,
+          "loss_action": 0.18868745863437653,
+          "loss_video": 0.17375460267066956,
+          "grad_norm": 0.52164226770401
+        },
+        {
+          "step": 17400,
+          "loss_avg": 0.3561420440673828,
+          "loss_action": 0.1848486065864563,
+          "loss_video": 0.17129340767860413,
+          "grad_norm": 0.44328391551971436
+        },
+        {
+          "step": 17500,
+          "loss_avg": 0.3557951748371124,
+          "loss_action": 0.18353155255317688,
+          "loss_video": 0.17226362228393555,
+          "grad_norm": 0.443802148103714
+        },
+        {
+          "step": 17600,
+          "loss_avg": 0.3585805594921112,
+          "loss_action": 0.18609362840652466,
+          "loss_video": 0.17248690128326416,
+          "grad_norm": 0.47516706585884094
+        },
+        {
+          "step": 17700,
+          "loss_avg": 0.3543466627597809,
+          "loss_action": 0.18459659814834595,
+          "loss_video": 0.16975001990795135,
+          "grad_norm": 0.5015597939491272
+        },
+        {
+          "step": 17800,
+          "loss_avg": 0.35204583406448364,
+          "loss_action": 0.18061262369155884,
+          "loss_video": 0.17143318057060242,
+          "grad_norm": 0.5715662837028503
+        },
+        {
+          "step": 17900,
+          "loss_avg": 0.3506110906600952,
+          "loss_action": 0.1792738288640976,
+          "loss_video": 0.17133720219135284,
+          "grad_norm": 0.44399377703666687
+        },
+        {
+          "step": 18000,
+          "loss_avg": 0.34923291206359863,
+          "loss_action": 0.17726801335811615,
+          "loss_video": 0.1719648391008377,
+          "grad_norm": 0.475236713886261
+        },
+        {
+          "step": 18100,
+          "loss_avg": 0.34379899501800537,
+          "loss_action": 0.17321252822875977,
+          "loss_video": 0.17058643698692322,
+          "grad_norm": 0.4610435962677002
+        },
+        {
+          "step": 18200,
+          "loss_avg": 0.34410759806632996,
+          "loss_action": 0.17199230194091797,
+          "loss_video": 0.17211532592773438,
+          "grad_norm": 0.5015110969543457
+        },
+        {
+          "step": 18300,
+          "loss_avg": 0.3441638648509979,
+          "loss_action": 0.17308874428272247,
+          "loss_video": 0.17107513546943665,
+          "grad_norm": 0.529723584651947
+        },
+        {
+          "step": 18400,
+          "loss_avg": 0.34260761737823486,
+          "loss_action": 0.17135825753211975,
+          "loss_video": 0.17124934494495392,
+          "grad_norm": 0.5625451803207397
+        },
+        {
+          "step": 18500,
+          "loss_avg": 0.3402703106403351,
+          "loss_action": 0.17018432915210724,
+          "loss_video": 0.17008598148822784,
+          "grad_norm": 0.4971342384815216
+        },
+        {
+          "step": 18600,
+          "loss_avg": 0.33954861760139465,
+          "loss_action": 0.1690707802772522,
+          "loss_video": 0.17047779262065887,
+          "grad_norm": 0.4973605275154114
+        },
+        {
+          "step": 18700,
+          "loss_avg": 0.3382636308670044,
+          "loss_action": 0.16835205256938934,
+          "loss_video": 0.16991153359413147,
+          "grad_norm": 0.5123130083084106
+        },
+        {
+          "step": 18800,
+          "loss_avg": 0.3314945697784424,
+          "loss_action": 0.16261067986488342,
+          "loss_video": 0.16888384521007538,
+          "grad_norm": 0.544974684715271
+        },
+        {
+          "step": 18900,
+          "loss_avg": 0.33792710304260254,
+          "loss_action": 0.1657133549451828,
+          "loss_video": 0.17221377789974213,
+          "grad_norm": 0.5353955030441284
+        },
+        {
+          "step": 19000,
+          "loss_avg": 0.33189988136291504,
+          "loss_action": 0.16047443449497223,
+          "loss_video": 0.17142543196678162,
+          "grad_norm": 0.5187289714813232
+        },
+        {
+          "step": 19100,
+          "loss_avg": 0.3334599733352661,
+          "loss_action": 0.1629054844379425,
+          "loss_video": 0.1705544888973236,
+          "grad_norm": 0.5077282190322876
+        },
+        {
+          "step": 19200,
+          "loss_avg": 0.3326142132282257,
+          "loss_action": 0.16333895921707153,
+          "loss_video": 0.16927529871463776,
+          "grad_norm": 0.4728519320487976
+        },
+        {
+          "step": 19300,
+          "loss_avg": 0.33526870608329773,
+          "loss_action": 0.16423381865024567,
+          "loss_video": 0.17103488743305206,
+          "grad_norm": 0.4613170921802521
+        },
+        {
+          "step": 19400,
+          "loss_avg": 0.3318271338939667,
+          "loss_action": 0.1623506098985672,
+          "loss_video": 0.16947655379772186,
+          "grad_norm": 0.5159642696380615
+        },
+        {
+          "step": 19500,
+          "loss_avg": 0.32899436354637146,
+          "loss_action": 0.16049012541770935,
+          "loss_video": 0.16850422322750092,
+          "grad_norm": 0.5018733739852905
+        },
+        {
+          "step": 19600,
+          "loss_avg": 0.32907187938690186,
+          "loss_action": 0.15842673182487488,
+          "loss_video": 0.17064514756202698,
+          "grad_norm": 0.4628119468688965
+        },
+        {
+          "step": 19700,
+          "loss_avg": 0.3353320062160492,
+          "loss_action": 0.16346418857574463,
+          "loss_video": 0.17186778783798218,
+          "grad_norm": 0.7034912705421448
+        },
+        {
+          "step": 19800,
+          "loss_avg": 0.32687973976135254,
+          "loss_action": 0.15846441686153412,
+          "loss_video": 0.16841533780097961,
+          "grad_norm": 0.5337534546852112
+        },
+        {
+          "step": 19900,
+          "loss_avg": 0.32930946350097656,
+          "loss_action": 0.16094917058944702,
+          "loss_video": 0.16836032271385193,
+          "grad_norm": 0.6020679473876953
+        },
+        {
+          "step": 20000,
+          "loss_avg": 0.3276430368423462,
+          "loss_action": 0.15869426727294922,
+          "loss_video": 0.16894873976707458,
+          "grad_norm": 0.45145776867866516
+        }
+      ],
+      "val": [
+        {
+          "step": 1000,
+          "val_loss": 1.4126403331756592,
+          "action_l1": 0.12745532393455505,
+          "action_l2": 0.05200128257274628,
+          "psnr_rg": 20.49249839782715,
+          "ssim_rg": 0.7798989415168762
+        },
+        {
+          "step": 2000,
+          "val_loss": 1.9506605863571167,
+          "action_l1": 0.09072299301624298,
+          "action_l2": 0.02569517120718956,
+          "psnr_rg": 19.60265350341797,
+          "ssim_rg": 0.7823269963264465
+        },
+        {
+          "step": 3000,
+          "val_loss": 1.0770807266235352,
+          "action_l1": 0.07446306198835373,
+          "action_l2": 0.017560582607984543,
+          "psnr_rg": 21.006866455078125,
+          "ssim_rg": 0.8046730160713196
+        },
+        {
+          "step": 4000,
+          "val_loss": 1.2323354482650757,
+          "action_l1": 0.081966333091259,
+          "action_l2": 0.02575955167412758,
+          "psnr_rg": 21.063817977905273,
+          "ssim_rg": 0.8136799335479736
+        },
+        {
+          "step": 5000,
+          "val_loss": 0.94145268201828,
+          "action_l1": 0.08566092699766159,
+          "action_l2": 0.030211295932531357,
+          "psnr_rg": 21.54151153564453,
+          "ssim_rg": 0.8134709596633911
+        },
+        {
+          "step": 6000,
+          "val_loss": 1.2116000652313232,
+          "action_l1": 0.06945645809173584,
+          "action_l2": 0.021618425846099854,
+          "psnr_rg": 20.392860412597656,
+          "ssim_rg": 0.7999056577682495
+        },
+        {
+          "step": 7000,
+          "val_loss": 1.184891939163208,
+          "action_l1": 0.10446111857891083,
+          "action_l2": 0.05125132575631142,
+          "psnr_rg": 19.86156463623047,
+          "ssim_rg": 0.7709412574768066
+        },
+        {
+          "step": 8000,
+          "val_loss": 0.8637088537216187,
+          "action_l1": 0.07079987227916718,
+          "action_l2": 0.03059415891766548,
+          "psnr_rg": 22.108610153198242,
+          "ssim_rg": 0.811586856842041
+        },
+        {
+          "step": 9000,
+          "val_loss": 0.8180233240127563,
+          "action_l1": 0.06907251477241516,
+          "action_l2": 0.026754852384328842,
+          "psnr_rg": 21.263269424438477,
+          "ssim_rg": 0.8124274015426636
+        },
+        {
+          "step": 10000,
+          "val_loss": 0.4300536513328552,
+          "action_l1": 0.04816806688904762,
+          "action_l2": 0.013020830228924751,
+          "psnr_rg": 20.69329071044922,
+          "ssim_rg": 0.8073561191558838
+        },
+        {
+          "step": 11000,
+          "val_loss": 0.9870620965957642,
+          "action_l1": 0.059615232050418854,
+          "action_l2": 0.01772034913301468,
+          "psnr_rg": 21.20195770263672,
+          "ssim_rg": 0.8120663166046143
+        },
+        {
+          "step": 12000,
+          "val_loss": 0.9072617292404175,
+          "action_l1": 0.03812351077795029,
+          "action_l2": 0.007668402045965195,
+          "psnr_rg": 22.450355529785156,
+          "ssim_rg": 0.8134977221488953
+        },
+        {
+          "step": 13000,
+          "val_loss": 0.5965355634689331,
+          "action_l1": 0.032302968204021454,
+          "action_l2": 0.008414029143750668,
+          "psnr_rg": 21.948701858520508,
+          "ssim_rg": 0.8273050785064697
+        },
+        {
+          "step": 14000,
+          "val_loss": 0.33658450841903687,
+          "action_l1": 0.0237358957529068,
+          "action_l2": 0.0032379901967942715,
+          "psnr_rg": 22.557424545288086,
+          "ssim_rg": 0.8431668877601624
+        },
+        {
+          "step": 15000,
+          "val_loss": 0.429313987493515,
+          "action_l1": 0.021330781280994415,
+          "action_l2": 0.004238259978592396,
+          "psnr_rg": 22.25018882751465,
+          "ssim_rg": 0.8183716535568237
+        },
+        {
+          "step": 16000,
+          "val_loss": 0.3925584554672241,
+          "action_l1": 0.02488698624074459,
+          "action_l2": 0.0061451224610209465,
+          "psnr_rg": 22.58328628540039,
+          "ssim_rg": 0.8298755288124084
+        },
+        {
+          "step": 17000,
+          "val_loss": 0.31646227836608887,
+          "action_l1": 0.015621120110154152,
+          "action_l2": 0.0014697365695610642,
+          "psnr_rg": 24.691402435302734,
+          "ssim_rg": 0.8539609909057617
+        },
+        {
+          "step": 18000,
+          "val_loss": 0.7729063034057617,
+          "action_l1": 0.027178123593330383,
+          "action_l2": 0.006686864420771599,
+          "psnr_rg": 21.405559539794922,
+          "ssim_rg": 0.8197658658027649
+        },
+        {
+          "step": 19000,
+          "val_loss": 0.5364799499511719,
+          "action_l1": 0.018436932936310768,
+          "action_l2": 0.0025957636535167694,
+          "psnr_rg": 21.921724319458008,
+          "ssim_rg": 0.8009181022644043
+        },
+        {
+          "step": 20000,
+          "val_loss": 0.45515528321266174,
+          "action_l1": 0.013941682875156403,
+          "action_l2": 0.0011010898742824793,
+          "psnr_rg": 23.282005310058594,
+          "ssim_rg": 0.8489837646484375
+        }
+      ]
+    }
+  },
+  "spectral_pert_amplification": {
+    "v1_k0_ratio_6d": [
+      0.36894263614810796,
+      0.6479936931303644,
+      0.37720873742981487,
+      0.3800906301058676,
+      0.33414864080957707,
+      0.703491291958026
+    ],
+    "v2_k0_ratio_7d": [
+      0.36894263614810796,
+      0.6479936931303644,
+      0.37720873742981487,
+      0.3800906301058676,
+      0.33414864080957707,
+      0.703491291958026,
+      0.6061266477327408
+    ],
+    "v2_k1_max_ratio_7d": [
+      0.4319961719531486,
+      0.5160998105144751,
+      0.4912903442039941,
+      0.371335198569122,
+      0.39391480115533,
+      0.48015086383946964,
+      0.43258224172576426
+    ],
+    "v2_coarse_std_k0": [
+      1.2385069131851196,
+      1.7758768796920776,
+      1.745581030845642,
+      0.5192278027534485,
+      0.6097270846366882,
+      0.9939690232276917,
+      4.735414505004883
+    ],
+    "v2_fine_std": [
+      0.14835582673549652,
+      0.12111755460500717,
+      0.20451411604881287,
+      0.06037203222513199,
+      0.08064191043376923,
+      0.06244233623147011,
+      0.34527063369750977
+    ]
+  },
+  "video_audit": {
+    "v1": {
+      "libero_spatial": [
+        {
+          "file": "2026_12_10-07_34_42--episode=task4_trial18--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 2.4549968242645264
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task4_trial20--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 2.662809133529663
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task4_trial27--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 2.6161293983459473
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task4_trial29--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.8718421459198
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task4_trial9--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 2.297607421875
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task5_trial18--success=False--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 9.1348295211792
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task5_trial27--success=False--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 10.873780250549316
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task5_trial39--success=False--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 8.972704887390137
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task5_trial4--success=False--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 10.752522468566895
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task8_trial4--success=False--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 10.010677337646484
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task8_trial41--success=False--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.578369140625
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task9_trial45--success=False--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 11.4525728225708
+        }
+      ],
+      "libero_goal": [
+        {
+          "file": "2026_12_10-07_34_42--episode=task0_trial45--success=False--task=open_the_middle_drawer_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 40,
+          "max_second_half_freeze_frames": 40,
+          "mean_tail_diff": 0.8045898675918579
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task2_trial13--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.6087887287139893
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task2_trial14--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 9.674885749816895
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task2_trial22--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 5.4830403327941895
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task2_trial24--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 4.348356246948242
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task2_trial35--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 6.3719072341918945
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task2_trial46--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.8544433116912842
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task3_trial15--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.4872721433639526
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task3_trial17--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.70947265625
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task3_trial20--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 300,
+          "max_second_half_freeze_frames": 200,
+          "mean_tail_diff": 0.2643880248069763
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task3_trial22--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 10.100553512573242
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task3_trial25--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 8.006673812866211
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task3_trial27--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 7.753336429595947
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task3_trial28--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 4.288590431213379
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task3_trial40--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 40,
+          "max_second_half_freeze_frames": 40,
+          "mean_tail_diff": 1.065201759338379
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task3_trial42--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 5.206884860992432
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task3_trial44--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 8.662955284118652
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task5_trial35--success=False--task=push_the_plate_to_the_front_of_the_stove.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 7.605126857757568
+        }
+      ],
+      "libero_10": [
+        {
+          "file": "2026_12_10-07_34_42--episode=task0_trial14--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.4335938692092896
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task0_trial34--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 2.9563639163970947
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task0_trial39--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 11.358414649963379
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task2_trial1--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 2.2486815452575684
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task2_trial11--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 4.501953125
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task2_trial14--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 7.822542667388916
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task2_trial37--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 7.093994140625
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task2_trial42--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 4.796452045440674
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task2_trial9--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.612548828125
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task3_trial21--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 10,
+          "max_second_half_freeze_frames": 10,
+          "mean_tail_diff": 3.1310548782348633
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task4_trial15--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 2.6029787063598633
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task4_trial44--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 10,
+          "max_second_half_freeze_frames": 40,
+          "mean_tail_diff": 1.639664649963379
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task4_trial49--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.9483070373535156
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task4_trial7--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 2.660123586654663
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task4_trial9--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 50,
+          "max_second_half_freeze_frames": 50,
+          "mean_tail_diff": 1.808821439743042
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task6_trial20--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 150,
+          "max_second_half_freeze_frames": 150,
+          "mean_tail_diff": 0.4431966245174408
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task6_trial27--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 180,
+          "max_second_half_freeze_frames": 180,
+          "mean_tail_diff": 0.3214681148529053
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task6_trial28--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 190,
+          "max_second_half_freeze_frames": 190,
+          "mean_tail_diff": 0.42827147245407104
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task6_trial31--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 80,
+          "mean_tail_diff": 0.9480305910110474
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task6_trial32--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.9036785364151
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task7_trial41--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 8.572493553161621
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task8_trial14--success=False--task=put_both_moka_pots_on_the_stove.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 9.117513656616211
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task8_trial17--success=False--task=put_both_moka_pots_on_the_stove.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 170,
+          "max_second_half_freeze_frames": 170,
+          "mean_tail_diff": 0.3775227963924408
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task8_trial22--success=False--task=put_both_moka_pots_on_the_stove.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 7.303466796875
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task8_trial34--success=False--task=put_both_moka_pots_on_the_stove.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.496109962463379
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task8_trial4--success=False--task=put_both_moka_pots_on_the_stove.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 5.749169826507568
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task8_trial45--success=False--task=put_both_moka_pots_on_the_stove.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.7943035364151
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task8_trial5--success=False--task=put_both_moka_pots_on_the_stove.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 7.572380065917969
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task8_trial6--success=False--task=put_both_moka_pots_on_the_stove.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.4061522483825684
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task9_trial30--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.7425943613052368
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task9_trial35--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 350,
+          "max_second_half_freeze_frames": 350,
+          "mean_tail_diff": 0.22771811485290527
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task9_trial41--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 60,
+          "mean_tail_diff": 2.948974609375
+        },
+        {
+          "file": "2026_12_10-07_34_42--episode=task9_trial5--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.401220679283142
+        }
+      ]
+    },
+    "v2_notext": {
+      "libero_spatial": [
+        {
+          "file": "2026_12_12-08_40_14--episode=task1_trial11--success=False--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.8285155296325684
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task1_trial22--success=False--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 2.508268356323242
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task1_trial39--success=False--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 2.5548179149627686
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task3_trial30--success=False--task=pick_up_the_black_bowl_on_the_cookie_box_and_place.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 7.299382209777832
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task4_trial18--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 9.169303894042969
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task4_trial20--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 7.926870822906494
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task4_trial25--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 9.210481643676758
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task4_trial27--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 6.056689262390137
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task4_trial29--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 6.131591796875
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task4_trial47--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 4.331119537353516
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task5_trial14--success=False--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.862255811691284
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task5_trial27--success=False--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 9.551351547241211
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task5_trial35--success=False--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 6.084635257720947
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task5_trial39--success=False--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 2.8609700202941895
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task5_trial45--success=False--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 5.639143943786621
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task8_trial4--success=False--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 6.920149803161621
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task9_trial18--success=False--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.8425945043563843
+        }
+      ],
+      "libero_goal": [
+        {
+          "file": "2026_12_12-08_40_14--episode=task2_trial1--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 7.073990821838379
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task2_trial13--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 4.090282917022705
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task2_trial22--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 2.1266112327575684
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task2_trial23--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 4.064030170440674
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task2_trial45--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 4.557974815368652
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task2_trial46--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.014355421066284
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task2_trial48--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 180,
+          "max_second_half_freeze_frames": 180,
+          "mean_tail_diff": 0.2395995855331421
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task3_trial17--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.869351863861084
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task3_trial19--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 10,
+          "mean_tail_diff": 1.665917992591858
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task3_trial20--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 280,
+          "max_second_half_freeze_frames": 200,
+          "mean_tail_diff": 0.19931641221046448
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task3_trial39--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 100,
+          "mean_tail_diff": 14.599868774414062
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task3_trial49--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.3389649391174316
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task8_trial0--success=False--task=put_the_bowl_on_the_plate.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 12.579752922058105
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task8_trial13--success=False--task=put_the_bowl_on_the_plate.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 11.926774024963379
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task9_trial16--success=False--task=put_the_wine_bottle_on_the_rack.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 10,
+          "mean_tail_diff": 1.196891188621521
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task9_trial42--success=False--task=put_the_wine_bottle_on_the_rack.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 5.048177242279053
+        }
+      ],
+      "libero_10": [
+        {
+          "file": "2026_12_12-08_40_14--episode=task0_trial18--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 60,
+          "mean_tail_diff": 5.353499412536621
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task0_trial39--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 7.756656646728516
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task1_trial41--success=False--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 6.457747459411621
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task2_trial1--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 10,
+          "mean_tail_diff": 1.9103351831436157
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task2_trial14--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.3975746631622314
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task2_trial37--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 2.260953903198242
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task2_trial9--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 190,
+          "mean_tail_diff": 0.7555826902389526
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task3_trial21--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 470,
+          "max_second_half_freeze_frames": 350,
+          "mean_tail_diff": 0.35751956701278687
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task4_trial0--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 5.31874942779541
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task4_trial11--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.2689616680145264
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task4_trial12--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 90,
+          "max_second_half_freeze_frames": 90,
+          "mean_tail_diff": 0.5565592646598816
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task4_trial15--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.769433617591858
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task4_trial18--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.0320639610290527
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task4_trial21--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 20,
+          "mean_tail_diff": 2.8348469734191895
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task4_trial23--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 2.6541504859924316
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task4_trial26--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.3027832508087158
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task4_trial30--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 20,
+          "mean_tail_diff": 1.655029296875
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task4_trial4--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.1507488489151
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task4_trial41--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 10,
+          "mean_tail_diff": 2.502620220184326
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task4_trial44--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 2.9092774391174316
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task4_trial47--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 40,
+          "mean_tail_diff": 1.033056616783142
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task4_trial9--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.1600749492645264
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task6_trial0--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 380,
+          "max_second_half_freeze_frames": 350,
+          "mean_tail_diff": 0.1617838442325592
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task6_trial11--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 330,
+          "max_second_half_freeze_frames": 330,
+          "mean_tail_diff": 0.3039713501930237
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task6_trial14--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 2.803173780441284
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task6_trial16--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 40,
+          "max_second_half_freeze_frames": 40,
+          "mean_tail_diff": 1.0215984582901
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task6_trial17--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.0711588859558105
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task6_trial20--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 60,
+          "max_second_half_freeze_frames": 200,
+          "mean_tail_diff": 0.6205403804779053
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task6_trial21--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 20,
+          "max_second_half_freeze_frames": 20,
+          "mean_tail_diff": 1.540624976158142
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task6_trial25--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 290,
+          "max_second_half_freeze_frames": 290,
+          "mean_tail_diff": 0.4053710997104645
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task6_trial26--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 20,
+          "max_second_half_freeze_frames": 20,
+          "mean_tail_diff": 9.177734375
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task6_trial27--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 20,
+          "mean_tail_diff": 1.3526530265808105
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task6_trial32--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 210,
+          "max_second_half_freeze_frames": 210,
+          "mean_tail_diff": 0.4181966185569763
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task6_trial35--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.508366107940674
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task6_trial45--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 60,
+          "mean_tail_diff": 1.79052734375
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task6_trial6--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 12.521581649780273
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task7_trial20--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 50,
+          "mean_tail_diff": 11.150764465332031
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task7_trial43--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 420,
+          "max_second_half_freeze_frames": 350,
+          "mean_tail_diff": 0.3429524898529053
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task7_trial44--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 100,
+          "mean_tail_diff": 10.717203140258789
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task8_trial13--success=False--task=put_both_moka_pots_on_the_stove.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 2.6937012672424316
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task8_trial22--success=False--task=put_both_moka_pots_on_the_stove.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 30,
+          "mean_tail_diff": 1.054540991783142
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task8_trial48--success=False--task=put_both_moka_pots_on_the_stove.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 130,
+          "max_second_half_freeze_frames": 130,
+          "mean_tail_diff": 0.4347167909145355
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task8_trial8--success=False--task=put_both_moka_pots_on_the_stove.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.0808920860290527
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task9_trial14--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 250,
+          "max_second_half_freeze_frames": 250,
+          "mean_tail_diff": 0.1150716096162796
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task9_trial30--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.9110027551651
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task9_trial44--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 10,
+          "mean_tail_diff": 1.8420898914337158
+        },
+        {
+          "file": "2026_12_12-08_40_14--episode=task9_trial8--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 4.5489583015441895
+        }
+      ]
+    },
+    "v2_s1text": {
+      "libero_spatial": [
+        {
+          "file": "2026_12_12-11_30_41--episode=task1_trial11--success=False--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 7.8430657386779785
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task1_trial26--success=False--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 5.280957221984863
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial18--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 4.941519737243652
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial20--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 7.048974514007568
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial25--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 6.610514163970947
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial27--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.214046001434326
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial29--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.981656551361084
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial34--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 6.082503318786621
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial47--success=False--task=pick_up_the_black_bowl_in_the_top_drawer_of_the_wo.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 4.0855302810668945
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task5_trial1--success=False--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 5.3118977546691895
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task5_trial13--success=False--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.9829914569854736
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task5_trial27--success=False--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 2.964810848236084
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task5_trial35--success=False--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 5.761116981506348
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task5_trial45--success=False--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 7.481478214263916
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task5_trial48--success=False--task=pick_up_the_black_bowl_on_the_ramekin_and_place_it.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 8.238329887390137
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task7_trial43--success=False--task=pick_up_the_black_bowl_on_the_stove_and_place_it_o.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 8.958120346069336
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task8_trial4--success=False--task=pick_up_the_black_bowl_next_to_the_plate_and_place.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.909846782684326
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task9_trial18--success=False--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.464241623878479
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task9_trial41--success=False--task=pick_up_the_black_bowl_on_the_wooden_cabinet_and_p.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 5.598714351654053
+        }
+      ],
+      "libero_goal": [
+        {
+          "file": "2026_12_12-11_30_41--episode=task2_trial1--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 6.991096496582031
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task2_trial13--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.085953712463379
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task2_trial19--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 6.601692199707031
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task2_trial22--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 5.679198741912842
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task2_trial23--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 4.094140529632568
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task2_trial33--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 4.031689167022705
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task2_trial45--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 10,
+          "mean_tail_diff": 6.310676574707031
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task2_trial46--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 10.381299018859863
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task2_trial48--success=False--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.4123698472976685
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task3_trial17--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 5.85947322845459
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task3_trial20--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 280,
+          "max_second_half_freeze_frames": 200,
+          "mean_tail_diff": 0.2076822966337204
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task3_trial29--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 10,
+          "max_second_half_freeze_frames": 10,
+          "mean_tail_diff": 1.2675617933273315
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task3_trial39--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 310,
+          "max_second_half_freeze_frames": 200,
+          "mean_tail_diff": 0.28795573115348816
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task3_trial49--success=False--task=open_the_top_drawer_and_put_the_bowl_inside.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 80,
+          "mean_tail_diff": 4.997982025146484
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial35--success=False--task=put_the_bowl_on_top_of_the_cabinet.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 20,
+          "max_second_half_freeze_frames": 50,
+          "mean_tail_diff": 0.7526530027389526
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task6_trial22--success=False--task=put_the_cream_cheese_in_the_bowl.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 9.456282615661621
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task8_trial0--success=False--task=put_the_bowl_on_the_plate.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 12.343033790588379
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task9_trial16--success=False--task=put_the_wine_bottle_on_the_rack.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 2.9877278804779053
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task9_trial28--success=False--task=put_the_wine_bottle_on_the_rack.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 10,
+          "mean_tail_diff": 1.7573893070220947
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task9_trial40--success=False--task=put_the_wine_bottle_on_the_rack.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 4.6704912185668945
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task9_trial42--success=False--task=put_the_wine_bottle_on_the_rack.mp4",
+          "frames": 400,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 6.365771293640137
+        }
+      ],
+      "libero_10": [
+        {
+          "file": "2026_12_12-11_30_41--episode=task0_trial18--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 40,
+          "mean_tail_diff": 7.959342002868652
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task0_trial39--success=False--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 7.770557403564453
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task1_trial22--success=False--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 2.966829299926758
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task1_trial41--success=False--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 90,
+          "mean_tail_diff": 0.5474609136581421
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task1_trial46--success=False--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 30,
+          "mean_tail_diff": 0.9819172620773315
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task2_trial14--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 6.243489742279053
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task2_trial44--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.790787935256958
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task2_trial48--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 6.3570966720581055
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task2_trial9--success=False--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 190,
+          "max_second_half_freeze_frames": 190,
+          "mean_tail_diff": 0.30717772245407104
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task3_trial25--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 470,
+          "max_second_half_freeze_frames": 350,
+          "mean_tail_diff": 0.09353841841220856
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task3_trial47--success=False--task=put_the_black_bowl_in_the_bottom_drawer_of_the_cab.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 460,
+          "max_second_half_freeze_frames": 350,
+          "mean_tail_diff": 0.0398763045668602
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial0--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 5.7462077140808105
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial15--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.1981282234191895
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial18--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 2.0133299827575684
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial21--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 50,
+          "mean_tail_diff": 2.386702299118042
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial23--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 10,
+          "max_second_half_freeze_frames": 10,
+          "mean_tail_diff": 1.78759765625
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial26--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.3267576694488525
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial30--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 20,
+          "max_second_half_freeze_frames": 200,
+          "mean_tail_diff": 0.563769519329071
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial37--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 10,
+          "mean_tail_diff": 1.2871744632720947
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial4--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 30,
+          "max_second_half_freeze_frames": 30,
+          "mean_tail_diff": 1.4818196296691895
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial41--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 50,
+          "mean_tail_diff": 2.0347657203674316
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial43--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 60,
+          "max_second_half_freeze_frames": 60,
+          "mean_tail_diff": 0.7614258527755737
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial44--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 140,
+          "mean_tail_diff": 0.9111166000366211
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial47--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 20,
+          "mean_tail_diff": 3.851741313934326
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial49--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 80,
+          "mean_tail_diff": 0.7554361820220947
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task4_trial9--success=False--task=put_the_white_mug_on_the_left_plate_and_put_the_ye.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.3430826663970947
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task6_trial11--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 190,
+          "max_second_half_freeze_frames": 190,
+          "mean_tail_diff": 0.45582684874534607
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task6_trial20--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 190,
+          "max_second_half_freeze_frames": 190,
+          "mean_tail_diff": 0.4400227963924408
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task6_trial21--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 20,
+          "mean_tail_diff": 3.1875
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task6_trial23--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 40,
+          "mean_tail_diff": 1.3081705570220947
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task6_trial26--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 20,
+          "mean_tail_diff": 5.0130696296691895
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task6_trial27--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 3.6771483421325684
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task6_trial28--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 20,
+          "mean_tail_diff": 1.5359050035476685
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task6_trial29--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 10,
+          "mean_tail_diff": 1.3803060054779053
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task6_trial32--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 4.968017578125
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task6_trial35--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 20,
+          "mean_tail_diff": 2.9737629890441895
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task6_trial39--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 30,
+          "mean_tail_diff": 0.9931477308273315
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task6_trial44--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 280,
+          "max_second_half_freeze_frames": 280,
+          "mean_tail_diff": 0.4928548336029053
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task6_trial45--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 6.701204776763916
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task6_trial46--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 20,
+          "mean_tail_diff": 1.0628092288970947
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task6_trial47--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 40,
+          "mean_tail_diff": 1.701562523841858
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task6_trial48--success=False--task=put_the_white_mug_on_the_plate_and_put_the_chocola.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 70,
+          "max_second_half_freeze_frames": 70,
+          "mean_tail_diff": 0.8631022572517395
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task7_trial43--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 490,
+          "max_second_half_freeze_frames": 350,
+          "mean_tail_diff": 0.3612304627895355
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task7_trial44--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 200,
+          "mean_tail_diff": 4.210726261138916
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task7_trial47--success=False--task=put_both_the_alphabet_soup_and_the_cream_cheese_bo.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 60,
+          "max_second_half_freeze_frames": 60,
+          "mean_tail_diff": 0.8764811754226685
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task8_trial2--success=False--task=put_both_moka_pots_on_the_stove.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 1.2883789539337158
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task8_trial20--success=False--task=put_both_moka_pots_on_the_stove.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 0,
+          "mean_tail_diff": 4.8749189376831055
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task8_trial22--success=False--task=put_both_moka_pots_on_the_stove.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 10,
+          "max_second_half_freeze_frames": 70,
+          "mean_tail_diff": 1.0615885257720947
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task8_trial36--success=False--task=put_both_moka_pots_on_the_stove.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 10,
+          "mean_tail_diff": 8.903532028198242
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task8_trial8--success=False--task=put_both_moka_pots_on_the_stove.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 30,
+          "mean_tail_diff": 8.479426383972168
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task9_trial30--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 0,
+          "max_second_half_freeze_frames": 50,
+          "mean_tail_diff": 0.9050129652023315
+        },
+        {
+          "file": "2026_12_12-11_30_41--episode=task9_trial44--success=False--task=put_the_yellow_and_white_mug_in_the_microwave_and_.mp4",
+          "frames": 700,
+          "frozen_tail_frames": 30,
+          "max_second_half_freeze_frames": 30,
+          "mean_tail_diff": 0.8428711891174316
+        }
+      ]
+    }
+  }
+}

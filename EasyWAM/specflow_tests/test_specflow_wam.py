@@ -545,6 +545,16 @@ def test_8_training_inference_and_checkpoint_roundtrip():
             ]
             assert not unused, f"Unused trainable parameters detected (DDP hazard): {unused}"
 
+    # Verify EasyWAMTrainer._apply_dit_only_train_mode keeps `self.specflow` 100% trainable!
+    from trainer import EasyWAMTrainer
+    m_tr = build_tiny_model(routing_mode="asymmetric_hard", state_position="sequence")
+    EasyWAMTrainer._apply_dit_only_train_mode(m_tr)
+    assert all(p.requires_grad for p in m_tr.specflow.parameters()), "specflow must stay trainable under trainer!"
+    assert all(not p.requires_grad for p in m_tr.vae.parameters()), "VAE must stay frozen under trainer!"
+    loss_tr, _ = m_tr._training_loss_from_inputs(make_synthetic_inputs(), global_step=100)
+    loss_tr.backward()
+    assert all(p.grad is not None and p.grad.abs().sum().item() > 0 for p in m_tr.specflow.parameters())
+
     # Full infer_joint_batch & infer_action_batch + checkpoint round-trip
     model = build_tiny_model(horizon=16, num_low_freq=2, routing_mode="asymmetric_hard")
     img = torch.randn(2, 3, 32, 32)

@@ -17,6 +17,7 @@
 /EasyWAM/results/
 /EasyWAM/wandb/
 /EasyWAM/tmp/
+**/_tmp_work/
 
 # Large binaries, checkpoints, videos & logs
 *.pt
